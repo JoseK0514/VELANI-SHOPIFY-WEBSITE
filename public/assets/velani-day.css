@@ -1,6 +1,7 @@
 /* "Day" design (approved 2026-11-20, docs/design/2026-11-18-premium-software): light, Apple-style chapters under one
    page-wide sky. Shared by every page that has moved to Day: tokens, header and phone menu, footer, cookie dialog,
-   chapters, reveal and the sky. System fonts only (SF Pro on Apple devices), so no web font is downloaded. */
+   chapters, reveal and the sky. System fonts only (SF Pro on Apple devices) for the pages themselves. The one web font on the site is the
+   NEVORA app's Inter, used only inside the drawn app screens (devices.css). */
 :root{
   --bg:#FBFBFD;--tile:#F5F5F7;--ink:#1D1D1F;--ink-2:#4F4F54;--ink-3:#86868B;--line:#D2D2D7;
   --teal:#0B6E69;--teal-d:#0A5E5A;--link:#065E59;--night:#0A1024;--on-night:#F5F5F7;--on-night-2:#A7ADBE;

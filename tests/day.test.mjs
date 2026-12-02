@@ -284,12 +284,12 @@ test('Rondo and Relay have Spanish pages with Spanish words, the other language 
 test('Spanish pages draw the app screens in Spanish; English pages keep them in English', () => {
   const pick = html => html.replace(/<script[^]*?<\/script>/g, '');
   const esHome = pick(renderPage('/pages/es').html), enHome = pick(renderPage('/').html);
-  for (const words of ['REGISTRO DE TIEMPO', 'Entrada registrada', 'Período de pago', 'Despachar', 'Pregúntale a Rondo']) assert.match(esHome, new RegExp(words), 'Spanish Home ' + words);
-  for (const words of ['TIME CLOCK', 'Clock-in recorded', 'Pay period', '>Bump<', 'Ask Rondo']) assert.match(enHome, new RegExp(words), 'English Home ' + words);
+  for (const words of ['REGISTRO DE TIEMPO', 'Entrada registrada', 'Período de pago', 'Despachar', 'Tu pregunta']) assert.match(esHome, new RegExp(words), 'Spanish Home ' + words);
+  for (const words of ['TIME CLOCK', 'Clock in recorded', 'Pay period', '>Bump<', 'Your question']) assert.match(enHome, new RegExp(words), 'English Home ' + words);
   assert.match(pick(renderPage('/pages/es-nevora').html), /Próximo turno/);
   assert.match(pick(renderPage('/pages/es-relay').html), /Para recoger · Marisol/);
   const esRondo = pick(renderPage('/pages/es-rondo').html);
-  assert.match(esRondo, /class="nv ro-scene"[^]*data-words>Dana Kim está libre/, 'the hero phone keeps the hooks rondo.js plays');
+  assert.match(esRondo, /class="nv-screen nv-phone ro-scene"[^]*data-words>Dana Kim está libre/, 'the hero phone keeps the hooks rondo.js plays');
   for (const path of ['/pages/es', '/pages/es-nevora', '/pages/es-rondo', '/pages/es-relay']) assert.doesNotMatch(pick(renderPage(path).html), /\{\{|(?<!lang="en")>(Home|Schedule|Payroll|Bump|Approve|AM|PM)</, path + ' no English screen labels outside text marked English');
 });
 

@@ -88,25 +88,49 @@ export function dayFooter(target, { lang = 'en', hrefs = SHOPIFY_LANG_HREFS } = 
 }
 
 const asset = (name, target) => target === 'shopify' ? "{{ '" + name + "' | asset_url }}" : '/assets/' + name;
-/** The NEVORA app screens drawn in HTML (sample data), shared by the pages that show devices. */
-const SCREENS = Object.fromEntries([...read('screens.html').matchAll(/<!--@(\w+)-->\n(.*?)(?=\n<!--@|$)/gs)].map(([, k, v]) => [k, v.trim()]));
-/** Spanish drawn screens: each English screen plus src/day/es/screens.json (exact phrase pairs; the build fails if a phrase stops matching). */
-const SCREENS_ES = Object.fromEntries(Object.entries(JSON.parse(read('es/screens.json'))).map(([k, pairs]) => {
-  if (!SCREENS[k]) throw new Error('day: Spanish pairs for a missing screen ' + k);
-  return [k, pairs.reduce((html, [en, es]) => { if (!html.includes(en)) throw new Error('day: Spanish ' + k + ' phrase no longer in the English screen: ' + en.slice(0, 80)); return html.split(en).join(es); }, SCREENS[k])];
-}));
+/** The NEVORA app screens drawn in HTML (sample data), shared by the pages that show devices. docs: docs/design/2026-12-02-premium-redesign/SCREENS.md
+ * screens.html holds blocks named <!--@SCR_NAME--> (a screen) and <!--@PART_NAME--> (a part several screens share: the desktop
+ * sidebar and top bar, the phone header and tab bars). A screen places a part with {{>PART_NAME key=value}}; inside a part
+ * {{$key}} prints a value, {{on:x}} marks the item whose key equals on=x, and {{I:icon:@x}} draws that item's icon filled. */
+const RAW = Object.fromEntries([...read('screens.html').matchAll(/<!--@(\w+)-->\n(.*?)(?=\n<!--@|$)/gs)].map(([, k, v]) => [k, v.trim()]));
+const ES_PAIRS = JSON.parse(read('es/screens.json'));
+const pick = prefix => Object.fromEntries(Object.entries(RAW).filter(([k]) => k.startsWith(prefix)));
+function expand(html, parts) {
+  return html.replace(/\{\{>(\w+)((?:\s+\w+=[^\s}]*)*)\s*\}\}/g, (_, name, args) => {
+    if (!parts[name]) throw new Error('day: no screen part ' + name);
+    const a = Object.fromEntries([...args.matchAll(/(\w+)=([^\s}]*)/g)].map(m => [m[1], m[2]]));
+    return parts[name].replace(/\{\{I:([\w-]+):@(\w+)\}\}/g, (_, icon, key) => '{{I:' + icon + (a.on === key ? ':fill' : '') + '}}')
+      .replace(/\{\{on:(\w+)\}\}/g, (_, key) => a.on === key ? ' data-on' : '')
+      .replace(/\{\{\$(\w+)\}\}/g, (_, key) => { if (!(key in a)) throw new Error('day: screen part ' + name + ' needs ' + key); return a[key]; });
+  });
+}
+/** Exact phrase pairs, in order; a pair that no longer matches stops the build, so the Spanish follows every English change. */
+const translate = (label, html, list) => list.reduce((out, [en, es]) => { if (!out.includes(en)) throw new Error('day: Spanish ' + label + ' phrase no longer in the English screen: ' + en.slice(0, 80)); return out.split(en).join(es); }, html);
+const PARTS = pick('PART_');
+/** Spanish drawn screens: each English screen plus src/day/es/screens.json. Shared parts are translated once (their own
+ * PART_ pairs), then each screen's pairs apply. Clock times follow one rule instead of a pair each: "7:58 AM" becomes "7:58 a. m.". */
+for (const k of Object.keys(ES_PAIRS)) if (!RAW[k]) throw new Error('day: Spanish pairs for a missing screen ' + k);
+const PARTS_ES = Object.fromEntries(Object.entries(PARTS).map(([k, v]) => [k, ES_PAIRS[k] ? translate(k, v, ES_PAIRS[k]) : v]));
+/** A screen named ..._ES is drawn in Spanish on every page (Home shows one beside English copy), so it takes the Spanish parts. */
+const SCREENS = Object.fromEntries(Object.entries(pick('SCR_')).map(([k, v]) => [k, expand(v, k.endsWith('_ES') ? PARTS_ES : PARTS)]));
+const esTimes = html => html.replace(/(\d{1,2}:\d{2}) (AM|PM)\b/g, (_, t, m) => t + (m === 'AM' ? '\u00a0a.\u00a0m.' : '\u00a0p.\u00a0m.'));
+const SCREENS_ES = Object.fromEntries(Object.keys(ES_PAIRS).filter(k => k.startsWith('SCR_')).map(k => [k, esTimes(translate(k, expand(RAW[k], PARTS_ES), ES_PAIRS[k]))]));
 const WIFI = '<svg class="wifi" viewBox="0 0 17 12" aria-hidden="true" focusable="false"><path fill="currentColor" d="M8.5 2.4c2.4 0 4.6.9 6.3 2.5l1.2-1.2A10.2 10.2 0 0 0 8.5.7 10.2 10.2 0 0 0 1 3.7l1.2 1.2a8.6 8.6 0 0 1 6.3-2.5Zm0 3.3c1.5 0 2.8.5 3.9 1.5l1.2-1.2a7.3 7.3 0 0 0-10.2 0l1.2 1.2c1-1 2.4-1.5 3.9-1.5Zm0 3.3c.7 0 1.2.2 1.7.6L8.5 11.3 6.8 9.6c.5-.4 1-.6 1.7-.6Z"/></svg>';
 const statusBar = time => `<div class="sb"><span>${time}</span><span class="sbi"><span class="bars"><i></i><i></i><i></i><i></i></span>${WIFI}<span class="bat"><i></i></span></span></div>`;
 const STRIP = Array.from({ length: 10 }, (_, d) => `<span>${d}</span>`).join('') + '<span></span>';
-/** Icons inside the app screens repeat many times, so they share one hidden sprite at the top of the page body. */
+/** Icons inside the app screens repeat many times, so they share one hidden sprite at the top of the page body.
+ * {{I:name}} is Phosphor bold; {{I:name:fill}}, {{I:name:duotone}} and {{I:name:regular}} pick another weight (the app uses
+ * fill for the current tab and duotone inside tinted circles). */
+const ICON = /\{\{I:([\w-]+)(?::(fill|duotone|regular))?\}\}/g;
 function sprite(html) {
-  const names = [...new Set([...html.matchAll(/\{\{I:([\w-]+)\}\}/g)].map(m => m[1]))].sort();
+  const names = [...new Set([...html.matchAll(ICON)].map(m => m[1] + (m[2] ? ':' + m[2] : '')))].sort();
   if (!names.length) return html;
-  const symbols = names.map(n => {
-    const raw = readFileSync(path.join(root, 'node_modules/@phosphor-icons/core/assets/bold/' + n + '-bold.svg'), 'utf8');
-    return `<symbol id="i-${n}" viewBox="0 0 256 256">${raw.match(/<svg[^>]*>(.*)<\/svg>/s)[1]}</symbol>`;
+  const symbols = names.map(key => {
+    const [n, weight = 'bold'] = key.split(':');
+    const raw = readFileSync(path.join(root, 'node_modules/@phosphor-icons/core/assets/' + weight + '/' + n + (weight === 'regular' ? '' : '-' + weight) + '.svg'), 'utf8');
+    return `<symbol id="i-${n}${weight === 'bold' ? '' : '-' + weight}" viewBox="0 0 256 256" fill="currentColor">${raw.match(/<svg[^>]*>(.*)<\/svg>/s)[1]}</symbol>`;
   }).join('');
-  return `<svg class="spr" aria-hidden="true" focusable="false">${symbols}</svg>` + html.replace(/\{\{I:([\w-]+)\}\}/g, (_, n) => `<svg class="i" aria-hidden="true" focusable="false"><use href="#i-${n}"/></svg>`);
+  return `<svg class="spr" aria-hidden="true" focusable="false">${symbols}</svg>` + html.replace(ICON, (_, n, weight) => `<svg class="i" aria-hidden="true" focusable="false"><use href="#i-${n}${weight ? '-' + weight : ''}"/></svg>`);
 }
 /** Theme images used by the screens and tiles, with their real sizes (width and height stop the page from shifting). */
 const IMAGES = { NV_INK: ['nevora-wm-ink.png', 907, 122], NV_WHITE: ['nevora-wm-white.png', 907, 122], ICON: ['day-nevora-icon.png', 120, 120] };
@@ -132,6 +156,8 @@ const BODIES = { about: { en: 'about.body.html' }, home: { en: 'home.body.html' 
 /** Pages with their own stylesheet and script beside the shared Day ones. */
 export const DAY_PAGE_ASSETS = { home: ['velani-day-devices.css', 'velani-day-home.css', 'velani-day-home.js'], nevora: ['velani-day-devices.css', 'velani-day-nevora.css', 'velani-day-nevora.js'], plans: ['velani-day-plans.css', 'velani-day-plans.js'], contact: ['velani-day-contact.css', 'velani-day-contact.js'], doc: ['velani-day-legal.css'], account: ['velani-day-account.css'], help: ['velani-day-contact.css', 'velani-day-help.css', 'velani-day-help.js'], signin: ['velani-day-help.css', 'velani-day-signin.css', 'velani-day-signin.js'], rondo: ['velani-day-devices.css', 'velani-day-product.css', 'velani-day-rondo.css', 'velani-day-rondo.js'], relay: ['velani-day-devices.css', 'velani-day-product.css', 'velani-day-relay.css', 'velani-day-relay.js'] };
 /** One drawn app screen on its own, in the page language (the share images use it: scripts/og/make-share-images.mjs). */
+/** Every drawn screen's name (the capture script and the screens guide list them). */
+export const DAY_SCREENS = Object.keys(SCREENS);
 export function dayScreen(key, { lang = 'en', target = 'preview' } = {}) {
   if (!SCREENS[key]) throw new Error('day: no screen ' + key);
   return body(null, target, '{{' + (lang === 'es' && SCREENS_ES[key] ? 'ES_' : '') + key + '}}');

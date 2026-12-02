@@ -1,740 +1,1514 @@
 {
-"SCR_OWNER": [
-[
-"<span>Owner · Main Street</span>",
-"<span>Dueña · Main Street</span>"
-],
-[
-"}}Home</span>",
-"}}Inicio</span>"
-],
-[
-"}}Schedule</span>",
-"}}Horario</span>"
-],
-[
-"}}Time</span>",
-"}}Tiempo</span>"
-],
-[
-"}}Payroll</span>",
-"}}Nómina</span>"
-],
-[
-"}}Team</span>",
-"}}Equipo</span>"
-],
-[
-"}}Things to do<em>",
-"}}Pendientes<em>"
-],
-[
-"}}Search or jump to</span>",
-"}}Busca o ve a</span>"
-],
-[
-"<b>Home</b>",
-"<b>Inicio</b>"
-],
-[
-"Good morning, Carmen</span> · Saturday, November 7",
-"Buenos días, Carmen</span> · sábado, 7 de noviembre"
-],
-[
-"<span>2 things need you</span>",
-"<span>2 cosas te necesitan</span>"
-],
-[
-"}}Open Clocker</span>",
-"}}Abrir reloj</span>"
-],
-[
-"}}Add shift</span>",
-"}}Añadir turno</span>"
-],
-[
-"</i>Clocked in</small><b>3 / 5</b><em>on shift now</em>",
-"</i>Marcaron entrada</small><b>3 / 5</b><em>en turno ahora</em>"
-],
-[
-"</i>Late</small>",
-"</i>Tarde</small>"
-],
-[
-"<small>Open shifts</small><b>1</b><em>Sunday, 12 PM</em>",
-"<small>Turnos abiertos</small><b>1</b><em>domingo, 12 p. m.</em>"
-],
-[
-"<small>Scheduled this week</small><b>168 h</b><em>21 shifts</em>",
-"<small>Programado esta semana</small><b>168 h</b><em>21 turnos</em>"
-],
-[
-"<span>Needs you<span class=\"pl\">2</span></span><span class=\"a\">See all</span>",
-"<span>Te necesita<span class=\"pl\">2</span></span><span class=\"a\">Ver todo</span>"
-],
-[
-"Jordan Torres hasn't clocked in</div><div class=\"s\">Due at 7:30 AM · Kitchen</div></div><span class=\"ac s\">Message</span>",
-"Jordan Torres no ha marcado entrada</div><div class=\"s\">Debía entrar a las 7:30 a. m. · Cocina</div></div><span class=\"ac s\">Mensaje</span>"
-],
-[
-"Cover Sunday, 12:00 to 8:00</div><div class=\"s\">Register · 1 open shift</div></div><span class=\"ac p\">Find cover</span>",
-"Cubrir el domingo, 12:00 a 8:00</div><div class=\"s\">Caja · 1 turno abierto</div></div><span class=\"ac p\">Buscar quién cubra</span>"
-],
-[
-"Barista · 7:00 to 3:00</div></div><span class=\"cp gr\">In 7:00</span>",
-"Barista · 7:00 a 3:00</div></div><span class=\"cp gr\">Entró 7:00</span>"
-],
-[
-"Barista · 8:00 to 4:00</div></div><span class=\"cp gr\">In 7:58</span>",
-"Barista · 8:00 a 4:00</div></div><span class=\"cp gr\">Entró 7:58</span>"
-],
-[
-"Payday <span class=\"due\">Submit by Monday</span>",
-"Día de pago <span class=\"due\">Envía antes del lunes</span>"
-],
-[
-">Friday, Nov 13<",
-">viernes, 13 de nov.<"
-],
-[
-"Pay period Nov 2 – 8 · 5 people",
-"Período de pago 2 – 8 de nov. · 5 personas"
-],
-[
-">Review timecards<",
-">Revisar tarjetas de tiempo<"
-],
-[
-"<span>Coverage this week</span><span style=\"color:#0B6E69;font-size:13px\">Schedule</span>",
-"<span>Cobertura esta semana</span><span style=\"color:#0B6E69;font-size:13px\">Horario</span>"
-],
-[
-">Mon<b>",
-">lun<b>"
-],
-[
-">Tue<b>",
-">mar<b>"
-],
-[
-">Wed<b>",
-">mié<b>"
-],
-[
-">Thu<b>",
-">jue<b>"
-],
-[
-">Fri<b>",
-">vie<b>"
-],
-[
-">Sat<b>",
-">sáb<b>"
-],
-[
-">Sun<b>",
-">dom<b>"
-]
-],
-"SCR_SCHED": [
-[
-"<span>Owner · Main Street</span>",
-"<span>Dueña · Main Street</span>"
-],
-[
-"}}Home</span>",
-"}}Inicio</span>"
-],
-[
-"}}Schedule</span>",
-"}}Horario</span>"
-],
-[
-"}}Time</span>",
-"}}Tiempo</span>"
-],
-[
-"}}Payroll</span>",
-"}}Nómina</span>"
-],
-[
-"}}Team</span>",
-"}}Equipo</span>"
-],
-[
-"}}Things to do<em>",
-"}}Pendientes<em>"
-],
-[
-"}}Search or jump to</span>",
-"}}Busca o ve a</span>"
-],
-[
-"<b>Schedule</b>",
-"<b>Horario</b>"
-],
-[
-"<span>Week of Nov 2 – 8</span>",
-"<span>Semana del 2 al 8 de nov.</span>"
-],
-[
-">Templates<",
-">Plantillas<"
-],
-[
-">Publish changes<",
-">Publicar cambios<"
-],
-[
-"Main Street · Published Friday, Oct 30 · 168 hours",
-"Main Street · Publicado el viernes 30 de oct. · 168 horas"
-],
-[
-"\">Week</span>",
-"\">Semana</span>"
-],
-[
-"</span>Open shift</span>",
-"</span>Turno abierto</span>"
-],
-[
-">Mon<b>",
-">lun<b>"
-],
-[
-">Tue<b>",
-">mar<b>"
-],
-[
-">Wed<b>",
-">mié<b>"
-],
-[
-">Thu<b>",
-">jue<b>"
-],
-[
-">Fri<b>",
-">vie<b>"
-],
-[
-">Sat<b>",
-">sáb<b>"
-],
-[
-">Sun<b>",
-">dom<b>"
-]
-],
-"SCR_CLOCK_LIVE": [
-[
-"TIME CLOCK",
-"REGISTRO DE TIEMPO"
-],
-[
-"Tablet registered · Main Street iPad",
-"Tableta registrada · iPad de Main Street"
-],
-[
-"<h4>Enter your PIN</h4>",
-"<h4>Ingresa tu PIN</h4>"
-],
-[
-"Type your four digits, then Continue.",
-"Escribe tus cuatro dígitos y luego Continuar."
-],
-[
-">Clear<",
-">Borrar<"
-],
-[
-">Continue<",
-">Continuar<"
-],
-[
-"<small data-live-mer>AM</small>",
-"<small data-live-mer>a. m.</small>"
-],
-[
-"data-live-date>Saturday, November 7<",
-"data-live-date>sábado, 7 de noviembre<"
-]
-],
-"SCR_CLOCK_DONE": [
-[
-"TIME CLOCK",
-"REGISTRO DE TIEMPO"
-],
-[
-"Tablet registered · Main Street iPad",
-"Tableta registrada · iPad de Main Street"
-],
-[
-"<h4>Enter your PIN</h4>",
-"<h4>Ingresa tu PIN</h4>"
-],
-[
-"Type your four digits, then Continue.",
-"Escribe tus cuatro dígitos y luego Continuar."
-],
-[
-">Clear<",
-">Borrar<"
-],
-[
-">Continue<",
-">Continuar<"
-],
-[
-"7:58<small>AM</small>",
-"7:58<small>a. m.</small>"
-],
-[
-">Saturday, November 7<",
-">sábado, 7 de noviembre<"
-],
-[
-"<h4>Clock-in recorded</h4>",
-"<h4>Entrada registrada</h4>"
-],
-[
-"Have a good shift, Alexandra.",
-"Que tengas buen turno, Alexandra."
-],
-[
-"Barista · 8:00 AM to 4:00 PM",
-"Barista · 8:00 a. m. a 4:00 p. m."
-],
-[
-">In 7:58<",
-">Entró 7:58<"
-],
-[
-"<div>Time<b>7:58 AM</b></div><div>Place<b>Main Street</b></div><div>This week<b>24:00 h</b></div>",
-"<div>Hora<b>7:58 a. m.</b></div><div>Lugar<b>Main Street</b></div><div>Esta semana<b>24:00 h</b></div>"
-]
-],
-"SCR_EMP": [
-[
-"}}Home</span>",
-"}}Inicio</span>"
-],
-[
-"}}Schedule</span>",
-"}}Horario</span>"
-],
-[
-"}}Time</span>",
-"}}Tiempo</span>"
-],
-[
-"}}Pay</span>",
-"}}Paga</span>"
-],
-[
-"}}Requests</span>",
-"}}Solicitudes</span>"
-],
-[
-"Good morning, Alexandra",
-"Buenos días, Alexandra"
-],
-[
-">Saturday, November 7<",
-">sábado, 7 de noviembre<"
-],
-[
-"<div class=\"k\">Next shift</div><div class=\"tm num\">8:00 AM – 4:00 PM</div>",
-"<div class=\"k\">Próximo turno</div><div class=\"tm num\">8:00 a. m. – 4:00 p. m.</div>"
-],
-[
-"Clock in on the Main Street tablet",
-"Marca entrada en la tableta de Main Street"
-],
-[
-"<span>This week</span><span class=\"a num\">24:00 so far</span>",
-"<span>Esta semana</span><span class=\"a num\">24:00 hasta ahora</span>"
-],
-[
-">Tue 3<",
-">mar 3<"
-],
-[
-">Wed 4<",
-">mié 4<"
-],
-[
-">Fri 6<",
-">vie 6<"
-],
-[
-">Sat 7, today<",
-">sáb 7, hoy<"
-],
-[
-">Starts 8:00<",
-">Empieza 8:00<"
-]
-],
-"SCR_TIME": [
-[
-"}}Home</span>",
-"}}Inicio</span>"
-],
-[
-"}}Schedule</span>",
-"}}Horario</span>"
-],
-[
-"}}Time</span>",
-"}}Tiempo</span>"
-],
-[
-"}}Payroll</span>",
-"}}Nómina</span>"
-],
-[
-"}}Team</span>",
-"}}Equipo</span>"
-],
-[
-">Time</div>",
-">Tiempo</div>"
-],
-[
-"Saturday, Nov 7 · Main Street",
-"sábado, 7 de nov. · Main Street"
-],
-[
-"</i>On the clock</small>",
-"</i>Trabajando</small>"
-],
-[
-"</i>Late today</small>",
-"</i>Tarde hoy</small>"
-],
-[
-"<span>Today, by first punch</span>",
-"<span>Hoy, por hora de entrada</span>"
-],
-[
-"<span class=\"cp am\">Late</span>",
-"<span class=\"cp am\">Tarde</span>"
-],
-[
-"7:52 – 3:30 · due 7:30",
-"7:52 – 3:30 · debía 7:30"
-],
-[
-"In since 7:58",
-"Desde las 7:58"
-],
-[
-"In since 11:56",
-"Desde las 11:56"
-]
-],
-"SCR_PAY": [
-[
-"}}Home</span>",
-"}}Inicio</span>"
-],
-[
-"}}Schedule</span>",
-"}}Horario</span>"
-],
-[
-"}}Time</span>",
-"}}Tiempo</span>"
-],
-[
-"}}Payroll</span>",
-"}}Nómina</span>"
-],
-[
-"}}Team</span>",
-"}}Equipo</span>"
-],
-[
-">Payroll</div>",
-">Nómina</div>"
-],
-[
-"Pay period Nov 2 – 8 · Payday Friday, Nov 13",
-"Período de pago 2 – 8 de nov. · Día de pago viernes 13 de nov."
-],
-[
-"<small>Hours approved</small>",
-"<small>Horas aprobadas</small>"
-],
-[
-"<small>Pay, calculated</small>",
-"<small>Paga calculada</small>"
-],
-[
-"<span>5 people</span>",
-"<span>5 personas</span>"
-],
-[
-"data-py-chip>Calculated<",
-"data-py-chip>Calculado<"
-],
-[
-"Sample rate $15.00 an hour",
-"Tarifa de muestra: $15.00 la hora"
-]
-],
-"SCR_EMP_SCHED": [
-[
-"}}Home</span>",
-"}}Inicio</span>"
-],
-[
-"}}Schedule</span>",
-"}}Horario</span>"
-],
-[
-"}}Time</span>",
-"}}Tiempo</span>"
-],
-[
-"}}Pay</span>",
-"}}Paga</span>"
-],
-[
-"}}Requests</span>",
-"}}Solicitudes</span>"
-],
-[
-">Schedule</div>",
-">Horario</div>"
-],
-[
-"Week of Nov 9 – 15 · 4 shifts · 32 h",
-"Semana del 9 al 15 de nov. · 4 turnos · 32 h"
-],
-[
-">M<b>9</b>",
-">L<b>9</b>"
-],
-[
-">T<b>10</b>",
-">M<b>10</b>"
-],
-[
-">W<b>11</b>",
-">M<b>11</b>"
-],
-[
-">T<b>12</b>",
-">J<b>12</b>"
-],
-[
-">F<b>13</b>",
-">V<b>13</b>"
-],
-[
-">S<b>15</b>",
-">D<b>15</b>"
-],
-[
-"<b>10</b>Tue",
-"<b>10</b>mar"
-],
-[
-"<b>11</b>Wed",
-"<b>11</b>mié"
-],
-[
-"<b>13</b>Fri",
-"<b>13</b>vie"
-],
-[
-"<b>14</b>Sat",
-"<b>14</b>sáb"
-],
-[
-"8:00 AM – 4:00 PM",
-"8:00 a. m. – 4:00 p. m."
-],
-[
-"Barista · with Dana Kim",
-"Barista · con Dana Kim"
-]
-],
-"SCR_EMP_REQ": [
-[
-"}}Home</span>",
-"}}Inicio</span>"
-],
-[
-"}}Schedule</span>",
-"}}Horario</span>"
-],
-[
-"}}Time</span>",
-"}}Tiempo</span>"
-],
-[
-"}}Pay</span>",
-"}}Paga</span>"
-],
-[
-"}}Requests</span>",
-"}}Solicitudes</span>"
-],
-[
-">Requests</div>",
-">Solicitudes</div>"
-],
-[
-">Time off and swaps<",
-">Tiempo libre y cambios<"
-],
-[
-"<span>Yours</span>",
-"<span>Tuyas</span>"
-],
-[
-"Time off · Fri, Nov 27",
-"Tiempo libre · vie, 27 de nov."
-],
-[
-">Family visit<",
-">Visita familiar<"
-],
-[
-">Approved<",
-">Aprobada<"
-],
-[
-"Swap · Sat, Nov 21",
-"Cambio · sáb, 21 de nov."
-],
-[
-">With Dana Kim<",
-">Con Dana Kim<"
-],
-[
-">Waiting<",
-">En espera<"
-],
-[
-">New request<",
-">Nueva solicitud<"
-],
-[
-"Ask for time off or offer a shift to a coworker. The Owner approves it.",
-"Pide tiempo libre u ofrece un turno a un compañero. El dueño lo aprueba."
-],
-[
-">Start a request<",
-">Hacer una solicitud<"
-]
-],
-"SCR_RONDO": [
-[
-"</i>Home</span>",
-"</i>Inicio</span>"
-],
-[
-"Answers from Northside Café's records",
-"Responde con los registros de Northside Café"
-],
-[
-"Who can cover Sunday, 12 to 8?",
-"¿Quién cubre el domingo, de 12 a 8?"
-],
-[
-"Dana Kim is off Sunday and at 32 hours, so this shift brings her to 40. Ana Colón is already at 40.",
-"Dana Kim está libre el domingo y lleva 32 horas, así que este turno la lleva a 40. Ana Colón ya tiene 40."
-],
-[
-"Published schedule · Nov 2 – 8",
-"Horario publicado · 2 – 8 de nov."
-],
-[
-"Add Dana Kim on Sunday, Nov 8",
-"Añadir a Dana Kim el domingo 8 de nov."
-],
-[
-"Register · 12:00 to 8:00 · with Luis Medina",
-"Caja · 12:00 a 8:00 · con Luis Medina"
-],
-[
-">Approve<",
-">Aprobar<"
-],
-[
-">Edit<",
-">Editar<"
-],
-[
-">Ask Rondo<",
-">Pregúntale a Rondo<"
-]
-],
-"SCR_KDS": [
-[
-"Kitchen · Main Street",
-"Cocina · Main Street"
-],
-[
-"<span>All stations</span><span>8:14 AM</span>",
-"<span>Todas las estaciones</span><span>8:14 a. m.</span>"
-],
-[
-">Counter<",
-">Mostrador<"
-],
-[
-">Bump<",
-">Despachar<"
-],
-[
-"Pickup · Marisol",
-"Para recoger · Marisol"
-],
-[
-"Pickup · Luis",
-"Para recoger · Luis"
-],
-[
-">ham and cheese<",
-">jamón y queso<"
-],
-[
-">Table 2<",
-">Mesa 2<"
-],
-[
-">Table 4<",
-">Mesa 4<"
-],
-[
-">no onion<",
-">sin cebolla<"
-],
-[
-"<span>Ready</span>",
-"<span>Listo</span>"
-],
-[
-">Picked up<",
-">Recogido<"
-],
-[
-"<b>Running low</b><span>Whole milk · 4 gal</span><span>Quesitos · 6 left</span><span>12 oz cups · 1 sleeve</span>",
-"<b>Se está acabando</b><span>Leche entera · 4 gal</span><span>Quesitos · quedan 6</span><span>Vasos de 12 oz · 1 paquete</span>"
-],
-[
-"Concept screen. Relay is in design.",
-"Pantalla de concepto. Relay está en diseño."
-],
-[
-"<span>Sample orders</span>",
-"<span>Pedidos de muestra</span>"
-]
-]
+ "PART_SIDE": [
+  [
+   "}Home<",
+   "}Inicio<"
+  ],
+  [
+   "}Schedule<",
+   "}Horario<"
+  ],
+  [
+   "}Time<",
+   "}Tiempo<"
+  ],
+  [
+   "}Payroll<",
+   "}Nómina<"
+  ],
+  [
+   "}Team<",
+   "}Equipo<"
+  ],
+  [
+   "}Things to do<",
+   "}Pendientes<"
+  ],
+  [
+   ">More<",
+   ">Más<"
+  ],
+  [
+   "}Insights<",
+   "}Análisis<"
+  ],
+  [
+   "}Updates<",
+   "}Avisos<"
+  ],
+  [
+   "}Settings<",
+   "}Configuración<"
+  ],
+  [
+   "}Help<",
+   "}Ayuda<"
+  ],
+  [
+   ">Powered by VELANI LLC<",
+   ">Desarrollado por VELANI LLC<"
+  ]
+ ],
+ "PART_TOP": [
+  [
+   "}Search<",
+   "}Buscar<"
+  ]
+ ],
+ "PART_TABS_OWNER": [
+  [
+   "}Home<",
+   "}Inicio<"
+  ],
+  [
+   "}Schedule<",
+   "}Horario<"
+  ],
+  [
+   "}Time<",
+   "}Tiempo<"
+  ],
+  [
+   "}Payroll<",
+   "}Nómina<"
+  ],
+  [
+   "}Team<",
+   "}Equipo<"
+  ]
+ ],
+ "PART_TABS_EMP": [
+  [
+   "}Home<",
+   "}Inicio<"
+  ],
+  [
+   "}Schedule<",
+   "}Horario<"
+  ],
+  [
+   "}Time<",
+   "}Tiempo<"
+  ],
+  [
+   "}Pay<",
+   "}Pago<"
+  ],
+  [
+   "}Requests<",
+   "}Solicitudes<"
+  ]
+ ],
+ "PART_CKBAND": [
+  [
+   ">TIME CLOCK<",
+   ">REGISTRO DE TIEMPO<"
+  ],
+  [
+   ">AM<",
+   ">a. m.<"
+  ],
+  [
+   ">Saturday, November 7<",
+   ">sábado, 7 de noviembre<"
+  ],
+  [
+   ">Tablet connected<",
+   ">Tableta conectada<"
+  ],
+  [
+   ">Eastern time<",
+   ">Hora del este<"
+  ],
+  [
+   ">Main Street iPad<",
+   ">iPad de Main Street<"
+  ],
+  [
+   ">Powered by VELANI LLC<",
+   ">Desarrollado por VELANI LLC<"
+  ]
+ ],
+ "SCR_OWNER": [
+  [
+   ">Good morning, Carmen<",
+   ">Buenos días, Carmen<"
+  ],
+  [
+   ">2 things need you<",
+   ">2 pendientes te esperan<"
+  ],
+  [
+   "}Saturday, November 7<",
+   "}sábado, 7 de noviembre<"
+  ],
+  [
+   ">Clocked in<",
+   ">En turno<"
+  ],
+  [
+   ">Not clocked in<",
+   ">Sin ponchar<"
+  ],
+  [
+   ">Open shifts<",
+   ">Turnos disponibles<"
+  ],
+  [
+   "}Add shift<",
+   "}Añadir turno<"
+  ],
+  [
+   "}Add employee<",
+   "}Añadir empleado<"
+  ],
+  [
+   "}Send update<",
+   "}Enviar aviso<"
+  ],
+  [
+   "}Time off<",
+   "}Días libres<"
+  ],
+  [
+   ">Things to do<",
+   ">Pendientes<"
+  ],
+  [
+   ">See all<",
+   ">Ver todo<"
+  ],
+  [
+   ">Cover 1 open shift<",
+   ">Cubre 1 turno disponible<"
+  ],
+  [
+   ">Next: Sun, Nov 8, 12:00 PM – 8:00 PM<",
+   ">Próximo: dom, 8 nov, 12:00 PM – 8:00 PM<"
+  ],
+  [
+   ">Find cover<",
+   ">Cubrir<"
+  ],
+  [
+   ">Not clocked in · shift began 7:30 AM<",
+   ">Sin ponchar · el turno empezó a las 7:30 AM<"
+  ],
+  [
+   ">Today<",
+   ">Hoy<"
+  ],
+  [
+   ">See everyone<",
+   ">Ver a todos<"
+  ],
+  [
+   ">People today<",
+   ">Personas hoy<"
+  ],
+  [
+   ">Scheduled<",
+   ">Programado<"
+  ],
+  [
+   ">Peak, 12 PM<",
+   ">Máximo, 12 p. m.<"
+  ],
+  [
+   ">People scheduled by hour<",
+   ">Personas programadas por hora<"
+  ],
+  [
+   ">Now<",
+   ">Ahora<"
+  ],
+  [
+   ">11 AM<",
+   ">11 a. m.<"
+  ],
+  [
+   ">3 PM<",
+   ">3 p. m.<"
+  ],
+  [
+   ">Not clocked in · 15 min<",
+   ">Sin ponchar · 15 min<"
+  ],
+  [
+   ">Scheduled payday<",
+   ">Día de pago programado<"
+  ],
+  [
+   ">In 6 days<",
+   ">En 6 días<"
+  ],
+  [
+   ">Friday, Nov 13<",
+   ">viernes, 13 nov<"
+  ],
+  [
+   ">Pay period Nov 2–8<",
+   ">Período de pago 2–8 de nov.<"
+  ],
+  [
+   ">Approve timecards<",
+   ">Aprobar tarjetas de tiempo<"
+  ],
+  [
+   ">From Mon, Nov 9<",
+   ">Desde el lun, 9 nov<"
+  ],
+  [
+   ">Prepare payroll<",
+   ">Preparar nómina<"
+  ],
+  [
+   ">This week<",
+   ">Esta semana<"
+  ],
+  [
+   ">Schedule<",
+   ">Horario<"
+  ],
+  [
+   ">Planned<",
+   ">Planificado<"
+  ],
+  [
+   ">Shifts<",
+   ">Turnos<"
+  ],
+  [
+   ">Staff<",
+   ">Personal<"
+  ],
+  [
+   ">Staffing <",
+   ">Cobertura <"
+  ],
+  [
+   ">168 h of 176 h<",
+   ">168 h de 176 h<"
+  ],
+  [
+   ">Shifts by day<",
+   ">Turnos por día<"
+  ],
+  [
+   ">Mon<",
+   ">lun<"
+  ],
+  [
+   ">Tue<",
+   ">mar<"
+  ],
+  [
+   ">Wed<",
+   ">mié<"
+  ],
+  [
+   ">Thu<",
+   ">jue<"
+  ],
+  [
+   ">Fri<",
+   ">vie<"
+  ],
+  [
+   ">Sat<",
+   ">sáb<"
+  ],
+  [
+   ">Sun<",
+   ">dom<"
+  ]
+ ],
+ "SCR_SCHED": [
+  [
+   ">Schedule<",
+   ">Horario<"
+  ],
+  [
+   ">Saturday, November 7<",
+   ">sábado, 7 de noviembre<"
+  ],
+  [
+   ">Publish<",
+   ">Publicar<"
+  ],
+  [
+   "}Add shift<",
+   "}Añadir turno<"
+  ],
+  [
+   ">Nov 2–8<",
+   ">2–8 de nov.<"
+  ],
+  [
+   "}Published<",
+   "}Publicado<"
+  ],
+  [
+   ">Draft<",
+   ">Borrador<"
+  ],
+  [
+   ">Covered this week<",
+   ">Cubierto esta semana<"
+  ],
+  [
+   ">Staffing <",
+   ">Cobertura <"
+  ],
+  [
+   ">168 h of 176 h{",
+   ">168 h de 176 h{"
+  ],
+  [
+   ">Published<",
+   ">Publicado<"
+  ],
+  [
+   ">Open<",
+   ">Disponible<"
+  ],
+  [
+   ">5 people · 168 h<",
+   ">5 personas · 168 h<"
+  ],
+  [
+   ">Mon 2<",
+   ">lun 2<"
+  ],
+  [
+   ">Tue 3<",
+   ">mar 3<"
+  ],
+  [
+   ">Wed 4<",
+   ">mié 4<"
+  ],
+  [
+   ">Thu 5<",
+   ">jue 5<"
+  ],
+  [
+   ">Fri 6<",
+   ">vie 6<"
+  ],
+  [
+   ">Sat 7<",
+   ">sáb 7<"
+  ],
+  [
+   ">Sun 8<",
+   ">dom 8<"
+  ],
+  [
+   ">Open shifts<",
+   ">Turnos disponibles<"
+  ],
+  [
+   ">1 open{",
+   ">1 disponible{"
+  ],
+  [
+   ">Register<",
+   ">Caja<"
+  ],
+  [
+   ">Kitchen<",
+   ">Cocina<"
+  ]
+ ],
+ "SCR_TIMECARDS_D": [
+  [
+   ">Timecards<",
+   ">Tarjetas de tiempo<"
+  ],
+  [
+   ">Nov 2–8 · 5 people · Approval opens Mon, Nov 9<",
+   ">2–8 de nov. · 5 personas · La aprobación abre el lun, 9 nov<"
+  ],
+  [
+   ">This week<",
+   ">Esta semana<"
+  ],
+  [
+   ">Last week<",
+   ">Semana pasada<"
+  ],
+  [
+   ">Earlier<",
+   ">Anteriores<"
+  ],
+  [
+   ">All <",
+   ">Todos <"
+  ],
+  [
+   ">In progress <",
+   ">En curso <"
+  ],
+  [
+   ">Approved <",
+   ">Aprobadas <"
+  ],
+  [
+   ">Person<",
+   ">Persona<"
+  ],
+  [
+   ">Recorded<",
+   ">Registrado<"
+  ],
+  [
+   ">Breaks<",
+   ">Descansos<"
+  ],
+  [
+   ">Status<",
+   ">Estado<"
+  ],
+  [
+   ">Clocked in now<",
+   ">En turno ahora<"
+  ],
+  [
+   ">In progress<",
+   ">En curso<"
+  ],
+  [
+   ">Time exports<",
+   ">Exportaciones de tiempo<"
+  ],
+  [
+   ">Download hours for payroll<",
+   ">Descarga las horas para la nómina<"
+  ],
+  [
+   ">Time corrections<",
+   ">Correcciones de tiempo<"
+  ],
+  [
+   ">Fixes people asked for<",
+   ">Arreglos que pidió tu equipo<"
+  ]
+ ],
+ "SCR_PAYROLL_D": [
+  [
+   ">Payroll<",
+   ">Nómina<"
+  ],
+  [
+   ">Calculate pay and share statements. You pay your team outside NEVORA.<",
+   ">Calcula el pago y comparte los talonarios. Tú le pagas a tu equipo fuera de NEVORA.<"
+  ],
+  [
+   ">Pay runs<",
+   ">Nóminas<"
+  ],
+  [
+   ">Time exports<",
+   ">Exportaciones de tiempo<"
+  ],
+  [
+   ">Settings<",
+   ">Configuración<"
+  ],
+  [
+   ">Weekly payroll<",
+   ">Nómina semanal<"
+  ],
+  [
+   ">Calculated<",
+   ">Calculado<"
+  ],
+  [
+   ">Nov 2–8 · Scheduled payday Fri, Nov 13<",
+   ">2–8 de nov. · Día de pago programado: vie, 13 nov<"
+  ],
+  [
+   ">Employee amounts<",
+   ">Montos por empleado<"
+  ],
+  [
+   ">Gross pay<",
+   ">Pago bruto<"
+  ],
+  [
+   ">5 people<",
+   ">5 personas<"
+  ],
+  [
+   ">Up next<",
+   ">A continuación<"
+  ],
+  [
+   ">Timecards<",
+   ">Tarjetas de tiempo<"
+  ],
+  [
+   ">Approved Mon, Nov 9<",
+   ">Aprobadas el lun, 9 nov<"
+  ],
+  [
+   ">Prepare payroll<",
+   ">Preparar nómina<"
+  ],
+  [
+   ">Bring in approved time for this period<",
+   ">Trae el tiempo aprobado de este período<"
+  ],
+  [
+   ">Review pay<",
+   ">Revisar pago<"
+  ],
+  [
+   ">Hours, rates and deductions<",
+   ">Horas, tarifas y deducciones<"
+  ],
+  [
+   ">Approve payroll<",
+   ">Aprobar nómina<"
+  ],
+  [
+   ">Then share pay statements<",
+   ">Luego comparte los talonarios<"
+  ]
+ ],
+ "SCR_TEAM_D": [
+  [
+   ">Team<",
+   ">Equipo<"
+  ],
+  [
+   ">5 employees · 2 working now<",
+   ">5 empleados · 2 trabajando ahora<"
+  ],
+  [
+   "}Add<",
+   "}Añadir<"
+  ],
+  [
+   "}Search people<",
+   "}Buscar personas<"
+  ],
+  [
+   ">Employees<",
+   ">Empleados<"
+  ],
+  [
+   ">All<",
+   ">Todos<"
+  ],
+  [
+   ">On the clock <",
+   ">En turno <"
+  ],
+  [
+   ">Not clocked in <",
+   ">Sin ponchar <"
+  ],
+  [
+   ">Off today <",
+   ">Libre hoy <"
+  ],
+  [
+   ">Clocked in<",
+   ">En turno<"
+  ],
+  [
+   ">Register<",
+   ">Caja<"
+  ],
+  [
+   ">Kitchen<",
+   ">Cocina<"
+  ],
+  [
+   ">Not clocked in · 15 min<",
+   ">Sin ponchar · 15 min<"
+  ],
+  [
+   ">Team tools<",
+   ">Herramientas del equipo<"
+  ],
+  [
+   ">Hours this week<",
+   ">Horas esta semana<"
+  ],
+  [
+   ">Scheduled hours for each person<",
+   ">Horas programadas de cada persona<"
+  ],
+  [
+   ">Availability<",
+   ">Disponibilidad<"
+  ],
+  [
+   ">Who can work and when<",
+   ">Quién puede trabajar y cuándo<"
+  ],
+  [
+   ">Help someone sign in<",
+   ">Ayuda a alguien a entrar<"
+  ],
+  [
+   ">Reset a password or Clocker PIN<",
+   ">Restablece una contraseña o un PIN de Clocker<"
+  ]
+ ],
+ "SCR_RONDO_D": [
+  [
+   "}More<",
+   "}Más<"
+  ],
+  [
+   ">See what needs your attention, then investigate your options.<",
+   ">Mira qué necesita tu atención y luego investiga tus opciones.<"
+  ],
+  [
+   ">Needs your attention<",
+   ">Necesita tu atención<"
+  ],
+  [
+   "}Check again<",
+   "}Revisar de nuevo<"
+  ],
+  [
+   ">Today’s staffing and recorded-punch issues. Your briefing choices do not change schedules or time records.<",
+   ">Asuntos de personal y de ponches registrados de hoy. Lo que elijas en este resumen no cambia horarios ni registros de tiempo.<"
+  ],
+  [
+   ">Check shifts without a clock-in<",
+   ">Revisa los turnos sin ponche de entrada<"
+  ],
+  [
+   ">Main Street · Sat, Nov 7 · Observed 7:45 AM<",
+   ">Main Street · sáb, 7 nov · Observado 7:45 AM<"
+  ],
+  [
+   ">1 published shift started without a recorded clock-in. Verify attendance before choosing coverage.<",
+   ">1 turno publicado empezó sin un ponche de entrada registrado. Verifica la asistencia antes de escoger cobertura.<"
+  ],
+  [
+   ">Published shifts and recorded punches<",
+   ">Turnos publicados y ponches registrados<"
+  ],
+  [
+   ">Review source<",
+   ">Ver fuente<"
+  ],
+  [
+   ">Track this issue<",
+   ">Dar seguimiento<"
+  ],
+  [
+   ">Later · 1 hour<",
+   ">Más tarde · 1 hora<"
+  ],
+  [
+   ">Not relevant today<",
+   ">No aplica hoy<"
+  ],
+  [
+   ">Coverage · Draft only<",
+   ">Cobertura · Solo borrador<"
+  ],
+  [
+   ">Review draft changes<",
+   ">Revisar cambios del borrador<"
+  ],
+  [
+   ">Waiting for you<",
+   ">Te espera<"
+  ],
+  [
+   ">Sun, Nov 8 · Eastern time<",
+   ">dom, 8 nov · Hora del este<"
+  ],
+  [
+   ">Main Street · Register<",
+   ">Main Street · Caja<"
+  ],
+  [
+   ">This assignment is added as drafts. Existing shifts stay as they are, and publishing is a separate decision.<",
+   ">Esta asignación se añade como borrador. Los turnos existentes no cambian, y publicar es una decisión aparte.<"
+  ],
+  [
+   ">I checked these assignments and want to save them as drafts.<",
+   ">Revisé estas asignaciones y quiero guardarlas como borradores.<"
+  ],
+  [
+   ">Save 1 draft assignment<",
+   ">Guardar 1 borrador<"
+  ],
+  [
+   ">Back to comparison<",
+   ">Volver a la comparación<"
+  ],
+  [
+   ">Conversation<",
+   ">Conversación<"
+  ],
+  [
+   ">You<",
+   ">Tú<"
+  ],
+  [
+   ">Who can cover the open shift on Sunday?<",
+   ">¿Quién cubre el turno del domingo?<"
+  ],
+  [
+   ">Dana Kim is off Sunday and at 32 h this week, so the shift brings her to 40 h. Ana Colón is already at 40 h.<",
+   ">Dana Kim está libre el domingo y lleva 32 h esta semana, así que el turno la lleva a 40 h. Ana Colón ya tiene 40 h.<"
+  ],
+  [
+   ">Published schedule · Nov 2–8 · Checked 7:46 AM<",
+   ">Horario publicado · 2–8 de nov. · Revisado 7:46 AM<"
+  ],
+  [
+   ">Your question<",
+   ">Tu pregunta<"
+  ],
+  [
+   ">0/2000 characters<",
+   ">0/2000 caracteres<"
+  ],
+  [
+   ">Ask<",
+   ">Preguntar<"
+  ],
+  [
+   ">Weekly plan<",
+   ">Plan semanal<"
+  ],
+  [
+   ">Company knowledge<",
+   ">Conocimiento de la empresa<"
+  ],
+  [
+   ">Business records<",
+   ">Registros del negocio<"
+  ],
+  [
+   ">Owner priorities<",
+   ">Prioridades del dueño<"
+  ],
+  [
+   ">Save what matters to you for future investigations.<",
+   ">Guarda lo que te importa para futuras investigaciones.<"
+  ],
+  [
+   ">Your priorities<",
+   ">Tus prioridades<"
+  ],
+  [
+   ">Keep two people on the counter at lunch. Keep everyone at 40 h or under.<",
+   ">Mantén dos personas en el mostrador a la hora de almuerzo. Nadie pasa de 40 h.<"
+  ],
+  [
+   ">72/2000 characters<",
+   ">78/2000 caracteres<"
+  ],
+  [
+   ">Save priorities<",
+   ">Guardar prioridades<"
+  ]
+ ],
+ "SCR_EMP": [
+  [
+   ">Saturday, Nov 7 · Main Street<",
+   ">sábado, 7 nov · Main Street<"
+  ],
+  [
+   ">Good morning, Alexandra<",
+   ">Buenos días, Alexandra<"
+  ],
+  [
+   ">Hours<",
+   ">Horas<"
+  ],
+  [
+   "> of 32 h<",
+   "> de 32 h<"
+  ],
+  [
+   ">worked this week<",
+   ">trabajadas esta semana<"
+  ],
+  [
+   ">Scheduled payday<",
+   ">Día de pago programado<"
+  ],
+  [
+   ">Fri, Nov 13<",
+   ">vie, 13 nov<"
+  ],
+  [
+   ">in 6 days<",
+   ">en 6 días<"
+  ],
+  [
+   ">Next shift<",
+   ">Próximo turno<"
+  ],
+  [
+   ">Today<",
+   ">Hoy<"
+  ],
+  [
+   ">Sat, Nov 7 · Barista · Main Street<",
+   ">sáb, 7 nov · Barista · Main Street<"
+  ],
+  [
+   ">Clock in on the Main Street tablet<",
+   ">Poncha en la tableta de Main Street<"
+  ],
+  [
+   ">Take breaks and clock out there too<",
+   ">Los descansos y la salida, ahí también<"
+  ],
+  [
+   ">Shift details<",
+   ">Detalles del turno<"
+  ],
+  [
+   ">Your week<",
+   ">Tu semana<"
+  ],
+  [
+   ">Timecard<",
+   ">Tarjeta de tiempo<"
+  ],
+  [
+   ">Mon<",
+   ">lun<"
+  ],
+  [
+   ">Tue<",
+   ">mar<"
+  ],
+  [
+   ">Wed<",
+   ">mié<"
+  ],
+  [
+   ">Thu<",
+   ">jue<"
+  ],
+  [
+   ">Fri<",
+   ">vie<"
+  ],
+  [
+   ">Sat<",
+   ">sáb<"
+  ],
+  [
+   ">Sun<",
+   ">dom<"
+  ],
+  [
+   ">Hours worked<",
+   ">Horas trabajadas<"
+  ],
+  [
+   ">Scheduled<",
+   ">Programado<"
+  ],
+  [
+   ">Nov 2–8<",
+   ">2–8 de nov.<"
+  ]
+ ],
+ "SCR_EMP_SCHED": [
+  [
+   ">Schedule<",
+   ">Horario<"
+  ],
+  [
+   ">4 shifts · 32 h this week<",
+   ">4 turnos · 32 h esta semana<"
+  ],
+  [
+   "}Availability<",
+   "}Disponibilidad<"
+  ],
+  [
+   ">Nov 9–15<",
+   ">9–15 de nov.<"
+  ],
+  [
+   ">Mon<",
+   ">lun<"
+  ],
+  [
+   ">Tue<",
+   ">mar<"
+  ],
+  [
+   ">Wed<",
+   ">mié<"
+  ],
+  [
+   ">Thu<",
+   ">jue<"
+  ],
+  [
+   ">Fri<",
+   ">vie<"
+  ],
+  [
+   ">Sat<",
+   ">sáb<"
+  ],
+  [
+   ">Sun<",
+   ">dom<"
+  ],
+  [
+   ">Confirm this week<",
+   ">Confirma esta semana<"
+  ],
+  [
+   ">Nov 9–15 · 4 shifts<",
+   ">9–15 de nov. · 4 turnos<"
+  ],
+  [
+   ">Action needed<",
+   ">Requiere acción<"
+  ],
+  [
+   ">Confirm<",
+   ">Confirmar<"
+  ],
+  [
+   ">Coming up<",
+   ">Próximos<"
+  ],
+  [
+   ">Tomorrow<",
+   ">Mañana<"
+  ]
+ ],
+ "SCR_EMP_TIME": [
+  [
+   ">Time<",
+   ">Tiempo<"
+  ],
+  [
+   ">Sat, Nov 7 · Main Street<",
+   ">sáb, 7 nov · Main Street<"
+  ],
+  [
+   ">Past timecards<",
+   ">Tarjetas anteriores<"
+  ],
+  [
+   ">This week<",
+   ">Esta semana<"
+  ],
+  [
+   ">Breaks<",
+   ">Descansos<"
+  ],
+  [
+   ">Right now<",
+   ">Ahora mismo<"
+  ],
+  [
+   ">Clocked in<",
+   ">En turno<"
+  ],
+  [
+   ">Clocked in since 7:58 AM<",
+   ">En turno desde las 7:58 AM<"
+  ],
+  [
+   ">Main Street · 4 h 02 so far<",
+   ">Main Street · 4 h 02 hasta ahora<"
+  ],
+  [
+   ">This week · Nov 2–8<",
+   ">Esta semana · 2–8 de nov.<"
+  ],
+  [
+   ">In progress<",
+   ">En curso<"
+  ],
+  [
+   ">Tue<",
+   ">mar<"
+  ],
+  [
+   ">30 min break<",
+   ">Descanso de 30 min<"
+  ],
+  [
+   ">Wed<",
+   ">mié<"
+  ],
+  [
+   ">Fri<",
+   ">vie<"
+  ],
+  [
+   ">Sat<",
+   ">sáb<"
+  ],
+  [
+   ">7:58 AM – now<",
+   ">7:58 AM – ahora<"
+  ],
+  [
+   ">Fix a missed punch<",
+   ">Arreglar un ponche<"
+  ],
+  [
+   ">Hours include breaks.<",
+   ">Las horas incluyen los descansos.<"
+  ]
+ ],
+ "SCR_EMP_PAY": [
+  [
+   ">Pay<",
+   ">Pago<"
+  ],
+  [
+   "}See your hours<",
+   "}Ver tus horas<"
+  ],
+  [
+   ">Scheduled payday · In 6 days<",
+   ">Día de pago programado · En 6 días<"
+  ],
+  [
+   ">Fri, Nov 13<",
+   ">vie, 13 nov<"
+  ],
+  [
+   ">For work Nov 2–8<",
+   ">Por trabajo del 2–8 de nov.<"
+  ],
+  [
+   ">Last pay statement<",
+   ">Último talonario<"
+  ],
+  [
+   "}Statement ready<",
+   "}Talonario listo<"
+  ],
+  [
+   ">Fri, Nov 6<",
+   ">vie, 6 nov<"
+  ],
+  [
+   ">For work Oct 26–Nov 1<",
+   ">Por trabajo del 26 de oct. – 1 de nov.<"
+  ],
+  [
+   "}View statement<",
+   "}Ver talonario<"
+  ],
+  [
+   ">Earlier<",
+   ">Anteriores<"
+  ],
+  [
+   ">See all<",
+   ">Ver todo<"
+  ],
+  [
+   ">Fri, Oct 30<",
+   ">vie, 30 oct<"
+  ],
+  [
+   ">For work Oct 19–25<",
+   ">Por trabajo del 19–25 de oct.<"
+  ],
+  [
+   ">Fri, Oct 23<",
+   ">vie, 23 oct<"
+  ],
+  [
+   ">For work Oct 12–18<",
+   ">Por trabajo del 12–18 de oct.<"
+  ],
+  [
+   ">Your employer pays you. NEVORA shows your pay statement.<",
+   ">Tu patrono te paga. NEVORA te muestra tu talonario.<"
+  ]
+ ],
+ "SCR_EMP_REQ": [
+  [
+   ">Requests<",
+   ">Solicitudes<"
+  ],
+  [
+   ">Time off<",
+   ">Días libres<"
+  ],
+  [
+   "}Request time off<",
+   "}Pedir días libres<"
+  ],
+  [
+   ">Waiting <",
+   ">En espera <"
+  ],
+  [
+   ">Decided<",
+   ">Decididas<"
+  ],
+  [
+   ">Dec 24<",
+   ">24 dic<"
+  ],
+  [
+   ">Thu · All day<",
+   ">jue · Todo el día<"
+  ],
+  [
+   ">Waiting<",
+   ">En espera<"
+  ],
+  [
+   ">Dec 31<",
+   ">31 dic<"
+  ],
+  [
+   ">Thu · 12:00 PM – 4:00 PM<",
+   ">jue · 12:00 – 4:00 p. m.<"
+  ],
+  [
+   ">Open a request to see its details or withdraw it.<",
+   ">Abre una solicitud para ver sus detalles o retirarla.<"
+  ]
+ ],
+ "SCR_TIME": [
+  [
+   ">Timecards<",
+   ">Tarjetas de tiempo<"
+  ],
+  [
+   ">Nov 2–8 · 5 people · Approval opens Mon, Nov 9<",
+   ">2–8 de nov. · 5 personas · La aprobación abre el lun, 9 nov<"
+  ],
+  [
+   ">This week<",
+   ">Esta semana<"
+  ],
+  [
+   ">Last week<",
+   ">Semana pasada<"
+  ],
+  [
+   ">Earlier<",
+   ">Anteriores<"
+  ],
+  [
+   ">Recorded this week<",
+   ">Registrado esta semana<"
+  ],
+  [
+   ">Clocked in now<",
+   ">En turno ahora<"
+  ],
+  [
+   ">In progress<",
+   ">En curso<"
+  ]
+ ],
+ "SCR_PAY": [
+  [
+   ">Payroll<",
+   ">Nómina<"
+  ],
+  [
+   ">Calculate pay and share statements. You pay your team outside NEVORA.<",
+   ">Calcula el pago y comparte los talonarios. Tú le pagas a tu equipo fuera de NEVORA.<"
+  ],
+  [
+   ">Approved hours<",
+   ">Horas aprobadas<"
+  ],
+  [
+   ">Gross pay<",
+   ">Pago bruto<"
+  ],
+  [
+   ">Nov 2–8<",
+   ">2–8 de nov.<"
+  ],
+  [
+   ">5 people<",
+   ">5 personas<"
+  ],
+  [
+   ">Calculated<",
+   ">Calculado<"
+  ],
+  [
+   ">Scheduled payday Fri, Nov 13<",
+   ">Día de pago: vie, 13 nov<"
+  ]
+ ],
+ "SCR_RONDO": [
+  [
+   ">More<",
+   ">Más<"
+  ],
+  [
+   ">Conversation<",
+   ">Conversación<"
+  ],
+  [
+   ">You<",
+   ">Tú<"
+  ],
+  [
+   ">Who can cover the open shift on Sunday?<",
+   ">¿Quién cubre el turno del domingo?<"
+  ],
+  [
+   ">Dana Kim is off Sunday and at 32 h this week, so the shift brings her to 40 h. Ana Colón is already at 40 h.<",
+   ">Dana Kim está libre el domingo y lleva 32 h esta semana, así que el turno la lleva a 40 h. Ana Colón ya tiene 40 h.<"
+  ],
+  [
+   ">Published schedule · Nov 2–8 · Checked 12:30 PM<",
+   ">Horario publicado · 2–8 de nov. · Revisado 12:30 PM<"
+  ],
+  [
+   ">Your question<",
+   ">Tu pregunta<"
+  ],
+  [
+   ">39/2000 characters<",
+   ">34/2000 caracteres<"
+  ],
+  [
+   ">Ask<",
+   ">Preguntar<"
+  ],
+  [
+   ">Coverage · Draft only<",
+   ">Cobertura · Solo borrador<"
+  ],
+  [
+   ">Review draft changes<",
+   ">Revisar cambios del borrador<"
+  ],
+  [
+   ">Sun, Nov 8 · 12:00 PM – 8:00 PM · Register<",
+   ">dom, 8 nov · 12:00 PM – 8:00 PM · Caja<"
+  ],
+  [
+   ">This assignment is added as drafts. Existing shifts stay as they are, and publishing is a separate decision.<",
+   ">Esta asignación se añade como borrador. Los turnos existentes no cambian, y publicar es una decisión aparte.<"
+  ],
+  [
+   ">I checked these assignments and want to save them as drafts.<",
+   ">Revisé estas asignaciones y quiero guardarlas como borradores.<"
+  ],
+  [
+   ">Save 1 draft assignment<",
+   ">Guardar 1 borrador<"
+  ]
+ ],
+ "SCR_CLOCK_READY": [
+  [
+   ">Choose your name<",
+   ">Elige tu nombre<"
+  ],
+  [
+   "}Search names<",
+   "}Buscar nombre<"
+  ],
+  [
+   ">Not on the list? Use your employee ID.<",
+   ">¿No estás en la lista? Usa tu ID de empleado.<"
+  ],
+  [
+   ">Use employee ID<",
+   ">Usar ID de empleado<"
+  ],
+  [
+   "}Español<",
+   "}English<"
+  ]
+ ],
+ "SCR_CLOCK_PIN": [
+  [
+   ">Enter your PIN<",
+   ">Ingresa tu PIN<"
+  ],
+  [
+   ">Your PIN is not your NEVORA password.<",
+   ">Tu PIN no es tu contraseña de NEVORA.<"
+  ],
+  [
+   ">Clear<",
+   ">Borrar<"
+  ],
+  [
+   ">Continue{",
+   ">Continuar{"
+  ],
+  [
+   "}Español<",
+   "}English<"
+  ]
+ ],
+ "SCR_CLOCK_LIVE": [
+  [
+   ">Hi, Alexandra.<",
+   ">Hola, Alexandra.<"
+  ],
+  [
+   ">Off clock<",
+   ">Fuera de turno<"
+  ],
+  [
+   ">Clock in{",
+   ">Ponchar entrada{"
+  ],
+  [
+   ">Done<",
+   ">Listo<"
+  ],
+  [
+   ">Refresh<",
+   ">Actualizar<"
+  ],
+  [
+   ">This screen clears after 30 seconds.<",
+   ">Esta pantalla se borra después de 30 segundos.<"
+  ]
+ ],
+ "SCR_CLOCK_DONE": [
+  [
+   ">Enter your PIN<",
+   ">Ingresa tu PIN<"
+  ],
+  [
+   ">Your PIN is not your NEVORA password.<",
+   ">Tu PIN no es tu contraseña de NEVORA.<"
+  ],
+  [
+   ">Clear<",
+   ">Borrar<"
+  ],
+  [
+   ">Continue{",
+   ">Continuar{"
+  ],
+  [
+   "}Español<",
+   "}English<"
+  ],
+  [
+   ">Clock in recorded<",
+   ">Entrada registrada<"
+  ],
+  [
+   ">Have a good shift, Alexandra.<",
+   ">Que tengas un buen turno, Alexandra.<"
+  ],
+  [
+   ">This screen clears in 8 seconds.<",
+   ">Esta pantalla se borra en 8 segundos.<"
+  ],
+  [
+   ">Reference{",
+   ">Referencia{"
+  ],
+  [
+   ">Done<",
+   ">Listo<"
+  ]
+ ],
+ "SCR_KDS": [
+  [
+   ">Kitchen · Main Street<",
+   ">Cocina · Main Street<"
+  ],
+  [
+   ">All stations<",
+   ">Todas las estaciones<"
+  ],
+  [
+   ">Grill<",
+   ">Plancha<"
+  ],
+  [
+   ">Bar<",
+   ">Barra<"
+  ],
+  [
+   ">Counter<",
+   ">Mostrador<"
+  ],
+  [
+   ">Bump<",
+   ">Despachar<"
+  ],
+  [
+   ">Pickup · Marisol<",
+   ">Para recoger · Marisol<"
+  ],
+  [
+   ">ham and cheese<",
+   ">jamón y queso<"
+  ],
+  [
+   ">Table 2<",
+   ">Mesa 2<"
+  ],
+  [
+   ">Table 4<",
+   ">Mesa 4<"
+  ],
+  [
+   ">no onion<",
+   ">sin cebolla<"
+  ],
+  [
+   ">Ready<",
+   ">Listo<"
+  ],
+  [
+   ">Pickup · Luis<",
+   ">Para recoger · Luis<"
+  ],
+  [
+   ">Picked up<",
+   ">Recogido<"
+  ],
+  [
+   ">Running low<",
+   ">Se está acabando<"
+  ],
+  [
+   ">Whole milk · 4 gal<",
+   ">Leche entera · 4 gal<"
+  ],
+  [
+   ">Quesitos · 6 left<",
+   ">Quesitos · quedan 6<"
+  ],
+  [
+   ">12 oz cups · 1 sleeve<",
+   ">Vasos de 12 oz · 1 paquete<"
+  ],
+  [
+   ">Concept screen. Relay is in design.<",
+   ">Pantalla de concepto. Relay está en diseño.<"
+  ],
+  [
+   ">Sample orders<",
+   ">Pedidos de muestra<"
+  ]
+ ]
 }

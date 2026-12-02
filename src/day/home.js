@@ -5,7 +5,6 @@
   function rm(){return root.classList.contains('rm')}
   function clamp(v){return v<0?0:v>1?1:v}
   function ss(t){return t*t*(3-2*t)}
-  function hm(m){return Math.floor(m/60)+':'+String(m%60).padStart(2,'0')}
   function money(c){return '$'+(c/100).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})}
 
   /* Scale natural-size devices to their wrappers. */
@@ -119,11 +118,11 @@
     put('rw',nw,function(v){roW.forEach(function(w,k){w.classList.toggle('off',k>=v)})});
     /* 4:00 PM punches land in order */
     var t=R||i>3?5:i<3?0:q<.04?0:Math.min(5,1+Math.floor((q-.04)/.09));
-    put('tm',t,function(v){var sum=0;tmRows.forEach(function(row,k){row.classList.toggle('off',k>=v);if(k<v)sum+=+row.dataset.h});tmTot.textContent=hm(sum)+' h'});
+    put('tm',t,function(v){var sum=0;tmRows.forEach(function(row,k){row.classList.toggle('off',k>=v);if(k<v)sum+=+row.dataset.h});tmTot.textContent=Math.floor(sum/60)+' h'+(sum%60?' '+String(sum%60).padStart(2,'0'):'')});
     /* 10:00 PM pay resolves person by person */
     var y=R||i>4?5:i<4?0:q<.08?0:Math.min(5,1+Math.floor((q-.08)/.08));
     put('py',y,function(v){var sum=0;pyAmt.forEach(function(a,k){var on=k<v;a.classList.toggle('pend',!on);a.textContent=on?money(+a.dataset.v):'—';if(on)sum+=+a.dataset.v});
-      pyTot.textContent=money(sum);pyTop.textContent=v?money(sum):'—';pyChip.textContent=ES?(v<5?'Calculando':'Calculado'):(v<5?'Calculating':'Calculated');pyChip.className='cp '+(v<5?'gy':'gr')});
+      pyTot.textContent=money(sum);pyTop.textContent=v?money(sum):'—';pyChip.textContent=ES?(v<5?'Calculando':'Calculado'):(v<5?'Calculating':'Calculated');pyChip.dataset.state=v<5?'pending':'done'});
   }
   function dayTick(){
     var r=day.getBoundingClientRect(),tot=r.height-innerHeight;
