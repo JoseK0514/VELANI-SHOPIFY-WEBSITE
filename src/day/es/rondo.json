@@ -116,8 +116,8 @@
 "NEVORA revisó el horario de nuevo</div>"
 ],
 [
-"Applied. Dana sees Sunday on her phone</div>",
-"Aplicado. Dana ve el domingo en su teléfono</div>"
+"Saved. Dana sees Sunday when you publish</div>",
+"Guardado. Dana ve el domingo cuando publiques</div>"
 ],
 [
 "<b>Rondo prepares.</b><p>It works out the change from the schedule and the hours.</p>",
@@ -137,7 +137,7 @@
 ],
 [
 "<h3>Today's punches</h3><p>Who clocked in, when, and who hasn't yet.</p><span class=\"ex\">From today's punches</span>",
-"<h3>Las marcas de hoy</h3><p>Quién marcó entrada, a qué hora y quién todavía no.</p><span class=\"ex\">De las marcas de hoy</span>"
+"<h3>Los ponches de hoy</h3><p>Quién ponchó entrada, a qué hora y quién todavía no.</p><span class=\"ex\">De los ponches de hoy</span>"
 ],
 [
 "<h3>The published schedule</h3><p>Who works when, open shifts and days that are short.</p><span class=\"ex\">From the published schedule, Nov 2 – 8</span>",

@@ -1,4 +1,4 @@
-/* NEVORA on the Day design: zoom hero, section bar, highlights, schedule, team fan, time clock, Rondo, timecards, pay. Ported from the approved mockup. */
+/* NEVORA on the Day design: zoom hero, section bar, highlights, schedule, team fan, time clock, Rondo. Ported from the approved mockup. */
 (function(){
   var root=document.documentElement;
   /* Spanish page: the demos speak Spanish (T picks the words by the page language) */
@@ -9,7 +9,6 @@
   function ease(t){return 1-Math.pow(1-t,3)}
   function $(s,c){return (c||document).querySelector(s)}
   function $$(s,c){return [].slice.call((c||document).querySelectorAll(s))}
-  function nowTime(lang){var d=new Date(),h=d.getHours(),m=d.getMinutes();var t=(h%12||12)+':'+String(m).padStart(2,'0');return lang==='es'?t+(h<12?' a. m.':' p. m.'):t+(h<12?' AM':' PM')}
 
   /* Scale natural-size devices to their wrappers. */
   function fit(){
@@ -20,20 +19,18 @@
     });
   }
 
-  /* Live clock on the tablet. */
-  function live(){
-    var d=new Date(),h=d.getHours(),m=d.getMinutes();
-    $$('[data-live-time]').forEach(function(n){n.textContent=(h%12||12)+':'+String(m).padStart(2,'0')});
-    $$('[data-live-mer]').forEach(function(n){n.textContent=n.closest('[data-lang="es"]')?(h<12?'a. m.':'p. m.'):(h<12?'AM':'PM')});
-    $$('[data-live-date]').forEach(function(n){n.textContent=d.toLocaleDateString(n.closest('[data-lang="es"]')?'es-PR':'en-US',{weekday:'long',month:'long',day:'numeric'})});
-    var g=h<12&&h>=4?T('Good morning','Buenos días'):h>=12&&h<18?T('Good afternoon','Buenas tardes'):T('Good evening','Buenas noches');
-    $$('#zh [data-greet]').forEach(function(n){n.textContent=g+', '+n.dataset.greet});
-  }
-
   /* ---------------- hero: zoom into the screen ---------------- */
-  var zh=$('#zh'),pin=$('#zh-pin'),dev=$('#zh-dev'),call=$('#zh-call');
+  var zh=$('#zh'),pin=$('#zh-pin'),dev=$('#zh-dev'),call=$('#zh-call'),notes=$$('span[data-at]',call);
+  /* Each callout names the part of the screen it points at (data-at) and is placed from that part's own position, so a change to the screen cannot leave a label over the wrong thing. */
+  function target(k){return $(k==='stats'?'[data-stats]':'[data-card="'+k+'"]',dev)}
+  function place(){
+    var c=call.getBoundingClientRect();
+    notes.forEach(function(n){var t=target(n.dataset.at);if(!t)return;var r=t.getBoundingClientRect();
+      n.style.left=Math.max(12,Math.min(c.width-n.offsetWidth-12,n.dataset.edge==='end'?r.right-c.left-n.offsetWidth-18:r.left-c.left+18)).toFixed(0)+'px';
+      n.style.top=Math.max(12,Math.min(c.height-n.offsetHeight-12,r.top-c.top-n.offsetHeight*.72)).toFixed(0)+'px'});
+  }
   function heroTick(){
-    if(rm()){dev.style.removeProperty('--zs');dev.style.removeProperty('--zy');dev.style.opacity='';pin.style.removeProperty('--zbg');call.classList.remove('show');return}
+    if(rm()||innerWidth<=600){dev.style.removeProperty('--zs');dev.style.removeProperty('--zy');dev.style.opacity='';pin.style.removeProperty('--zbg');call.classList.remove('show');return}
     var r=zh.getBoundingClientRect(),ph=pin.offsetHeight,tot=r.height-ph;
     var p=clamp((52-r.top)/tot);
     var w=dev.offsetWidth,sw=w*1280/1500,sh=w*800/1500;
@@ -44,7 +41,7 @@
     dev.style.setProperty('--zy',dy.toFixed(1));
     dev.style.opacity=(1-out).toFixed(3);
     pin.style.setProperty('--zbg','rgba(6,64,60,'+(clamp((p-.15)/.5)*(1-out)).toFixed(3)+')');
-    call.classList.toggle('show',p>.78&&p<.92);
+    var show=p>.78&&p<.92;if(show)place();call.classList.toggle('show',show);
   }
 
   /* ---------------- local nav: section spy + dark ---------------- */
@@ -68,10 +65,12 @@
   tr.addEventListener('scroll',hlState,{passive:true});
 
   /* ---------------- schedule: publish ---------------- */
-  var pub=$('#pub'),chip=$('#sd-chip'),toasts=$('#toasts'),sst=$('#sd-status');
+  var pub=$('#pub'),chip=$('#sd-chip'),toasts=$('#toasts'),sst=$('#sd-status'),sds=$('#sd-scr .nv-screen');
+  /* the drawn Schedule follows the button: its draft shifts and Draft status become published ones */
+  function sdState(on){sds.dataset.state=on?'published':'draft';$$('.n-shift',sds).forEach(function(s){if(on)s.removeAttribute('data-draft');else s.setAttribute('data-draft','')})}
   var S4=T('4 shifts · 32 h','4 turnos · 32 h'),PEOPLE=[['AC','Ana Colón',T('5 shifts · 40 h','5 turnos · 40 h')],['DK','Dana Kim',S4],['AR','Alexandra Rivera',S4],['JT','Jordan Torres',S4],['LM','Luis Medina',S4]];
   pub.addEventListener('click',function(){
-    pub.disabled=true;pub.textContent=T('Published','Publicado');chip.textContent=T('Published','Publicado');chip.className='cp te';
+    pub.disabled=true;pub.textContent=T('Published','Publicado');chip.textContent=T('Published','Publicado');chip.className='cp te';sdState(true);
     toasts.innerHTML='';
     PEOPLE.forEach(function(p,i){
       var t=document.createElement('div');t.className='toast';
@@ -81,84 +80,64 @@
       setTimeout(function(){t.classList.add('out')},3200+i*90);
     });
     sst.innerHTML=T('5 people notified. Each sees their own shifts. ','5 personas notificadas. Cada una ve sus propios turnos. ')+'<button class="reset" type="button" id="sd-reset">'+T('Reset the demo','Reiniciar la demostración')+'</button>';
-    $('#sd-reset').addEventListener('click',function(){pub.disabled=false;pub.textContent=T('Publish','Publicar');chip.textContent=T('Not published','Sin publicar');chip.className='cp gy';toasts.innerHTML='';sst.textContent='';pub.focus()});
+    $('#sd-reset').addEventListener('click',function(){pub.disabled=false;pub.textContent=T('Publish','Publicar');chip.textContent=T('Not published','Sin publicar');chip.className='cp gy';sdState(false);toasts.innerHTML='';sst.textContent='';pub.focus()});
   });
 
-  /* ---------------- time clock (works in the iPad and as a card on phones) ---------------- */
-  var ES={'TIME CLOCK':'REGISTRO DE TIEMPO','Enter your PIN':'Ingresa tu PIN','Clear':'Borrar','Continue':'Continuar','Your PIN is separate from your portal password.':'Tu PIN es distinto de tu contraseña del portal.','Done':'Listo','Tablet registered · Main Street iPad':'Tableta registrada · iPad de Main Street'};
-  var kios=[];
+  /* ---------------- time clock: the library's Clocker screen, made to work (in the iPad, and as a card on phones) ----------------
+     Both languages are in the page as two panes; the language button swaps them. The scene's data-ck is the state:
+     0 to 4 digits typed, 5 the person's card, 6 Clock in pressed, 7 the receipt. Nothing is sent anywhere. */
+  var PIN_ERR={en:'PIN not recognized. Try again or ask your manager to check your PIN.',es:'PIN no reconocido. Inténtalo de nuevo o pide a tu gerente que revise tu PIN.'};
   function makeKiosk(el){
-    var st={pin:'',lang:ESP?'es':'en',inAt:null,timer:0};
-    var dots=$$('.pin i',el),pinBox=$('.pin',el),msg=$('.kmsg',el),cont=$('.cont',el),vPin=$('.kv-pin',el),vDone=$('.kv-done',el),okc=$('.okc',el),kt=$('.kd-t',el),ks=$('.kd-s',el),lb=$('.lang-b span',el);
-    function tr(s){return st.lang==='es'&&ES[s]?ES[s]:s}
-    function texts(){
-      $$('[data-t]',el).forEach(function(n){n.textContent=tr(n.dataset.t)});
-      lb.textContent=st.lang==='es'?'English':'Español';lb.lang=st.lang==='es'?'en':'es';
-      el.setAttribute('data-lang',st.lang);el.setAttribute('lang',st.lang);live();
+    var lang=el.getAttribute('data-lang')||'en',pin='',step=0,timer=0,press=0;
+    function pane(){return $('[data-pane="'+lang+'"]',el)}
+    function setCk(v){$('.ck-scene',pane()).dataset.ck=v}
+    function help(err){
+      var p=pane(),h=$('[data-pin-help]',p),box=$('[data-pin]',p);
+      if(!h.dataset.t)h.dataset.t=h.textContent;
+      h.textContent=err?PIN_ERR[lang]:h.dataset.t;h.classList.toggle('err',err);
+      box.classList.remove('err');if(err){void box.offsetWidth;box.classList.add('err')}
+      $('[data-pin-live]',p).textContent=err?PIN_ERR[lang]:pin.length?(lang==='es'?pin.length+' de 4 dígitos':pin.length+' of 4 digits'):'';
+      $('[data-pin-continue]',p).setAttribute('aria-disabled',String(pin.length<4));
     }
-    var pinLive=$('[data-pin-live]',el);
-    function draw(){dots.forEach(function(d,i){d.classList.toggle('on',i<st.pin.length)});cont.disabled=st.pin.length<4;if(pinLive)pinLive.textContent=st.pin.length?(st.lang==='es'?st.pin.length+' de 4 dígitos':st.pin.length+' of 4 digits'):''}
-    function reset(){clearTimeout(st.timer);st.pin='';vDone.hidden=true;vPin.hidden=false;msg.classList.remove('err');pinBox.classList.remove('err');msg.textContent=tr('Your PIN is separate from your portal password.');draw()}
-    function key(k){
-      if(!vDone.hidden) return;
-      msg.classList.remove('err');pinBox.classList.remove('err');msg.textContent=tr('Your PIN is separate from your portal password.');
-      if(k==='c')st.pin='';else if(k==='b')st.pin=st.pin.slice(0,-1);else if(st.pin.length<4)st.pin+=k;
-      draw();
-    }
+    function focus(sel){var n=$(sel,pane());if(n)n.focus({preventScroll:true})}
+    function reset(){clearTimeout(timer);clearTimeout(press);pin='';step=0;$$('[data-pane]',el).forEach(function(p){p.hidden=p.dataset.pane!==lang});el.setAttribute('data-lang',lang);setCk(0);help(false)}
+    function key(k){if(step!==0)return;if(k==='clear')pin='';else if(k==='back')pin=pin.slice(0,-1);else if(pin.length<4)pin+=k;setCk(pin.length);help(false)}
     function go(){
-      if(st.pin.length<4) return;
-      if(st.pin==='0000'){
-        st.pin='';draw();msg.textContent=st.lang==='es'?'PIN no reconocido en esta ubicación. Inténtalo de nuevo o pregunta a tu gerente.':'PIN not recognized for this location. Try again or ask your manager.';
-        msg.classList.add('err');void pinBox.offsetWidth;pinBox.classList.add('err');return;
-      }
-      var out=!!st.inAt;
-      if(out){
-        var mins=Math.max(1,Math.round((Date.now()-st.inAt)/60000));st.inAt=null;
-        kt.textContent=st.lang==='es'?'Salida registrada':'Clock-out recorded';
-        ks.textContent=(st.lang==='es'?'Duración del turno: ':'Shift length: ')+Math.floor(mins/60)+':'+String(mins%60).padStart(2,'0');
-      }else{
-        st.inAt=Date.now();
-        kt.textContent=st.lang==='es'?'Entrada registrada':'Clock-in recorded';
-        ks.textContent=(st.lang==='es'?'Registrada a las ':'Recorded at ')+nowTime(st.lang);
-      }
-      okc.classList.toggle('out',out);
-      vPin.hidden=true;vDone.hidden=false;
-      var d=$('.done',el);d.focus({preventScroll:true});
-      st.timer=setTimeout(reset,8000);
+      if(step!==0||pin.length<4)return;
+      if(pin==='0000'){pin='';setCk(0);help(true);return}
+      step=5;setCk(5);focus('.readyc [data-action="clock-in"]');timer=setTimeout(reset,30000);
     }
-    $$('.keys button',el).forEach(function(b){b.addEventListener('click',function(){key(b.dataset.k)})});
-    cont.addEventListener('click',go);
-    $('.done',el).addEventListener('click',function(){reset();var k=$('.keys button',el);if(k)k.focus({preventScroll:true})});
-    $('.lang-b',el).addEventListener('click',function(){st.lang=st.lang==='en'?'es':'en';texts();if(!vDone.hidden)reset()});
+    function clockIn(){
+      if(step!==5)return;clearTimeout(timer);step=6;setCk(6);
+      press=setTimeout(function(){step=7;setCk(7);focus('.donec [data-done]');timer=setTimeout(reset,8000)},rm()?0:220);
+    }
+    function button(n,fn,label){n.setAttribute('role','button');n.tabIndex=0;if(label)n.setAttribute('aria-label',label);n.addEventListener('click',fn)}
+    $$('[data-pane]',el).forEach(function(p){
+      var es=p.dataset.pane==='es';
+      $$('[data-pin-key]',p).forEach(function(b){button(b,function(){key(b.dataset.pinKey)},b.dataset.pinKey==='back'?(es?'Borrar un dígito':'Delete digit'):'')});
+      button($('[data-pin-continue]',p),go);
+      button($('.readyc [data-action="clock-in"]',p),clockIn);
+      $$('[data-done]',p).forEach(function(b){button(b,function(){reset();focus('[data-pin-key]')})});
+      button($('[data-lang-toggle]',p),function(){lang=lang==='en'?'es':'en';reset();focus('[data-lang-toggle]')});
+    });
     el.addEventListener('keydown',function(e){
+      var b=e.target.closest&&e.target.closest('[role="button"]');
       if(/^[0-9]$/.test(e.key)){key(e.key);e.preventDefault()}
-      else if(e.key==='Backspace'){key('b');e.preventDefault()}
-      else if(e.key==='Enter'&&!cont.disabled&&vDone.hidden){go();e.preventDefault()}
+      else if(e.key==='Backspace'){key('back');e.preventDefault()}
+      else if(e.key==='Enter'&&step===0&&pin.length===4){go();e.preventDefault()}
+      else if((e.key==='Enter'||e.key===' ')&&b){b.click();e.preventDefault()}
+      else if(e.key==='Enter'&&step===5){clockIn();e.preventDefault()}
       else if(e.key==='Escape'){reset()}
     });
-    draw();if(st.lang!=='en')texts();
-    return {el:el};
+    reset();
   }
-  var k1=$('[data-kio]');
-  var km=$('#kio-m');
-  var card=k1.querySelector('.ckc').cloneNode(true);
-  var wrapM=document.createElement('div');wrapM.className='nv kio';wrapM.style.cssText='background:transparent;height:auto';
-  wrapM.appendChild(card);km.appendChild(wrapM);
-  kios.push(makeKiosk(k1),makeKiosk(wrapM));
-
-  /* ---------------- timecards: approve ---------------- */
-  var tcb=$('#tc-ok'),tcRows=$$('.tcard .r'),tcp=$('#tc-pill'),tcs=$('#tc-st');
-  tcb.addEventListener('click',function(){
-    tcb.disabled=true;tcb.textContent=T('Approved','Aprobado');
-    tcRows.forEach(function(r,i){setTimeout(function(){r.classList.add('is-ok');var s=r.querySelector('.wk small');if(s)s.textContent=T('approved','aprobado')},rm()?0:i*120)});
-    setTimeout(function(){tcp.textContent=T('Approved','Aprobado');tcp.style.background='#E7F4EC';tcp.style.color='#1D6B45';tcs.textContent=T('Approved. Ready for payroll.','Aprobado. Listo para la nómina.')},rm()?0:650);
-  });
-
-  /* ---------------- pay statement language ---------------- */
-  $$('#stmt .seg2 button').forEach(function(b){b.addEventListener('click',function(){
-    var l=b.dataset.l;$$('#stmt .seg2 button').forEach(function(x){x.setAttribute('aria-pressed',String(x===b))});
-    $$('#stmt [data-en]').forEach(function(n){n.textContent=n.dataset[l]});$('#stmt').setAttribute('lang',l);
-  })});
+  var k1=$('[data-kio]'),km=$('#kio-m');
+  if(k1){
+    /* phones get the same cards without the iPad around them */
+    var f=document.createElement('div');f.className='fit';f.setAttribute('data-nw','536');
+    f.appendChild(k1.cloneNode(true));km.appendChild(f);
+    makeKiosk(k1);makeKiosk(f.firstChild);
+  }
 
   /* ---------------- team phones fan out ---------------- */
   var fan=$('#fan');
@@ -168,11 +147,11 @@
   var ANS=[
     {lang:'en',who:'Rondo',text:'Jordan Torres was due at 7:30 and hasn’t clocked in. Alexandra Rivera starts at 8:00. Sunday has one open register shift, 12:00 to 8:00.',src:'From today’s punches and the published schedule'},
     {lang:'en',who:'Rondo',text:'Dana Kim is off on Sunday and at 32 hours this week, so this shift brings her to 40. Ana Colón is already at 40.',src:'From the published schedule, Nov 2 – 8',prep:{t:'Add Dana Kim on Sunday, November 8',d:'Register, 12:00 to 8:00, with Luis Medina.'}},
-    {lang:'es',who:'Rondo',text:'Solo Jordan Torres. El sábado marcó entrada a las 7:52 y su turno empezaba a las 7:30.',src:'Registros de tiempo, 2 – 8 de nov.'}
+    {lang:'es',who:'Rondo',text:'Solo Jordan Torres. El sábado ponchó entrada a las 7:52 y su turno empezaba a las 7:30.',src:'Tarjetas de tiempo, 2 – 8 de nov.'}
   ];
   /* the Spanish page mirrors the English one: two questions in Spanish, one in English */
   if(ESP)ANS=[
-    {lang:'es',who:'Rondo',text:'Jordan Torres debía entrar a las 7:30 y no ha marcado entrada. Alexandra Rivera empieza a las 8:00. El domingo hay un turno abierto en caja, de 12:00 a 8:00.',src:'De las marcas de hoy y el horario publicado'},
+    {lang:'es',who:'Rondo',text:'Jordan Torres debía entrar a las 7:30 y no ha ponchado entrada. Alexandra Rivera empieza a las 8:00. El domingo hay un turno abierto en caja, de 12:00 a 8:00.',src:'De los ponches de hoy y el horario publicado'},
     {lang:'es',who:'Rondo',text:'Dana Kim está libre el domingo y lleva 32 horas esta semana, así que este turno la lleva a 40. Ana Colón ya tiene 40.',src:'Del horario publicado, 2 – 8 de nov.',prep:{t:'Añadir a Dana Kim el domingo 8 de noviembre',d:'Caja, 12:00 a 8:00, con Luis Medina.'}},
     {lang:'en',who:'Rondo',text:'Only Jordan Torres. On Saturday he clocked in at 7:52, and his shift started at 7:30.',src:'Timecards, Nov 2 – 8'}
   ];
@@ -182,7 +161,7 @@
     var a=ANS[i],h='<div class="c-a fade" lang="'+a.lang+'"><div class="c-who"><span class="rm-badge">R</span>'+a.who+'</div><p>'+esc(a.text)+'</p><span class="src"><i></i><span>'+esc(a.src)+'</span></span>';
     if(a.prep) h+='<div class="prep"><p class="prep-t">'+esc(a.prep.t)+'</p><p class="d">'+esc(a.prep.d)+'</p><div class="row"><button class="ok" type="button" aria-pressed="false" id="ans-ok">'+T('Approve','Aprobar')+'</button><small id="ans-m">'+T('Nothing changes until you approve.','Nada cambia hasta que apruebes.')+'</small></div></div>';
     ans.innerHTML=h+'</div>';
-    var ok=$('#ans-ok');if(ok)ok.addEventListener('click',function(){ok.setAttribute('aria-pressed','true');ok.textContent=T('Approved','Aprobado');$('#ans-m').textContent=T('Dana is on Sunday, 12:00 to 8:00. Sample only.','Dana cubre el domingo, 12:00 a 8:00. Es solo una muestra.')});
+    var ok=$('#ans-ok');if(ok)ok.addEventListener('click',function(){ok.setAttribute('aria-pressed','true');ok.textContent=T('Approved','Aprobado');$('#ans-m').textContent=T('Dana’s Sunday shift is saved. You publish it when you’re ready. Sample only.','El turno de Dana quedó guardado. Tú decides cuándo publicarlo. Es solo una muestra.')});
   }
   $$('.chips button').forEach(function(b){b.addEventListener('click',function(){
     $$('.chips button').forEach(function(x){x.setAttribute('aria-pressed',String(x===b))});showAns(+b.dataset.q);
@@ -214,7 +193,9 @@
   function tick(){heroTick();navTick();fanTick()}
   var raf=0;addEventListener('scroll',function(){if(!raf)raf=requestAnimationFrame(function(){raf=0;tick()})},{passive:true});
   addEventListener('resize',function(){fit();tick();hlState()});
-  live();setInterval(live,15000);fit();tick();hlState();
+  fit();tick();hlState();
+  /* where a MacBook is wider than the phone and scrolls sideways, start past the app's sidebar, on the part the section is about */
+  $$('.hscroll').forEach(function(h){if(h.scrollWidth>h.clientWidth+8)h.scrollLeft=Math.round(h.scrollWidth*.27)});
   if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){fit();tick()});
 
 })();

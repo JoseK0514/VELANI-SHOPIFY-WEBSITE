@@ -2,7 +2,9 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { routes } from '../src/content.mjs';
 import { renderPage, renderBody, renderShopifyLayout, renderShopifySnippets } from '../src/render.mjs';
-import { dayHeader, dayFooter } from '../src/day.mjs';
+import { dayHeader, dayFooter, dayScreen } from '../src/day.mjs';
+import { withoutScreens } from './support/screens.mjs';
+import { existsSync, readFileSync } from 'node:fs';
 
 const dayRoutes = Object.entries(routes).filter(([, page]) => page.day).map(([path]) => path);
 
@@ -78,14 +80,14 @@ test('About on Day: real routes and facts, one copy button with a fallback, no c
   assert.equal((body.match(/<h1/g) || []).length, 1);
 });
 
-test('Home on Day: the day in five moments, Rondo with approval, starting, plans and both languages', () => {
+test('Home on Day: the day in six moments, Rondo with approval, starting, plans and both languages', () => {
   const html = renderBody('/');
   assert.equal((html.match(/<h1/g) || []).length, 1);
   assert.match(html, /<h1 id="h1">Open to close\.<\/h1>/);
   const order = ['id="hero"', 'id="day"', 'id="rondo"', 'id="nevora"', 'id="start"', 'id="plans"', 'id="lang"'].map(k => html.indexOf(k));
   assert.ok(order.every((v, i) => v > -1 && (i === 0 || v > order[i - 1])), 'sections in order');
-  assert.equal((html.match(/<article class="mo/g) || []).length, 5, 'five moments');
-  assert.equal((html.match(/data-go="\d"/g) || []).length, 5, 'five timeline buttons');
+  assert.equal((html.match(/<article class="mo/g) || []).length, 6, 'six moments: five on Saturday, and Monday when the week has closed');
+  assert.equal((html.match(/data-go="\d"/g) || []).length, 6, 'six timeline buttons');
   assert.match(html, /<button class="ok" type="button" id="ok" aria-pressed="false"/);
   assert.match(html, /Nothing changes until you approve\./);
   assert.match(html, /\$19<small>\/month<\/small>[^]*\$29<small>\/month<\/small>/);
@@ -120,7 +122,28 @@ test('NEVORA on Day: one chapter per job in order, the anchors the header uses, 
   assert.match(html, /Prices are in US dollars and may change before online billing opens\./);
   assert.match(html, /The phone app is coming to the App Store and Google Play\./);
   assert.match(html, /id="sd-chip">Not published</);
-  assert.doesNotMatch(html, /\bDraft\b|claude\.ai|\{\{|custom-development|style="padding-top/);
+  assert.match(html, /data-screen="owner-schedule"[^>]*data-state="draft" data-week="2026-11-09"/, 'the Publish demo is the Schedule screen of the week it names');
+  // The Schedule screen says Draft, as the product does. The page's own words do not.
+  assert.doesNotMatch(withoutScreens(html), /\bDraft\b/);
+  assert.doesNotMatch(html, /claude\.ai|\{\{|custom-development|style="padding-top/);
+});
+
+test('NEVORA hero: every callout names a part that the Owner screen has', () => {
+  const html = renderBody('/pages/nevora'), owner = dayScreen('SCR_OWNER');
+  const at = [...html.matchAll(/<span data-at="([\w-]+)"[^>]*>/g)].map(m => m[1]);
+  assert.deepEqual(at, ['stats', 'things-to-do', 'payday']);
+  for (const k of at) assert.ok(owner.includes(k === 'stats' ? ' data-stats' : 'data-card="' + k + '"'), k + ' is on the Owner screen');
+  assert.doesNotMatch(html.match(/<div class="zh-call"[^]*?<\/div>/)[0], /style=/, 'callouts are placed from their targets, not by fixed positions');
+});
+
+test('the app typeface is self-hosted, with its licence', () => {
+  const css = readFileSync(new URL('../src/day/devices.css', import.meta.url), 'utf8');
+  const face = css.match(/@font-face\{[^}]*\}/g) || [];
+  assert.equal(face.length, 1);
+  assert.match(face[0], /src:url\(nevora-inter-latin\.woff2\) format\("woff2"\)/);
+  assert.doesNotMatch(css, /url\(\s*["']?(?:https?:)?\/\//, 'no font or image from another origin');
+  assert.ok(existsSync(new URL('../public/assets/nevora-inter-latin.woff2', import.meta.url)));
+  assert.ok(existsSync(new URL('../docs/licenses/inter-OFL.txt', import.meta.url)));
 });
 
 test('every in-page link on a Day page lands on an element of that page', () => {
@@ -290,7 +313,10 @@ test('Spanish pages draw the app screens in Spanish; English pages keep them in 
   assert.match(pick(renderPage('/pages/es-relay').html), /Para recoger · Marisol/);
   const esRondo = pick(renderPage('/pages/es-rondo').html);
   assert.match(esRondo, /class="nv-screen nv-phone ro-scene"[^]*data-words>Dana Kim está libre/, 'the hero phone keeps the hooks rondo.js plays');
-  for (const path of ['/pages/es', '/pages/es-nevora', '/pages/es-rondo', '/pages/es-relay']) assert.doesNotMatch(pick(renderPage(path).html), /\{\{|(?<!lang="en")>(Home|Schedule|Payroll|Bump|Approve|AM|PM)</, path + ' no English screen labels outside text marked English');
+  // The time clock demo carries both languages; its English pane is marked lang="en" and stays hidden until asked for.
+  const noEnPane = html => { const a = html.indexOf('<div class="kio-pane" data-pane="en" lang="en" hidden>'), b = html.indexOf('<div class="kio-pane" data-pane="es"'); return a < 0 ? html : html.slice(0, a) + html.slice(b); };
+  assert.notEqual(noEnPane(pick(renderPage('/pages/es-nevora').html)), pick(renderPage('/pages/es-nevora').html), 'the English pane is there, and hidden');
+  for (const path of ['/pages/es', '/pages/es-nevora', '/pages/es-rondo', '/pages/es-relay']) assert.doesNotMatch(noEnPane(pick(renderPage(path).html)), /\{\{|(?<!lang="en")>(Home|Schedule|Payroll|Bump|Approve|AM|PM)</, path + ' no English screen labels outside text marked English');
 });
 
 test('share images: every one a page names exists at 1200 by 630, and Spanish pages share Spanish images', async () => {

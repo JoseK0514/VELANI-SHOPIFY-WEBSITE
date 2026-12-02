@@ -33,10 +33,10 @@
   <div class="n-ckmid">
     <div class="n-clock" data-clock><span data-clock-digits {{$a}}-time>{{$time}}</span><small data-clock-meridiem {{$a}}-mer>AM</small></div>
     <span class="n-ckloc n-ckglass">{{I:map-pin}}Main Street</span>
-    <div class="n-ckdate" {{$a}}-date>Saturday, November 7</div>
+    <div class="n-ckdate" data-clock-date>Saturday, November 7</div>
   </div>
   <div class="n-ckfoot">
-    <div class="n-ckstat n-ckglass"><i></i><span><b>Tablet connected</b><small>Eastern time</small><small>Main Street iPad</small></span></div>
+    <div class="n-ckstat n-ckglass"><i></i><span><b>Tablet connected</b><small>New York time</small><small>Main Street iPad</small></span></div>
     <small>Powered by VELANI LLC</small>
   </div>
 </div>
@@ -48,14 +48,14 @@
     {{>PART_TOP}}
     <div class="n-frame">
       <div class="n-hd n-hd-home">
-        <div class="n-eyebrow" data-greet="Carmen">Good morning, Carmen</div>
+        <div class="n-eyebrow">Good morning, Carmen</div>
         <div class="n-h1" data-headline>2 things need you</div>
         <div class="n-date">{{I:calendar-blank}}Saturday, November 7</div>
       </div>
       <div class="n-striprow">
         <div class="n-live n-glass" data-stats>
           <div data-stat="clocked-in"><span class="n-l"><i class="n-dot live"></i>Clocked in</span><span class="n-v"><b data-stat-value>2</b><small>/5</small></span></div>
-          <div data-stat="not-clocked-in"><span class="n-l">Not clocked in</span><span class="n-v"><b data-stat-value>1</b></span></div>
+          <div data-stat="not-clocked-in"><span class="n-l"><i class="n-dot warn"></i>Not clocked in</span><span class="n-v"><b data-stat-value>1</b></span></div>
           <div data-stat="open-shifts"><span class="n-l"><i class="n-dot warn"></i>Open shifts</span><span class="n-v"><b data-stat-value>1</b></span></div>
         </div>
         <div class="n-short"><span class="n-glass">{{I:calendar-plus}}Add shift</span><span class="n-glass">{{I:user-plus}}Add employee</span><span class="n-glass">{{I:megaphone}}Send update</span><span class="n-glass">{{I:calendar-minus}}Time off</span></div>
@@ -63,21 +63,18 @@
       <div class="n-cols n-over">
         <div class="n-col">
           <div class="n-card" data-card="things-to-do">
-            <div class="n-ch"><span class="n-ct">Things to do<span class="n-cn" data-todo-count>2</span></span><span class="n-cl">See all</span></div>
-            <div class="n-row" data-todo="open-shift"><span class="n-ico am">{{I:calendar-blank:duotone}}</span><div class="n-tx"><div class="n-t">Cover 1 open shift</div><div class="n-s">Next: Sun, Nov 8, 12:00 PM – 8:00 PM</div></div><span class="n-btn lg ws" data-action="find-cover">Find cover</span></div>
+            <div class="n-ch"><span class="n-ct">Things to do</span><span class="n-cl">See all</span></div>
+            <div class="n-row" data-todo="open-shift"><span class="n-ico am">{{I:calendar-blank:duotone}}</span><div class="n-tx"><div class="n-t">Cover an open shift</div><div class="n-s">Next: Sun, Nov 8, 12:00 PM – 8:00 PM</div></div><span class="n-btn lg ws" data-action="find-cover">Find cover</span></div>
             <div class="n-row ins" data-todo="not-clocked-in"><span class="n-av" data-p="jt" data-ring="late">JT</span><div class="n-tx"><div class="n-t">Jordan Torres</div><div class="n-s">Not clocked in · shift began 7:30 AM</div></div><span class="n-chev">{{I:caret-right}}</span></div>
           </div>
           <div class="n-card" data-card="today">
             <div class="n-ch"><span class="n-ct">Today</span><span class="n-cl">See everyone</span></div>
-            <div class="n-figs"><div><b>5</b><span>People today</span></div><div><b>40 h</b><span>Scheduled</span></div><div><b>5</b><span>Peak, 12 PM</span></div></div>
+            <div class="n-figs"><div><b>5</b><span>People</span></div><div><b>40 h</b><span>Scheduled</span></div><div><b>5</b><span>Peak, 12:00 PM</span></div></div>
             <div class="n-cap">People scheduled by hour</div>
             <div class="n-bars" data-chart="hours" style="--n:13"><i data-state="now" style="height:60%"></i><i style="height:80%"></i><i style="height:80%"></i><i style="height:80%"></i><i style="height:80%"></i><i style="height:100%"></i><i style="height:100%"></i><i style="height:100%"></i><i style="height:80%"></i><i style="height:20%"></i><i style="height:20%"></i><i style="height:20%"></i><i style="height:20%"></i></div>
-            <div class="n-barl" style="--n:13"><span data-now>Now</span><span></span><span></span><span></span><span>11 AM</span><span></span><span></span><span></span><span>3 PM</span><span></span><span></span><span></span><span></span></div>
+            <div class="n-barl" style="--n:13"><span data-now>Now</span><span></span><span></span><span></span><span>11:00 AM</span><span></span><span></span><span></span><span>3:00 PM</span><span></span><span></span><span></span><span></span></div>
           <div class="n-row sep" data-on-now="ac"><span class="n-av" data-p="ac" data-ring="on">AC</span><div class="n-tx"><div class="n-t">Ana Colón</div><div class="n-s">7:00 AM – 3:00 PM</div></div><span class="n-st" data-status><i></i>Clocked in</span></div>
           <div class="n-row sep" data-on-now="dk"><span class="n-av" data-p="dk" data-ring="on">DK</span><div class="n-tx"><div class="n-t">Dana Kim</div><div class="n-s">7:30 AM – 3:30 PM</div></div><span class="n-st" data-status><i></i>Clocked in</span></div>
-          <div class="n-row sep" data-on-now="jt"><span class="n-av" data-p="jt" data-ring="late">JT</span><div class="n-tx"><div class="n-t">Jordan Torres</div><div class="n-s">7:30 AM – 3:30 PM</div></div><span class="n-chip am" data-status>Not clocked in · 15 min</span></div>
-          <div class="n-row sep" data-on-now="ar"><span class="n-av" data-p="ar">AR</span><div class="n-tx"><div class="n-t">Alexandra Rivera</div><div class="n-s">8:00 AM – 4:00 PM</div></div></div>
-          <div class="n-row sep" data-on-now="lm"><span class="n-av" data-p="lm">LM</span><div class="n-tx"><div class="n-t">Luis Medina</div><div class="n-s">12:00 PM – 8:00 PM</div></div></div>
           </div>
         </div>
         <div class="n-col">
@@ -91,7 +88,7 @@
           <div class="n-card" data-card="this-week">
             <div class="n-ch"><span class="n-ct">This week</span><span class="n-cl">Schedule</span></div>
             <div class="n-figs"><div><b>168 h</b><span>Planned</span></div><div><b>21</b><span>Shifts</span></div><div><b>5</b><span>Staff</span></div></div>
-            <div class="n-cov"><span class="n-cov-k">Staffing <b data-short>95%</b></span><span class="n-cov-bar"><i data-short style="width:95%"></i></span><span class="n-cov-d">168 h of 176 h</span></div>
+            <div class="n-cov"><span class="n-cov-k">Staffing <b data-short>95%</b></span><span class="n-cov-bar"><i data-short style="width:95%"></i></span><span class="n-cov-d">168 h of 176 h<span class="n-info">{{I:info}}</span></span></div>
             <div class="n-cap">Shifts by day</div>
             <div class="n-daysv"><span>3</span><span>3</span><span>3</span><span>3</span><span>3</span><span>5</span><span>1</span></div>
             <div class="n-days" data-chart="days"><i style="height:60%"></i><i style="height:60%"></i><i style="height:60%"></i><i style="height:60%"></i><i style="height:60%"></i><i data-today style="height:100%"></i><i style="height:20%"></i></div>
@@ -114,7 +111,7 @@
         <div class="n-ctl"><span class="n-step n-glass">{{I:caret-left}}<b>Nov 2–8</b>{{I:caret-right}}</span><span class="n-chip ob" data-publish-status><span data-when="published">{{I:check}}Published</span><span data-when="draft">Draft</span></span></div>
       </div>
       <div class="n-card n-over" data-card="week">
-        <div class="n-ghead"><span class="n-ghl">Covered this week</span><span class="n-cov-k">Staffing <b data-short>95%</b></span><span class="n-cov-bar"><i data-short style="width:95%"></i></span><span class="n-cov-d">168 h of 176 h{{I:info}}</span><span class="n-leg"><span><i></i>Published</span><span><i data-k="draft"></i>Draft</span><span><i data-k="open"></i>Open</span></span></div>
+        <div class="n-ghead"><span class="n-ghl">Covered this week</span><span class="n-cov-k">Staffing <b data-short>95%</b></span><span class="n-cov-bar"><i data-short style="width:95%"></i></span><span class="n-cov-d">168 h of 176 h<span class="n-info">{{I:info}}</span></span><span class="n-leg"><span><i></i>Published</span><span><i data-k="draft"></i>Draft</span><span><i data-k="open"></i>Open</span></span></div>
         <div class="n-grid">
           <div class="n-gh n-gh0">5 people · 168 h</div><div class="n-gh"><b>Mon 2</b><small>24 h</small></div><div class="n-gh"><b>Tue 3</b><small>24 h</small></div><div class="n-gh"><b>Wed 4</b><small>24 h</small></div><div class="n-gh"><b>Thu 5</b><small>24 h</small></div><div class="n-gh"><b>Fri 6</b><small>24 h</small></div><div class="n-gh" data-today><b>Sat 7</b><small>40 h</small></div><div class="n-gh"><b>Sun 8</b><small>8 h</small></div>
           <div class="n-gn n-go"><span><b>Open shifts</b></span><span class="n-cn">1</span></div><div class="n-gd"></div><div class="n-gd"></div><div class="n-gd"></div><div class="n-gd"></div><div class="n-gd"></div><div class="n-gd" data-today></div><div class="n-gd"><span class="n-open" data-shift="open-sun">1 open{{I:caret-down}}</span></div>
@@ -123,6 +120,32 @@
           <div class="n-gn" data-person="dk"><span class="n-av" data-p="dk">DK</span><span><b>Dana Kim</b><small data-week-hours>32 h</small></span></div><div class="n-gd"><div class="n-shift" data-shift="dk-mon"><b>7:30<i>a</i> – 3:30<i>p</i></b><span>Register</span></div></div><div class="n-gd"></div><div class="n-gd"><div class="n-shift" data-shift="dk-wed"><b>7:30<i>a</i> – 3:30<i>p</i></b><span>Register</span></div></div><div class="n-gd"><div class="n-shift" data-shift="dk-thu"><b>7:30<i>a</i> – 3:30<i>p</i></b><span>Register</span></div></div><div class="n-gd"></div><div class="n-gd" data-today><div class="n-shift" data-shift="dk-sat"><b>7:30<i>a</i> – 3:30<i>p</i></b><span>Register</span></div></div><div class="n-gd"><div class="n-shift" data-shift="dk-sun" data-draft hidden><b>12<i>p</i> – 8<i>p</i></b><span>Register</span></div></div>
           <div class="n-gn" data-person="jt"><span class="n-av" data-p="jt">JT</span><span><b>Jordan Torres</b><small data-week-hours>32 h</small></span></div><div class="n-gd"><div class="n-shift" data-shift="jt-mon"><b>7:30<i>a</i> – 3:30<i>p</i></b><span>Kitchen</span></div></div><div class="n-gd"><div class="n-shift" data-shift="jt-tue"><b>7:30<i>a</i> – 3:30<i>p</i></b><span>Kitchen</span></div></div><div class="n-gd"></div><div class="n-gd"></div><div class="n-gd"><div class="n-shift" data-shift="jt-fri"><b>7:30<i>a</i> – 3:30<i>p</i></b><span>Kitchen</span></div></div><div class="n-gd" data-today><div class="n-shift" data-shift="jt-sat"><b>7:30<i>a</i> – 3:30<i>p</i></b><span>Kitchen</span></div></div><div class="n-gd"></div>
           <div class="n-gn" data-person="lm"><span class="n-av" data-p="lm">LM</span><span><b>Luis Medina</b><small data-week-hours>32 h</small></span></div><div class="n-gd"></div><div class="n-gd"></div><div class="n-gd"><div class="n-shift" data-shift="lm-wed"><b>12<i>p</i> – 8<i>p</i></b><span>Kitchen</span></div></div><div class="n-gd"><div class="n-shift" data-shift="lm-thu"><b>12<i>p</i> – 8<i>p</i></b><span>Kitchen</span></div></div><div class="n-gd"></div><div class="n-gd" data-today><div class="n-shift" data-shift="lm-sat"><b>12<i>p</i> – 8<i>p</i></b><span>Kitchen</span></div></div><div class="n-gd"><div class="n-shift" data-shift="lm-sun"><b>12<i>p</i> – 8<i>p</i></b><span>Kitchen</span></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!--@SCR_SCHED_NEXT-->
+<div class="nv-screen nv-desk" data-screen="owner-schedule" style="--band:296px" data-state="draft" data-week="2026-11-09">
+  {{>PART_SIDE on=schedule}}
+  <div class="n-main">
+    <div class="n-bandbg"></div>
+    {{>PART_TOP}}
+    <div class="n-frame">
+      <div class="n-hd">
+        <div class="n-hrow"><div><div class="n-h1">Schedule</div><div class="n-sub">Saturday, November 7</div></div><div class="n-acts"><span class="n-btn ob" data-publish>Publish</span><span class="n-btn gl sq">{{I:dots-three}}</span><span class="n-btn ob">{{I:plus}}Add shift</span></div></div>
+        <div class="n-ctl"><span class="n-step n-glass">{{I:caret-left}}<b>Nov 9–15</b>{{I:caret-right}}</span><span class="n-chip ob" data-publish-status><span data-when="published">{{I:check}}Published</span><span data-when="draft">Draft</span></span></div>
+      </div>
+      <div class="n-card n-over" data-card="week">
+        <div class="n-ghead"><span class="n-ghl">Covered this week</span><span class="n-cov-k">Staffing <b data-short>95%</b></span><span class="n-cov-bar"><i data-short style="width:95%"></i></span><span class="n-cov-d">168 h of 176 h<span class="n-info">{{I:info}}</span></span><span class="n-leg"><span><i></i>Published</span><span><i data-k="draft"></i>Draft</span><span><i data-k="open"></i>Open</span></span></div>
+        <div class="n-grid">
+          <div class="n-gh n-gh0">5 people · 168 h</div><div class="n-gh"><b>Mon 9</b><small>24 h</small></div><div class="n-gh"><b>Tue 10</b><small>24 h</small></div><div class="n-gh"><b>Wed 11</b><small>24 h</small></div><div class="n-gh"><b>Thu 12</b><small>24 h</small></div><div class="n-gh"><b>Fri 13</b><small>24 h</small></div><div class="n-gh"><b>Sat 14</b><small>40 h</small></div><div class="n-gh"><b>Sun 15</b><small>8 h</small></div>
+          <div class="n-gn n-go"><span><b>Open shifts</b></span><span class="n-cn">1</span></div><div class="n-gd"></div><div class="n-gd"></div><div class="n-gd"></div><div class="n-gd"></div><div class="n-gd"></div><div class="n-gd"></div><div class="n-gd"><span class="n-open" data-shift="open-sun">1 open{{I:caret-down}}</span></div>
+          <div class="n-gn" data-person="ar"><span class="n-av" data-p="ar">AR</span><span><b>Alexandra Rivera</b><small data-week-hours>32 h</small></span></div><div class="n-gd"></div><div class="n-gd"><div class="n-shift" data-draft data-shift="ar-tue"><b>8<i>a</i> – 4<i>p</i></b><span>Barista</span></div></div><div class="n-gd"><div class="n-shift" data-draft data-shift="ar-wed"><b>8<i>a</i> – 4<i>p</i></b><span>Barista</span></div></div><div class="n-gd"></div><div class="n-gd"><div class="n-shift" data-draft data-shift="ar-fri"><b>8<i>a</i> – 4<i>p</i></b><span>Barista</span></div></div><div class="n-gd"><div class="n-shift" data-draft data-shift="ar-sat"><b>8<i>a</i> – 4<i>p</i></b><span>Barista</span></div></div><div class="n-gd"></div>
+          <div class="n-gn" data-person="ac"><span class="n-av" data-p="ac">AC</span><span><b>Ana Colón</b><small data-week-hours>40 h</small></span></div><div class="n-gd"><div class="n-shift" data-draft data-shift="ac-mon"><b>7<i>a</i> – 3<i>p</i></b><span>Barista</span></div></div><div class="n-gd"><div class="n-shift" data-draft data-shift="ac-tue"><b>7<i>a</i> – 3<i>p</i></b><span>Barista</span></div></div><div class="n-gd"></div><div class="n-gd"><div class="n-shift" data-draft data-shift="ac-thu"><b>7<i>a</i> – 3<i>p</i></b><span>Barista</span></div></div><div class="n-gd"><div class="n-shift" data-draft data-shift="ac-fri"><b>7<i>a</i> – 3<i>p</i></b><span>Barista</span></div></div><div class="n-gd"><div class="n-shift" data-draft data-shift="ac-sat"><b>7<i>a</i> – 3<i>p</i></b><span>Barista</span></div></div><div class="n-gd"></div>
+          <div class="n-gn" data-person="dk"><span class="n-av" data-p="dk">DK</span><span><b>Dana Kim</b><small data-week-hours>32 h</small></span></div><div class="n-gd"><div class="n-shift" data-draft data-shift="dk-mon"><b>7:30<i>a</i> – 3:30<i>p</i></b><span>Register</span></div></div><div class="n-gd"></div><div class="n-gd"><div class="n-shift" data-draft data-shift="dk-wed"><b>7:30<i>a</i> – 3:30<i>p</i></b><span>Register</span></div></div><div class="n-gd"><div class="n-shift" data-draft data-shift="dk-thu"><b>7:30<i>a</i> – 3:30<i>p</i></b><span>Register</span></div></div><div class="n-gd"></div><div class="n-gd"><div class="n-shift" data-draft data-shift="dk-sat"><b>7:30<i>a</i> – 3:30<i>p</i></b><span>Register</span></div></div><div class="n-gd"></div>
+          <div class="n-gn" data-person="jt"><span class="n-av" data-p="jt">JT</span><span><b>Jordan Torres</b><small data-week-hours>32 h</small></span></div><div class="n-gd"><div class="n-shift" data-draft data-shift="jt-mon"><b>7:30<i>a</i> – 3:30<i>p</i></b><span>Kitchen</span></div></div><div class="n-gd"><div class="n-shift" data-draft data-shift="jt-tue"><b>7:30<i>a</i> – 3:30<i>p</i></b><span>Kitchen</span></div></div><div class="n-gd"></div><div class="n-gd"></div><div class="n-gd"><div class="n-shift" data-draft data-shift="jt-fri"><b>7:30<i>a</i> – 3:30<i>p</i></b><span>Kitchen</span></div></div><div class="n-gd"><div class="n-shift" data-draft data-shift="jt-sat"><b>7:30<i>a</i> – 3:30<i>p</i></b><span>Kitchen</span></div></div><div class="n-gd"></div>
+          <div class="n-gn" data-person="lm"><span class="n-av" data-p="lm">LM</span><span><b>Luis Medina</b><small data-week-hours>32 h</small></span></div><div class="n-gd"></div><div class="n-gd"></div><div class="n-gd"><div class="n-shift" data-draft data-shift="lm-wed"><b>12<i>p</i> – 8<i>p</i></b><span>Kitchen</span></div></div><div class="n-gd"><div class="n-shift" data-draft data-shift="lm-thu"><b>12<i>p</i> – 8<i>p</i></b><span>Kitchen</span></div></div><div class="n-gd"></div><div class="n-gd"><div class="n-shift" data-draft data-shift="lm-sat"><b>12<i>p</i> – 8<i>p</i></b><span>Kitchen</span></div></div><div class="n-gd"><div class="n-shift" data-draft data-shift="lm-sun"><b>12<i>p</i> – 8<i>p</i></b><span>Kitchen</span></div></div>
         </div>
       </div>
     </div>
@@ -143,12 +166,12 @@
         <div class="n-cbar"><span class="n-seg q"><span data-on>All <i>5</i></span><span>In progress <i>5</i></span><span>Approved <i>0</i></span></span></div>
         <div class="n-table">
           <div class="n-th"><span>Person</span><span>Recorded</span><span>Breaks</span><span>Status</span></div>
-          <div class="n-tr" data-timecard-row="ar" data-minutes="1922"><span class="n-av" data-p="ar">AR</span><b class="n-tn">Alexandra Rivera</b><span class="n-num" data-timecard-recorded>32<small> h</small> 02</span><span class="n-num n-g">2 h</span><span data-status><span class="n-st"><i></i>Clocked in now</span></span><span class="n-chev">{{I:caret-right}}</span></div>
-          <div class="n-tr" data-timecard-row="ac" data-minutes="2400"><span class="n-av" data-p="ac">AC</span><b class="n-tn">Ana Colón</b><span class="n-num" data-timecard-recorded>40<small> h</small></span><span class="n-num n-g">2 h 30</span><span data-status><span class="n-st q">In progress</span></span><span class="n-chev">{{I:caret-right}}</span></div>
-          <div class="n-tr" data-timecard-row="dk" data-minutes="1924"><span class="n-av" data-p="dk">DK</span><b class="n-tn">Dana Kim</b><span class="n-num" data-timecard-recorded>32<small> h</small> 04</span><span class="n-num n-g">2 h</span><span data-status><span class="n-st q">In progress</span></span><span class="n-chev">{{I:caret-right}}</span></div>
-          <div class="n-tr" data-timecard-row="jt" data-minutes="1898"><span class="n-av" data-p="jt">JT</span><b class="n-tn">Jordan Torres</b><span class="n-num" data-timecard-recorded>31<small> h</small> 38</span><span class="n-num n-g">2 h</span><span data-status><span class="n-st q">In progress</span></span><span class="n-chev">{{I:caret-right}}</span></div>
-          <div class="n-tr" data-timecard-row="lm" data-minutes="1204"><span class="n-av" data-p="lm">LM</span><b class="n-tn">Luis Medina</b><span class="n-num" data-timecard-recorded>20<small> h</small> 04</span><span class="n-num n-g">1 h</span><span data-status><span class="n-st"><i></i>Clocked in now</span></span><span class="n-chev">{{I:caret-right}}</span></div>
-          <div class="n-tr n-tt" data-timecard-totals><b class="n-tn">Total</b><b class="n-num" data-timecard-total>155<small> h</small> 48</b><span class="n-num n-g">9 h 30</span><span></span></div>
+          <div class="n-tr" data-timecard-row="ar" data-minutes="1922"><span class="n-av" data-p="ar">AR</span><b class="n-tn">Alexandra Rivera</b><span class="n-num" data-timecard-recorded>32<small> h</small> 02</span><span class="n-num n-g">2<small> h</small></span><span data-status><span class="n-st"><i></i>Clocked in now</span></span><span class="n-chev">{{I:caret-right}}</span></div>
+          <div class="n-tr" data-timecard-row="ac" data-minutes="2400"><span class="n-av" data-p="ac">AC</span><b class="n-tn">Ana Colón</b><span class="n-num" data-timecard-recorded>40<small> h</small></span><span class="n-num n-g">2<small> h</small> 30</span><span data-status><span class="n-st q">In progress</span></span><span class="n-chev">{{I:caret-right}}</span></div>
+          <div class="n-tr" data-timecard-row="dk" data-minutes="1924"><span class="n-av" data-p="dk">DK</span><b class="n-tn">Dana Kim</b><span class="n-num" data-timecard-recorded>32<small> h</small> 04</span><span class="n-num n-g">2<small> h</small></span><span data-status><span class="n-st q">In progress</span></span><span class="n-chev">{{I:caret-right}}</span></div>
+          <div class="n-tr" data-timecard-row="jt" data-minutes="1898"><span class="n-av" data-p="jt">JT</span><b class="n-tn">Jordan Torres</b><span class="n-num" data-timecard-recorded>31<small> h</small> 38</span><span class="n-num n-g">2<small> h</small></span><span data-status><span class="n-st q">In progress</span></span><span class="n-chev">{{I:caret-right}}</span></div>
+          <div class="n-tr" data-timecard-row="lm" data-minutes="1204"><span class="n-av" data-p="lm">LM</span><b class="n-tn">Luis Medina</b><span class="n-num" data-timecard-recorded>20<small> h</small> 04</span><span class="n-num n-g">1<small> h</small></span><span data-status><span class="n-st"><i></i>Clocked in now</span></span><span class="n-chev">{{I:caret-right}}</span></div>
+          <div class="n-tr n-tt" data-timecard-totals><b class="n-tn">Total</b><b class="n-num" data-timecard-total>155<small> h</small> 48</b><span class="n-num n-g">9<small> h</small> 30</span><span></span></div>
         </div>
       </div>
       <div class="n-card n-gap" data-card="time-links">
@@ -171,28 +194,23 @@
       </div>
       <div class="n-cols n-over">
         <div class="n-col">
-          <div class="n-card" data-card="review-pay">
-            <div class="n-ch"><span class="n-ct">Weekly payroll</span><span class="n-chip gr" data-pay-status>Calculated</span></div>
-            <div class="n-cfacts">Nov 2–8 · Scheduled payday Fri, Nov 13</div>
-            <div class="n-lh"><span>Employee amounts</span><span>Gross pay</span></div>
-            <div class="n-row" data-pay-row="ar"><span class="n-av" data-p="ar">AR</span><div class="n-tx"><div class="n-t">Alexandra Rivera</div><div class="n-s">32 h 02 · $15.00/h</div></div><b class="n-amt n-num" data-pay-amount data-v="48050">$480.50</b></div>
-            <div class="n-row" data-pay-row="ac"><span class="n-av" data-p="ac">AC</span><div class="n-tx"><div class="n-t">Ana Colón</div><div class="n-s">40 h · $15.00/h</div></div><b class="n-amt n-num" data-pay-amount data-v="60000">$600.00</b></div>
-            <div class="n-row" data-pay-row="dk"><span class="n-av" data-p="dk">DK</span><div class="n-tx"><div class="n-t">Dana Kim</div><div class="n-s">32 h 04 · $15.00/h</div></div><b class="n-amt n-num" data-pay-amount data-v="48100">$481.00</b></div>
-            <div class="n-row" data-pay-row="jt"><span class="n-av" data-p="jt">JT</span><div class="n-tx"><div class="n-t">Jordan Torres</div><div class="n-s">31 h 38 · $15.00/h</div></div><b class="n-amt n-num" data-pay-amount data-v="47450">$474.50</b></div>
-            <div class="n-row" data-pay-row="lm"><span class="n-av" data-p="lm">LM</span><div class="n-tx"><div class="n-t">Luis Medina</div><div class="n-s">32 h · $15.00/h</div></div><b class="n-amt n-num" data-pay-amount data-v="48000">$480.00</b></div>
-            <div class="n-total" data-pay-totals><div><b>5 people</b><span class="n-num" data-pay-hours>167 h 44</span></div><div><span>Gross pay</span><b class="n-num" data-pay-total>$2,516.00</b></div></div>
+          <div class="n-card" data-card="recent-payrolls">
+            <div class="n-ch"><span class="n-ct">Recent payrolls</span><span class="n-cl">Payroll history</span></div>
+            <div class="n-row" data-payroll="oct-26"><span class="n-ico te">{{I:receipt:duotone}}</span><div class="n-tx"><div class="n-t">Oct 26–Nov 1</div><div class="n-s">Payday Fri, Nov 6 · Approved</div></div><span class="n-net"><b class="n-num">$2,460.00</b><small>Net</small></span><span class="n-chev">{{I:caret-right}}</span></div>
+            <div class="n-row ins" data-payroll="oct-19"><span class="n-ico te">{{I:receipt:duotone}}</span><div class="n-tx"><div class="n-t">Oct 19–25</div><div class="n-s">Payday Fri, Oct 30 · Approved</div></div><span class="n-net"><b class="n-num">$2,490.75</b><small>Net</small></span><span class="n-chev">{{I:caret-right}}</span></div>
+            <div class="n-row ins" data-payroll="oct-12"><span class="n-ico te">{{I:receipt:duotone}}</span><div class="n-tx"><div class="n-t">Oct 12–18</div><div class="n-s">Payday Fri, Oct 23 · Approved</div></div><span class="n-net"><b class="n-num">$2,437.50</b><small>Net</small></span><span class="n-chev">{{I:caret-right}}</span></div>
           </div>
         </div>
         <div class="n-col">
           <div class="n-card" data-card="up-next">
             <div class="n-ch"><span class="n-ct">Up next</span></div>
-            <div class="n-row"><span class="n-ico gr">{{I:clock:duotone}}</span><div class="n-tx"><div class="n-t">Timecards</div><div class="n-s">Approved Mon, Nov 9</div></div><span class="n-chev">{{I:caret-right}}</span></div>
+            <div class="n-row n-plain" data-up-next="period"><div class="n-tx"><div class="n-t">Weekly payroll</div><div class="n-s">Nov 2–8 · Scheduled payday Fri, Nov 13</div></div><span class="n-chev">{{I:caret-right}}</span></div>
+            <div class="n-row n-plain" data-up-next="timecards"><div class="n-tx"><div class="n-t">Timecards</div><div class="n-s">Can be approved from Mon, Nov 9</div></div><span class="n-chev">{{I:caret-right}}</span></div>
             <div class="n-steps">
-              <div data-step="done"><i>{{I:check}}</i><span><b>Prepare payroll</b><small>Bring in approved time for this period</small></span></div>
-              <div data-step="now"><i>2</i><span><b>Review pay</b><small>Hours, rates and deductions</small></span></div>
+              <div data-step="now"><i>1</i><span><b>Prepare payroll</b><small>Bring in approved time for this period</small></span></div>
+              <div data-step><i>2</i><span><b>Review pay</b><small>Hours, rates and deductions</small></span></div>
               <div data-step><i>3</i><span><b>Approve payroll</b><small>Then share pay statements</small></span></div>
             </div>
-            <div class="n-cbtn"><span class="n-btn full te" data-action="approve-payroll">Approve payroll</span></div>
           </div>
         </div>
       </div>
@@ -207,14 +225,13 @@
     {{>PART_TOP}}
     <div class="n-frame">
       <div class="n-hd">
-        <div class="n-hrow"><div><div class="n-h1">Team</div><div class="n-sub">5 employees · 2 working now</div></div><div class="n-acts"><span class="n-btn ob" data-action="add-employee">{{I:plus}}Add</span></div></div>
+        <div class="n-hrow"><div><div class="n-h1">Team</div><div class="n-sub">5 employees</div></div><div class="n-acts"><span class="n-btn ob" data-action="add-employee">{{I:plus}}Add</span></div></div>
         <div class="n-ctl"><span class="n-find n-glass">{{I:magnifying-glass}}Search people</span></div>
       </div>
       <div class="n-cols n-over">
         <div class="n-col">
-          <div class="n-card" data-card="people">
-            <div class="n-ch"><span class="n-ct">Employees<span class="n-cn">5</span></span></div>
-            <div class="n-cbar"><span class="n-seg q"><span data-on>All</span><span>On the clock <i>2</i></span><span>Not clocked in <i>1</i></span><span>Off today <i>0</i></span></span></div>
+          <div class="n-card n-av40" data-card="people">
+            <div class="n-cbar top"><span class="n-seg q"><span data-on>All</span><span>On the clock <i>2</i></span><span>Not clocked in <i>1</i></span><span>Off today <i>0</i></span></span></div>
           <div class="n-row" data-person="ar"><span class="n-av" data-p="ar">AR</span><div class="n-tx"><div class="n-t">Alexandra Rivera</div><div class="n-s">Barista</div></div><span class="n-chev">{{I:caret-right}}</span></div>
           <div class="n-row" data-person="ac"><span class="n-av" data-p="ac" data-ring="on">AC</span><div class="n-tx"><div class="n-t">Ana Colón</div><div class="n-s">Barista</div></div><span class="n-st" data-status><i></i>Clocked in</span><span class="n-chev">{{I:caret-right}}</span></div>
           <div class="n-row" data-person="dk"><span class="n-av" data-p="dk" data-ring="on">DK</span><div class="n-tx"><div class="n-t">Dana Kim</div><div class="n-s">Register</div></div><span class="n-st" data-status><i></i>Clocked in</span><span class="n-chev">{{I:caret-right}}</span></div>
@@ -224,10 +241,9 @@
         </div>
         <div class="n-col">
           <div class="n-card" data-card="team-tools">
-            <div class="n-ch"><span class="n-ct">Team tools</span></div>
-          <div class="n-row"><span class="n-ico te">{{I:timer}}</span><div class="n-tx"><div class="n-t">Hours this week</div><div class="n-s">Scheduled hours for each person</div></div><span class="n-chev">{{I:caret-right}}</span></div>
-          <div class="n-row"><span class="n-ico te">{{I:user-check}}</span><div class="n-tx"><div class="n-t">Availability</div><div class="n-s">Who can work and when</div></div><span class="n-chev">{{I:caret-right}}</span></div>
-          <div class="n-row"><span class="n-ico te">{{I:key}}</span><div class="n-tx"><div class="n-t">Help someone sign in</div><div class="n-s">Reset a password or Clocker PIN</div></div><span class="n-chev">{{I:caret-right}}</span></div>
+          <div class="n-row"><span class="n-ico te">{{I:timer:duotone}}</span><div class="n-tx"><div class="n-t">Hours this week</div><div class="n-s">Scheduled hours for each person</div></div><span class="n-chev">{{I:caret-right}}</span></div>
+          <div class="n-row"><span class="n-ico te">{{I:user-check:duotone}}</span><div class="n-tx"><div class="n-t">Availability</div><div class="n-s">Who can work and when</div></div><span class="n-chev">{{I:caret-right}}</span></div>
+          <div class="n-row"><span class="n-ico te">{{I:key:duotone}}</span><div class="n-tx"><div class="n-t">Help someone sign in</div><div class="n-s">Reset a password or Clocker PIN</div></div><span class="n-chev">{{I:caret-right}}</span></div>
           </div>
         </div>
       </div>
@@ -235,7 +251,7 @@
   </div>
 </div>
 <!--@SCR_RONDO_D-->
-<div class="nv-screen nv-desk" data-screen="owner-rondo" style="--band:224px;--h:1250px">
+<div class="nv-screen nv-desk" data-screen="owner-rondo" style="--band:224px;--h:1140px">
   {{>PART_SIDE on=rondo}}
   <div class="n-main">
     <div class="n-bandbg"></div>
@@ -246,48 +262,22 @@
         <div class="n-h1">Rondo AI</div>
         <div class="n-sub">See what needs your attention, then investigate your options.</div>
       </div>
-      <div class="n-cols n-flat">
-        <div class="n-col">
-          <div class="n-card" data-card="attention">
-            <div class="n-ch"><span class="n-ct">Needs your attention<span class="n-cn">1</span></span><span class="n-cl">{{I:arrow-clockwise}}Check again</span></div>
-            <div class="n-note">Today’s staffing and recorded-punch issues. Your briefing choices do not change schedules or time records.</div>
-            <div class="n-issue" data-attention-row="clock-in">
-              <span class="n-ico am">{{I:clock:duotone}}</span>
-              <div class="n-tx">
-                <div class="n-t">Check shifts without a clock-in</div>
-                <div class="n-s">Main Street · Sat, Nov 7 · Observed 7:45 AM</div>
-                <div class="n-p">1 published shift started without a recorded clock-in. Verify attendance before choosing coverage.</div>
-                <div class="n-src" data-attention-source>Published shifts and recorded punches</div>
-                <div class="n-ia"><span class="n-btn ws" data-action="review-source">Review source</span><span class="n-tbtn" data-action="track">Track this issue</span><span class="n-tbtn" data-action="later">Later · 1 hour</span><span class="n-tbtn" data-action="dismiss">Not relevant today</span></div>
-              </div>
-            </div>
-          </div>
-          <div class="n-card" data-card="coverage-draft">
-            <div class="n-dh"><span class="n-ico te">{{I:clock:duotone}}</span><div><div class="n-eb">Coverage · Draft only</div><div class="n-dt">Review draft changes</div></div><span class="n-chip am" data-rondo-status>Waiting for you</span></div>
-            <div class="n-cfacts">Sun, Nov 8 · Eastern time</div>
-            <div class="n-row n-dr" data-rondo-change><span class="n-av" data-p="dk">DK</span><div class="n-tx"><div class="n-t">Dana Kim <span>12:00 PM – 8:00 PM · 8 h</span></div><div class="n-s">Main Street · Register</div></div></div>
-            <div class="n-note">This assignment is added as drafts. Existing shifts stay as they are, and publishing is a separate decision.</div>
-            <div class="n-consent" data-rondo-consent><i>{{I:check}}</i>I checked these assignments and want to save them as drafts.</div>
-            <div class="n-dact"><span class="n-btn lg te" data-rondo-approve>Save 1 draft assignment</span><span class="n-btn lg ws">Back to comparison</span></div>
-          </div>
-          <div class="n-card" data-card="conversation">
-            <div class="n-ch"><span class="n-ct">Conversation</span></div>
-            <div class="n-turn" data-rondo-question><div class="n-who">You</div><div class="n-q">Who can cover the open shift on Sunday?</div></div>
-            <div class="n-turn n-ans" data-rondo-answer><span class="n-ico te">{{I:chats-circle:duotone}}</span><div class="n-tx"><div class="n-who">Rondo</div><div class="n-a">Dana Kim is off Sunday and at 32 h this week, so the shift brings her to 40 h. Ana Colón is already at 40 h.</div><div class="n-src" data-rondo-source>Published schedule · Nov 2–8 · Checked 7:46 AM</div></div></div>
-            <div class="n-ask" data-rondo-ask><div class="n-lbl">Your question</div><div class="n-field"></div><div class="n-askrow"><span class="n-num">0/2000 characters</span><span class="n-btn lg te">Ask</span></div></div>
-          </div>
+      <div class="n-col n-flat">
+        <div class="n-card" data-card="conversation">
+          <div class="n-ch"><span class="n-ct">Conversation</span></div>
+          <div class="n-answer" data-rondo-answer><div class="n-ansh">Answer and reasoning</div><div class="n-a">Dana Kim is off Sunday and at 32 h this week, so the shift brings her to 40 h. Ana Colón is already at 40 h.</div><div class="n-srcs" data-rondo-source><div><b>Published schedule</b><span>Observed 12:30 PM</span></div></div></div>
+          <div class="n-ask" data-rondo-ask><div class="n-lbl">Your question</div><div class="n-field area"></div><div class="n-help n-num">Type a question to enable Ask. 0/2000 characters</div><div class="n-askrow end"><span class="n-btn lg off">Ask</span></div></div>
+          <div class="n-fold">Starter questions</div>
         </div>
-        <div class="n-col">
-          <div class="n-card" data-card="rondo-tools">
-          <div class="n-row"><span class="n-ico te">{{I:calendar-dots:duotone}}</span><div class="n-tx"><div class="n-t">Weekly plan</div></div><span class="n-chev">{{I:caret-right}}</span></div>
-          <div class="n-row"><span class="n-ico te">{{I:book-open-text:duotone}}</span><div class="n-tx"><div class="n-t">Company knowledge</div></div><span class="n-chev">{{I:caret-right}}</span></div>
-          <div class="n-row"><span class="n-ico te">{{I:cash-register:duotone}}</span><div class="n-tx"><div class="n-t">Business records</div></div><span class="n-chev">{{I:caret-right}}</span></div>
-          </div>
-          <div class="n-card" data-card="priorities">
-            <div class="n-ch"><span class="n-ct">Owner priorities</span></div>
-            <div class="n-prio"><div class="n-note">Save what matters to you for future investigations.</div><div class="n-lbl">Your priorities</div><div class="n-field tall">Keep two people on the counter at lunch. Keep everyone at 40 h or under.</div><div class="n-askrow"><span class="n-num">72/2000 characters</span><span class="n-btn ws">Save priorities</span></div></div>
-          </div>
+        <div class="n-card" data-card="coverage-draft">
+          <div class="n-dh"><span class="n-ico te">{{I:clock:duotone}}</span><div><div class="n-eb">Coverage · Draft only</div><div class="n-dt">Review draft changes</div></div></div>
+          <div class="n-cfacts">Sun, Nov 8 · New York time</div>
+          <div class="n-row n-dr" data-rondo-change><span class="n-av" data-p="dk">DK</span><div class="n-tx"><div class="n-t">Dana Kim <span>12:00 PM – 8:00 PM · 8 h</span></div><div class="n-s">Main Street · Register</div></div></div>
+          <div class="n-note">This assignment is added as drafts. Existing shifts stay as they are, and publishing is a separate decision.</div>
+          <div class="n-consent" data-rondo-consent><i>{{I:check}}</i>I checked these assignments and want to save them as drafts.</div>
+          <div class="n-dact end"><span class="n-btn lg te" data-rondo-approve>Save 1 draft assignment</span><span class="n-btn lg ws">Back to comparison</span></div>
         </div>
+        <div class="n-fold page" data-fold="tools">Tools and saved work</div>
       </div>
     </div>
   </div>
@@ -298,7 +288,7 @@
   <div class="n-pband">
     {{>PART_PHEAD who=AR}}
     <div class="n-meta">Saturday, Nov 7 · Main Street</div>
-    <div class="n-title"><div class="n-h1" data-greet="Alexandra">Good morning, Alexandra</div></div>
+    <div class="n-title"><div class="n-h1">Welcome back, Alexandra</div></div>
     <div class="n-live n-glass" data-stats>
       <div data-stat="hours"><span class="n-l">Hours</span><span class="n-v"><b data-stat-value>24 h</b><small> of 32 h</small></span><span class="n-vs">worked this week</span></div>
       <div data-stat="payday"><span class="n-l">Scheduled payday</span><span class="n-v"><b data-stat-value>Fri, Nov 13</b></span><span class="n-vs">in 6 days</span></div>
@@ -313,7 +303,7 @@
     </div>
     <div class="n-card" data-card="your-week">
       <div class="n-ch"><span class="n-ct">Your week</span><span class="n-cl">Timecard</span></div>
-      <div class="n-wkv"><span></span><span>8 h</span><span>8 h</span><span></span><span>8 h</span><span>8 h</span><span></span></div>
+      <div class="n-wkv"><span></span><span>8</span><span>8</span><span></span><span>8</span><span data-k="plan">8</span><span></span></div>
       <div class="n-wk" data-chart="week"><i style="height:0%"></i><i data-k="done" style="height:100%"></i><i data-k="done" style="height:100%"></i><i style="height:0%"></i><i data-k="done" style="height:100%"></i><i data-k="plan" style="height:100%"></i><i style="height:0%"></i></div>
       <div class="n-daysl"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span data-today>Sat</span><span>Sun</span></div>
       <div class="n-lg"><span><i></i>Hours worked</span><span><i data-k="plan"></i>Scheduled</span><span>Nov 2–8</span></div>
@@ -323,7 +313,7 @@
 </div>
 <!--@SCR_EMP_SCHED-->
 <div class="nv-screen nv-phone" data-screen="employee-schedule">
-  {{SB:9:41}}
+  {{SB:7:41}}
   <div class="n-pband">
     {{>PART_PHEAD who=AR}}
     <div class="n-title"><div><div class="n-h1">Schedule</div><div class="n-sub">4 shifts · 32 h this week</div></div><span class="n-btn gl">{{I:user-check}}Availability</span></div>
@@ -338,7 +328,7 @@
     </div>
     <div class="n-card" data-card="coming-up">
       <div class="n-ch"><span class="n-ct">Coming up</span></div>
-      <div class="n-row" data-shift="ar-tue"><span class="n-day"><small>Tue</small><b>10</b></span><div class="n-tx"><div class="n-t">8:00 AM – 4:00 PM<span class="n-rel">Tomorrow</span></div><div class="n-s">Barista · Main Street</div></div><span class="n-chev">{{I:caret-right}}</span></div>
+      <div class="n-row" data-shift="ar-tue"><span class="n-day"><small>Tue</small><b>10</b></span><div class="n-tx"><div class="n-t">8:00 AM – 4:00 PM</div><div class="n-s">Barista · Main Street</div></div><span class="n-chev">{{I:caret-right}}</span></div>
       <div class="n-row" data-shift="ar-wed"><span class="n-day"><small>Wed</small><b>11</b></span><div class="n-tx"><div class="n-t">8:00 AM – 4:00 PM</div><div class="n-s">Barista · Main Street</div></div><span class="n-chev">{{I:caret-right}}</span></div>
       <div class="n-row" data-shift="ar-fri"><span class="n-day"><small>Fri</small><b>13</b></span><div class="n-tx"><div class="n-t">8:00 AM – 4:00 PM</div><div class="n-s">Barista · Main Street</div></div><span class="n-chev">{{I:caret-right}}</span></div>
       <div class="n-row" data-shift="ar-sat"><span class="n-day"><small>Sat</small><b>14</b></span><div class="n-tx"><div class="n-t">8:00 AM – 4:00 PM</div><div class="n-s">Barista · Main Street</div></div><span class="n-chev">{{I:caret-right}}</span></div>
@@ -376,7 +366,7 @@
 </div>
 <!--@SCR_EMP_PAY-->
 <div class="nv-screen nv-phone" data-screen="employee-pay">
-  {{SB:9:41}}
+  {{SB:7:41}}
   <div class="n-pband">
     {{>PART_PHEAD who=AR}}
     <div class="n-title"><div class="n-h1">Pay</div><span class="n-btn gl">{{I:clock}}See your hours</span></div>
@@ -393,13 +383,13 @@
       <div class="n-row" data-statement><div class="n-tx"><div class="n-t">Fri, Oct 30</div><div class="n-s">For work Oct 19–25</div></div><span class="n-chev">{{I:caret-right}}</span></div>
       <div class="n-row" data-statement><div class="n-tx"><div class="n-t">Fri, Oct 23</div><div class="n-s">For work Oct 12–18</div></div><span class="n-chev">{{I:caret-right}}</span></div>
     </div>
-    <div class="n-foot"><span>Your employer pays you. NEVORA shows your pay statement.</span></div>
+    <div class="n-foot"><span>Your employer pays you. NEVORA shows your pay statement.</span><span>Open a statement to download its PDF. Downloaded files may contain personal pay information.</span></div>
   </div>
   {{>PART_TABS_EMP on=pay}}
 </div>
 <!--@SCR_EMP_REQ-->
 <div class="nv-screen nv-phone" data-screen="employee-requests">
-  {{SB:9:41}}
+  {{SB:7:41}}
   <div class="n-pband">
     {{>PART_PBACK who=AR to=Requests}}
     <div class="n-title"><div class="n-h1">Time off</div><span class="n-btn ob" data-action="request-time-off">{{I:plus}}Request time off</span></div>
@@ -435,46 +425,81 @@
   {{>PART_TABS_OWNER on=time}}
 </div>
 <!--@SCR_PAY-->
-<div class="nv-screen nv-phone py-scene" data-screen="owner-payroll-phone">
-  {{SB:9:41}}
+<div class="nv-screen nv-phone" data-screen="owner-payroll-phone">
+  {{SB:10:00}}
   <div class="n-pband">
     {{>PART_PHEAD who=C}}
-    <div class="n-title"><div><div class="n-h1">Payroll</div><div class="n-sub" data-scope>Calculate pay and share statements. You pay your team outside NEVORA.</div></div></div>
+    <div class="n-title"><div><div class="n-h1">Payroll</div><div class="n-sub">Weekly · Northside Café</div></div><span class="n-btn gl">{{I:gear-six}}Settings</span></div>
+    <div class="n-scope" data-scope>Calculate pay and share statements. You pay your team outside NEVORA.</div>
+    <div class="n-kick">Up next · Weekly payroll</div>
+    <div class="n-hbig" data-pay-period>Nov 2–8</div>
     <div class="n-live n-glass" data-stats>
-      <div data-stat="hours"><span class="n-l">Approved hours</span><span class="n-v"><b data-stat-value data-pay-hours>167 h 44</b></span></div>
-      <div data-stat="gross"><span class="n-l">Gross pay</span><span class="n-v"><b data-stat-value data-py-top>$2,516.00</b></span></div>
+      <div data-stat="payday"><span class="n-l">Scheduled payday</span><span class="n-v"><b data-stat-value>Nov 13</b></span><span class="n-vs">in 6 days</span></div>
     </div>
   </div>
   <div class="n-stack">
-    <div class="n-card" data-card="review-pay">
-      <div class="n-ch"><span class="n-ct">Nov 2–8<span class="n-cn">5 people</span></span><span class="n-chip gr" data-py-chip data-pay-status data-state="done">Calculated</span></div>
-      <div class="n-row" data-pay-row="ar"><span class="n-av" data-p="ar">AR</span><div class="n-tx"><div class="n-t">Alexandra Rivera</div><div class="n-s">32 h 02 · $15.00/h</div></div><b class="n-amt n-num" data-pay-amount data-v="48050">$480.50</b></div>
-      <div class="n-row" data-pay-row="ac"><span class="n-av" data-p="ac">AC</span><div class="n-tx"><div class="n-t">Ana Colón</div><div class="n-s">40 h · $15.00/h</div></div><b class="n-amt n-num" data-pay-amount data-v="60000">$600.00</b></div>
-      <div class="n-row" data-pay-row="dk"><span class="n-av" data-p="dk">DK</span><div class="n-tx"><div class="n-t">Dana Kim</div><div class="n-s">32 h 04 · $15.00/h</div></div><b class="n-amt n-num" data-pay-amount data-v="48100">$481.00</b></div>
-      <div class="n-row" data-pay-row="jt"><span class="n-av" data-p="jt">JT</span><div class="n-tx"><div class="n-t">Jordan Torres</div><div class="n-s">31 h 38 · $15.00/h</div></div><b class="n-amt n-num" data-pay-amount data-v="47450">$474.50</b></div>
-      <div class="n-row" data-pay-row="lm"><span class="n-av" data-p="lm">LM</span><div class="n-tx"><div class="n-t">Luis Medina</div><div class="n-s">32 h · $15.00/h</div></div><b class="n-amt n-num" data-pay-amount data-v="48000">$480.00</b></div>
-      <div class="n-total" data-pay-totals><div><b>Gross pay</b><span>Scheduled payday Fri, Nov 13</span></div><div><b class="n-num" data-py-total data-pay-total>$2,516.00</b></div></div>
+    <div class="n-card" data-card="payroll-steps">
+      <div class="n-steps">
+        <div data-step="now"><i>1</i><span><b>Prepare payroll</b><small>Bring in approved time for this period</small></span></div>
+        <div data-step><i>2</i><span><b>Review pay</b><small>Hours, rates and deductions</small></span></div>
+        <div data-step><i>3</i><span><b>Approve payroll</b><small>Then share pay statements</small></span></div>
+        <div data-step="link" data-up-next="timecards"><i>{{I:clock}}</i><span><b>Timecards</b><small>Can be approved from Mon, Nov 9</small></span><span class="n-chev">{{I:caret-right}}</span></div>
+      </div>
+    </div>
+    <div class="n-card" data-card="recent-payrolls">
+      <div class="n-ch"><span class="n-ct">Recent payrolls</span><span class="n-cl">Payroll history</span></div>
+      <div class="n-row" data-payroll="oct-26"><div class="n-tx"><div class="n-t">Oct 26–Nov 1</div><div class="n-s">Payday Fri, Nov 6 · Approved</div></div><span class="n-net"><b class="n-num">$2,460.00</b><small>Net</small></span></div>
+      <div class="n-row" data-payroll="oct-19"><div class="n-tx"><div class="n-t">Oct 19–25</div><div class="n-s">Payday Fri, Oct 30 · Approved</div></div><span class="n-net"><b class="n-num">$2,490.75</b><small>Net</small></span></div>
+    </div>
+  </div>
+  {{>PART_TABS_OWNER on=payroll}}
+</div>
+<!--@SCR_PAY_PEOPLE-->
+<div class="nv-screen nv-phone py-scene" data-screen="owner-payroll-people" data-day="2026-11-09">
+  {{SB:9:00}}
+  <div class="n-pband">
+    <div class="n-ph"><span class="n-back"><span class="n-gc n-glass">{{I:caret-left}}</span><span data-back>Review payroll</span></span><span class="n-gcs"><span class="n-gc n-bell n-glass">{{I:bell}}</span><span class="n-gc n-me n-glass">C<i>{{I:caret-down}}</i></span></span></div>
+    <div class="n-title"><div class="n-h1">People</div></div>
+  </div>
+  <div class="n-stack">
+    <div class="n-card" data-card="pay-totals">
+      <div class="n-lh"><span data-pay-period>Nov 2–8 · Payday Fri, Nov 13</span></div>
+      <div class="n-tots" data-pay-totals>
+        <div><span>Gross pay</span><span class="n-num" data-py-total data-pay-total>$2,516.00</span></div>
+        <div><span>Employee deductions</span><span class="n-num">−$0.00</span></div>
+        <div><span>Employer contributions</span><span class="n-num">$0.00</span></div>
+        <div class="net"><b>Net pay · 5 employees</b><b class="n-num" data-py-top>$2,516.00</b></div>
+      </div>
+    </div>
+    <div class="n-card" data-card="employee-amounts">
+      <div class="n-lh"><span>Employee amounts</span><span>Net pay</span></div>
+      <div class="n-psearch"><span class="n-field s">Find an employee</span></div>
+      <div class="n-row n-pr" data-pay-row="ar"><div class="n-tx"><div class="n-t">Alexandra Rivera</div></div><b class="n-amt n-num" data-pay-amount data-v="48050">$480.50</b></div>
+      <div class="n-row n-pr" data-pay-row="ac"><div class="n-tx"><div class="n-t">Ana Colón</div></div><b class="n-amt n-num" data-pay-amount data-v="60000">$600.00</b></div>
+      <div class="n-row n-pr" data-pay-row="dk"><div class="n-tx"><div class="n-t">Dana Kim</div></div><b class="n-amt n-num" data-pay-amount data-v="48100">$481.00</b></div>
+      <div class="n-row n-pr" data-pay-row="jt"><div class="n-tx"><div class="n-t">Jordan Torres</div></div><b class="n-amt n-num" data-pay-amount data-v="47450">$474.50</b></div>
+      <div class="n-row n-pr" data-pay-row="lm"><div class="n-tx"><div class="n-t">Luis Medina</div></div><b class="n-amt n-num" data-pay-amount data-v="48000">$480.00</b></div>
     </div>
   </div>
   {{>PART_TABS_OWNER on=payroll}}
 </div>
 <!--@SCR_RONDO-->
-<div class="nv-screen nv-phone ro-scene" data-screen="owner-rondo-phone" data-ro="0">
+<div class="nv-screen nv-phone ro-scene" data-screen="owner-rondo-phone" data-ro="3">
   {{SB:12:30}}
-  <div class="n-pband">
+  <div class="n-pband short">
     {{>PART_PBACK who=C to=More}}
     <div class="n-title"><div class="n-h1">Rondo AI</div></div>
   </div>
-  <div class="n-stack">
+  <div class="n-stack flat">
+    <div class="n-seclbl">Conversation</div>
     <div class="n-card" data-card="conversation">
-      <div class="n-ch"><span class="n-ct">Conversation</span></div>
-      <div class="n-turn ro1" data-rondo-question><div class="n-who">You</div><div class="n-q">Who can cover the open shift on Sunday?</div></div>
-      <div class="n-turn ro2" data-rondo-answer><div class="n-who"><i>{{I:chats-circle:duotone}}</i>Rondo</div><div class="n-a" data-words>Dana Kim is off Sunday and at 32 h this week, so the shift brings her to 40 h. Ana Colón is already at 40 h.</div><div class="n-src ro3" data-rondo-source>Published schedule · Nov 2–8 · Checked 12:30 PM</div></div>
-      <div class="n-ask" data-rondo-ask><div class="n-lbl">Your question</div><div class="n-field"><span class="typed">Who can cover the open shift on Sunday?</span></div><div class="n-askrow"><span class="n-num">39/2000 characters</span><span class="n-btn lg te">Ask</span></div></div>
+      <div class="n-answer ro2" data-rondo-answer><div class="n-ansh">Answer and reasoning</div><div class="n-a" data-words>Dana Kim is off Sunday and at 32 h this week, so the shift brings her to 40 h. Ana Colón is already at 40 h.</div><div class="n-srcs ro3" data-rondo-source><div><b>Published schedule</b><span>Observed 12:30 PM</span></div></div></div>
+      <div class="n-ask" data-rondo-ask><div class="n-lbl">Your question</div><div class="n-field area"><span class="typed" data-rondo-question>Who can cover the open shift on Sunday?</span></div><div class="n-help n-num">39/2000 characters</div><div class="n-askrow end"><span class="n-btn lg te" data-rondo-askbtn><span data-when="idle">Ask</span><span data-when="busy">Investigating…</span></span></div></div>
     </div>
     <div class="n-card ro3" data-card="coverage-draft">
       <div class="n-dh"><span class="n-ico te">{{I:clock:duotone}}</span><div><div class="n-eb">Coverage · Draft only</div><div class="n-dt">Review draft changes</div></div></div>
-      <div class="n-row n-dr" data-rondo-change><span class="n-av" data-p="dk">DK</span><div class="n-tx"><div class="n-t">Dana Kim</div><div class="n-s">Sun, Nov 8 · 12:00 PM – 8:00 PM · Register</div></div></div>
+      <div class="n-cfacts">Sun, Nov 8 · New York time</div>
+      <div class="n-row n-dr" data-rondo-change><span class="n-av" data-p="dk">DK</span><div class="n-tx"><div class="n-t">Dana Kim</div><div class="n-s">12:00 PM – 8:00 PM · 8 h · Register</div></div></div>
       <div class="n-note">This assignment is added as drafts. Existing shifts stay as they are, and publishing is a separate decision.</div>
       <div class="n-consent" data-rondo-consent><i>{{I:check}}</i>I checked these assignments and want to save them as drafts.</div>
       <div class="n-cbtn"><span class="n-btn full te" data-rondo-approve>Save 1 draft assignment</span></div>
@@ -485,18 +510,16 @@
 <!--@SCR_RONDO_ES-->
 <div class="nv-screen nv-phone" data-screen="owner-rondo-phone-es" lang="es">
   {{SB:9:12}}
-  <div class="n-pband">
+  <div class="n-pband short">
     {{>PART_PBACK who=C to=Más}}
     <div class="n-title"><div class="n-h1">Rondo AI</div></div>
   </div>
-  <div class="n-stack">
+  <div class="n-stack flat">
+    <div class="n-seclbl">Conversación</div>
     <div class="n-card" data-card="conversation">
-      <div class="n-ch"><span class="n-ct">Conversación</span></div>
-      <div class="n-turn" data-rondo-question><div class="n-who">Tú</div><div class="n-q">¿Quién llegó tarde esta semana?</div></div>
-      <div class="n-turn" data-rondo-answer><div class="n-who"><i>{{I:chats-circle:duotone}}</i>Rondo</div><div class="n-a">Solo Jordan Torres. El sábado ponchó a las 7:52&nbsp;a.&nbsp;m. y su turno empezaba a las 7:30&nbsp;a.&nbsp;m.</div><div class="n-src" data-rondo-source>Tarjetas de tiempo · 2–8 de nov. · Revisado 9:10&nbsp;a.&nbsp;m.</div></div>
-      <div class="n-turn" data-rondo-question><div class="n-who">Tú</div><div class="n-q">¿Y quién está cerca de 40 horas?</div></div>
-      <div class="n-turn" data-rondo-answer><div class="n-who"><i>{{I:chats-circle:duotone}}</i>Rondo</div><div class="n-a">Ana Colón ya tiene 40 h. Nadie más pasa de 32 h 04.</div><div class="n-src" data-rondo-source>Tarjetas de tiempo · 2–8 de nov. · Revisado 9:12&nbsp;a.&nbsp;m.</div></div>
-      <div class="n-ask" data-rondo-ask><div class="n-lbl">Tu pregunta</div><div class="n-field"></div><div class="n-askrow"><span class="n-num">0/2000 caracteres</span><span class="n-btn lg te">Preguntar</span></div></div>
+      <div class="n-fold first" data-fold="earlier">Conversación anterior · contexto histórico</div>
+      <div class="n-answer" data-rondo-answer><div class="n-ansh">Respuesta y razonamiento</div><div class="n-a">Esta semana solo Jordan Torres ponchó tarde: el sábado ponchó entrada a las 7:52&nbsp;a.&nbsp;m. y su turno empezaba a las 7:30&nbsp;a.&nbsp;m.</div><div class="n-srcs" data-rondo-source><div><b>Tarjetas de tiempo</b><span>Visto 9:12&nbsp;a.&nbsp;m.</span></div></div></div>
+      <div class="n-ask" data-rondo-ask><div class="n-lbl">Tu pregunta</div><div class="n-field area"><span data-rondo-question>¿Y quién está cerca de 40 horas?</span></div><div class="n-help n-num">32/2000 caracteres</div><div class="n-askrow end"><span class="n-btn lg te">Preguntar</span></div></div>
     </div>
   </div>
   {{>PART_TABS_OWNER on=none}}
@@ -507,11 +530,10 @@
   <div class="n-cktask">
     <div class="n-ckcard wide" data-card="name-picker">
       <div class="n-ckh">Choose your name</div>
-      <div class="n-ckfind">{{I:magnifying-glass}}Search names</div>
       <div class="n-names"><span data-name="ar"><i>AR</i>Alexandra R.</span><span data-name="ac"><i>AC</i>Ana C.</span><span data-name="dk"><i>DK</i>Dana K.</span><span data-name="jt"><i>JT</i>Jordan T.</span><span data-name="lm"><i>LM</i>Luis M.</span></div>
-      <div class="n-ckhelp">Not on the list? Use your employee ID.</div>
-      <span class="n-ckbtn ws">Use employee ID</span>
-      <span class="n-cklang">{{I:globe}}Español</span>
+      <div class="n-ckhelp">Not on the list? Use your Employee ID.</div>
+      <span class="n-ckbtn ws">Use Employee ID</span>
+      <span class="n-cklang">{{I:globe}}<span lang="es">Español</span></span>
     </div>
   </div>
 </div>
@@ -525,7 +547,7 @@
       <div class="n-ckhelp">Your PIN is not your NEVORA password.</div>
       <div class="n-keys" data-pin-keys><span data-pin-key="1">1</span><span data-pin-key="2">2</span><span data-pin-key="3">3</span><span data-pin-key="4">4</span><span data-pin-key="5">5</span><span data-pin-key="6">6</span><span data-pin-key="7">7</span><span data-pin-key="8">8</span><span data-pin-key="9">9</span><span class="lt" data-pin-key="clear">Clear</span><span data-pin-key="0">0</span><span class="lt" data-pin-key="back">{{I:backspace}}</span></div>
       <span class="n-ckbtn n-ckcont" data-pin-continue>Continue{{I:arrow-right}}</span>
-      <span class="n-cklang">{{I:globe}}Español</span>
+      <span class="n-cklang">{{I:globe}}<span lang="es">Español</span></span>
     </div>
   </div>
 </div>
@@ -534,8 +556,7 @@
   {{>PART_CKBAND a=data-live time=7:58}}
   <div class="n-cktask">
     <div class="n-ckcard" data-card="ready">
-      <div class="n-ckhi"><span class="n-ckinit">A</span><div class="n-ckh">Hi, Alexandra.</div></div>
-      <div class="n-ckstate" data-status><i></i>Off clock</div>
+      <div class="n-ckhi"><span class="n-ckinit">A</span><div><div class="n-ckh">Hi, Alexandra.</div><div class="n-ckstate" data-status><i></i>Off clock</div></div></div>
       <span class="n-ckact" data-action="clock-in"><i>{{I:sign-in}}</i>Clock in{{I:arrow-right}}</span>
       <span class="n-ckbtn ws">Done</span>
       <span class="n-cklink">{{I:arrow-clockwise}}<u>Refresh</u></span>
@@ -544,16 +565,23 @@
   </div>
 </div>
 <!--@SCR_CLOCK_DONE-->
-<div class="nv-screen nv-tab n-ck ck-scene" data-screen="clocker-flow" data-ck="0">
+<div class="nv-screen nv-tab n-ck ck-scene" data-screen="clocker-flow" data-ck="7">
   {{>PART_CKBAND a=data-fixed time=7:58}}
   <div class="n-cktask">
     <div class="n-ckcard pinc" data-card="pin">
       <div class="n-ckhd"><span class="n-ckback" data-back>{{I:arrow-left}}</span><div class="n-ckh">Enter your PIN</div><div class="n-cksub">Alexandra R.</div></div>
-      <div class="n-pin" data-pin><i data-pin-dot></i><i data-pin-dot></i><i data-pin-dot></i><i data-pin-dot></i></div>
-      <div class="n-ckhelp">Your PIN is not your NEVORA password.</div>
+      <div class="n-pin" data-pin><i data-pin-dot></i><i data-pin-dot></i><i data-pin-dot></i><i data-pin-dot></i><span class="sr" role="status" data-pin-live></span></div>
+      <div class="n-ckhelp" data-pin-help>Your PIN is not your NEVORA password.</div>
       <div class="n-keys" data-pin-keys><span data-pin-key="1">1</span><span data-pin-key="2">2</span><span data-pin-key="3">3</span><span data-pin-key="4">4</span><span data-pin-key="5">5</span><span data-pin-key="6">6</span><span data-pin-key="7">7</span><span data-pin-key="8">8</span><span data-pin-key="9">9</span><span class="lt" data-pin-key="clear">Clear</span><span data-pin-key="0">0</span><span class="lt" data-pin-key="back">{{I:backspace}}</span></div>
       <span class="n-ckbtn n-ckcont" data-pin-continue>Continue{{I:arrow-right}}</span>
-      <span class="n-cklang">{{I:globe}}Español</span>
+      <span class="n-cklang" data-lang-toggle>{{I:globe}}<span lang="es">Español</span></span>
+    </div>
+    <div class="n-ckcard readyc" data-card="ready">
+      <div class="n-ckhi"><span class="n-ckinit">A</span><div><div class="n-ckh">Hi, Alexandra.</div><div class="n-ckstate" data-status><i></i>Off clock</div></div></div>
+      <span class="n-ckact" data-action="clock-in"><i>{{I:sign-in}}</i>Clock in{{I:arrow-right}}</span>
+      <span class="n-ckbtn ws" data-done>Done</span>
+      <span class="n-cklink">{{I:arrow-clockwise}}<u>Refresh</u></span>
+      <div class="n-ckhelp">This screen clears after 30 seconds.</div>
     </div>
     <div class="n-ckcard donec" data-card="receipt" data-clocked-in>
       <div class="n-done" data-clocked-in-mark><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M13 25l7.5 7.5L35 17" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
@@ -563,7 +591,7 @@
       <div class="n-ckhelp">This screen clears in 8 seconds.</div>
       <div class="n-ckbar" data-countdown><i></i></div>
       <span class="n-cklink">Reference{{I:caret-down}}</span>
-      <span class="n-ckbtn ws">Done</span>
+      <span class="n-ckbtn ws" data-done>Done</span>
     </div>
   </div>
 </div>
@@ -576,17 +604,17 @@
     <div class="n-lk1"><img src="{{ICON}}" alt=""><div><div class="n-lkh">NEVORA<span>ahora</span></div><div class="n-lkb"><b>Horario publicado</b></div><div class="n-lkb">9–15 de nov. · 4 turnos · 32 h</div></div></div>
     <div class="n-lk2"></div>
   </div>
-  <span class="n-lkbtn l">{{I:flashlight:fill}}</span><span class="n-lkbtn r">{{I:camera:fill}}</span>
+  <span class="n-lkbtn lk-l">{{I:flashlight:fill}}</span><span class="n-lkbtn lk-r">{{I:camera:fill}}</span>
 </div>
 <!--@SCR_KDS-->
 <div class="nv-screen nv-wall n-kds" data-screen="relay-kitchen">
   <div class="n-kt"><span class="n-kn"><b>Relay</b>Kitchen · Main Street</span><span class="n-kf"><span data-on>All stations</span><span>Grill</span><span>Bar</span></span><span class="n-kc">8:14 AM</span></div>
   <div class="n-kcols">
-    <div class="n-tk" data-k="new" data-ticket="41"><div class="n-tkh"><b>#41</b><span data-ticket-timer>0:40</span></div><div class="n-tkw">Counter</div><ul><li><b>2</b>Cortado</li><li><b>1</b>Quesito</li></ul><span class="n-tkb" data-action="bump">Bump</span></div>
+    <div class="n-tk" data-k="new" data-ticket="41"><div class="n-tkh"><b>#41</b><span data-ticket-timer>0:40</span></div><div class="n-tkw">Counter</div><ul><li><b>2</b>Cortado</li><li><b>1</b>Quesito</li><li><b>1</b>Americano</li><li><b>2</b>Pan sobao</li></ul><span class="n-tkb" data-action="bump">Bump</span></div>
     <div class="n-tk" data-k="new" data-ticket="42"><div class="n-tkh"><b>#42</b><span data-ticket-timer>0:15</span></div><div class="n-tkw">Pickup · Marisol</div><ul><li><b>1</b>Café con leche</li><li><b>1</b>Mallorca</li><li class="md">ham and cheese</li><li><b>1</b>Jugo de china</li></ul><span class="n-tkb" data-action="bump">Bump</span></div>
-    <div class="n-tk" data-k="go" data-ticket="39"><div class="n-tkh"><b>#39</b><span data-ticket-timer>4:02</span></div><div class="n-tkw">Table 2</div><ul><li><b>1</b>Tostada</li><li><b>1</b>Americano</li><li><b>1</b>Pan sobao</li></ul><span class="n-tkb" data-action="bump">Bump</span></div>
+    <div class="n-tk" data-k="go" data-ticket="39"><div class="n-tkh"><b>#39</b><span data-ticket-timer>4:02</span></div><div class="n-tkw">Table 2</div><ul><li><b>1</b>Tostada</li><li><b>1</b>Americano</li><li><b>1</b>Pan sobao</li><li><b>2</b>Cortado</li><li><b>1</b>Mallorca</li></ul><span class="n-tkb" data-action="bump">Bump</span></div>
     <div class="n-tk" data-k="late" data-ticket="38"><div class="n-tkh"><b>#38</b><span data-ticket-timer>7:31</span></div><div class="n-tkw">Table 4</div><ul><li><b>2</b>Avena caliente</li><li><b>2</b>Jugo de china</li><li><b>1</b>Revoltillo</li><li class="md">no onion</li></ul><span class="n-tkb" data-action="bump">Bump</span></div>
-    <div class="n-tk" data-k="ready" data-ticket="37"><div class="n-tkh"><b>#37</b><span data-ticket-timer>Ready</span></div><div class="n-tkw">Pickup · Luis</div><ul><li><b>3</b>Pan sobao</li><li><b>1</b>Cortado</li></ul><span class="n-tkb" data-action="bump">Picked up</span></div>
+    <div class="n-tk" data-k="ready" data-ticket="37"><div class="n-tkh"><b>#37</b><span data-ticket-timer>Ready</span></div><div class="n-tkw">Pickup · Luis</div><ul><li><b>3</b>Pan sobao</li><li><b>1</b>Cortado</li><li><b>2</b>Quesito</li><li><b>1</b>Café con leche</li></ul><span class="n-tkb" data-action="bump">Picked up</span></div>
   </div>
   <div class="n-kl"><b>Running low</b><span>Whole milk · 4 gal</span><span>Quesitos · 6 left</span><span>12 oz cups · 1 sleeve</span></div>
   <div class="n-kfoot"><span>Concept screen. Relay is in design.</span><span>Sample orders</span></div>

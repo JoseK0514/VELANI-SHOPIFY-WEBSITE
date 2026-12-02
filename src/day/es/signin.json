@@ -21,7 +21,7 @@
 ],
 [
 "<h2>Your 4-digit PIN</h2><p>It’s only for clocking in on your workplace’s tablet, not for signing in. Forgot it? Ask the business Owner to set a new one.</p>",
-"<h2>Tu PIN de 4 dígitos</h2><p>Es solo para marcar entrada en la tableta de tu lugar de trabajo, no para entrar a NEVORA. ¿Lo olvidaste? Pide al dueño del negocio que te ponga uno nuevo.</p>"
+"<h2>Tu PIN de 4 dígitos</h2><p>Es solo para ponchar entrada en la tableta de tu lugar de trabajo, no para entrar a NEVORA. ¿Lo olvidaste? Pide al dueño del negocio que te ponga uno nuevo.</p>"
 ],
 [
 "<p class=\"eyebrow\">Signing in</p>",
@@ -65,7 +65,7 @@
 ],
 [
 "<h3>Your PIN <span>clocks you in.</span></h3>",
-"<h3>Tu PIN <span>marca tu entrada.</span></h3>"
+"<h3>Tu PIN <span>poncha tu entrada.</span></h3>"
 ],
 [
 "Four digits, only on your workplace’s tablet. Forgot it? The Owner sets a new one.",
@@ -81,7 +81,7 @@
 ],
 [
 "Clocked in · 7:58 AM",
-"Entrada marcada · 7:58 a. m."
+"Entrada registrada · 7:58 a. m."
 ],
 [
 ">Still can’t sign in?<",

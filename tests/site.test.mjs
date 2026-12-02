@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { routes, company, langOf } from '../src/content.mjs';
 import { ES_PATHS } from '../src/content.es.mjs';
 import { renderPage, escapeHtml } from '../src/render.mjs';
+import { withoutScreens } from './support/screens.mjs';
 
 test('both business paths and every required company/legal destination exist', () => {
   for (const path of ['/', '/pages/nevora', '/pages/about', '/pages/contact', '/pages/help', '/pages/plans', '/pages/legal', '/pages/privacy', '/pages/cookies', '/pages/website-terms', '/pages/accessibility', '/pages/security']) assert.ok(routes[path], path);
@@ -52,17 +53,15 @@ test('local previews do not advertise themselves as public indexed pages', () =>
   assert.match(html, /name="robots" content="noindex, nofollow"/);
   assert.doesNotMatch(html, /application\/ld\+json[^]*AggregateRating/);
 });
-const APP_DRAFT_LABELS = ['<i data-k="draft"></i>Draft</span>', '<span data-when="draft">Draft</span>', 'Coverage · Draft only', 'Review draft changes',
-  'This assignment is added as drafts.', 'want to save them as drafts.', 'Save 1 draft assignment'];
 test('NEVORA policy pages are public and published pages carry no preview wording', () => {
   for (const path of ['/pages/nevora-support', '/pages/nevora-privacy', '/pages/nevora-terms', '/pages/nevora-account-deletion']) assert.ok(routes[path], path);
   for (const path of Object.keys(routes)) {
     // The contact form and the Support client form show a preview form off the main theme (Shopify's form on the main theme)
     if (path === '/pages/contact' || path === '/pages/help') continue;
     const { html } = renderPage(path, { target: 'preview' });
-    // The drawn NEVORA screens use the product's own word for a schedule change that is saved but not published.
-    // Only these exact product labels are let through; any other use of the word on a page still fails.
-    const text = APP_DRAFT_LABELS.reduce((out, label) => out.split(label).join(' '), html).replace(/<script[^]*?<\/script>|<[^>]+>/g, ' ');
+    // The drawn NEVORA screens are quoted product UI: the product says Draft for a schedule change that is saved but not published.
+    // They are taken out whole; the word anywhere in the page's own copy still fails.
+    const text = withoutScreens(html).replace(/<script[^]*?<\/script>|<[^>]+>/g, ' ');
     assert.doesNotMatch(text, /\bpreview\b|\bdraft\b|unpublished|must (?:be )?verif/i, path);
     assert.doesNotMatch(html, /Prototype|proto-toast/, path);
   }

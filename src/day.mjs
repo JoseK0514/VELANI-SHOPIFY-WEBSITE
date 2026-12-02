@@ -142,7 +142,7 @@ function spanish(kind) {
   return pairs.reduce((html, [en, es]) => { if (!html.includes(en)) throw new Error('day: Spanish ' + kind + ' phrase no longer in the English body: ' + en.slice(0, 80)); return html.split(en).join(es); }, read(BODIES[kind].en)).replace(/\{\{(SCR_\w+)\}\}/g, (m, k) => SCREENS_ES[k] ? '{{ES_' + k + '}}' : m);
 }
 function body(name, target, raw) {
-  const html = (raw ?? read(name)).replace(/\{\{(ES_)?(SCR_\w+)\}\}/g, (_, es, k) => { const set = es ? SCREENS_ES : SCREENS; if (!set[k]) throw new Error('day: no screen ' + k); return set[k]; })
+  const html = (raw ?? read(name)).replace(/\{\{(ES_|EN_)?(SCR_\w+)\}\}/g, (_, es, k) => { const set = es === 'ES_' ? SCREENS_ES : SCREENS; if (!set[k]) throw new Error('day: no screen ' + k); return set[k]; })
     .replace(/\{\{SB:([0-9:]+)\}\}/g, (_, t) => statusBar(t)).replace(/\{\{STRIP\}\}/g, STRIP)
     .replace(/src="\{\{(NV_INK|NV_WHITE|ICON)\}\}"/g, (_, k) => { const [file, w, h] = IMAGES[k]; return `src="${asset(file, target)}" width="${w}" height="${h}"`; })
     .replace(/\{\{icon:([\w-]+)\}\}/g, (_, n) => dayIcon(n)).replace(/\{\{chev\}\}/g, CHEV)

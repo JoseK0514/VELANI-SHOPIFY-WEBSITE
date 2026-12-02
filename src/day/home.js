@@ -24,16 +24,13 @@
     var d=new Date(),p=skyPick==='auto'?period(d.getHours()):skyPick;
     hero.classList.remove('t-dawn','t-day','t-golden','t-night');hero.classList.add('t-'+p);
     if(p==='night')hero.setAttribute('data-dark','');else hero.removeAttribute('data-dark');
-    var h=d.getHours(),g=ES?(h<12&&h>=4?'Buenos días':h>=12&&h<18?'Buenas tardes':'Buenas noches'):(h<12&&h>=4?'Good morning':h>=12&&h<18?'Good afternoon':'Good evening');
-    document.querySelectorAll('#hero [data-greet]').forEach(function(n){n.textContent=g+', '+n.dataset.greet});
   }
-  var phT=document.querySelector('.hs-ph .sb span');if(phT)phT.setAttribute('data-live-time','');
+  /* Only the tablet's clock digits follow the visitor's time. Every date, greeting and phone status bar is the sample Saturday's. */
   function live(){
     var d=new Date(),h=d.getHours(),m=d.getMinutes();
     var t=(h%12||12)+':'+String(m).padStart(2,'0');
     document.querySelectorAll('[data-live-time]').forEach(function(n){n.textContent=t});
     document.querySelectorAll('[data-live-mer]').forEach(function(n){n.textContent=ES?(h<12?'a. m.':'p. m.'):(h<12?'AM':'PM')});
-    document.querySelectorAll('[data-live-date]').forEach(function(n){n.textContent=d.toLocaleDateString(ES?'es-PR':'en-US',{weekday:'long',month:'long',day:'numeric'})});
     heroSky();
   }
   live(); setInterval(live,15000);
@@ -53,22 +50,24 @@
 
   /* ---------------- the day ---------------- */
   var day=document.getElementById('day');
-  var A=[345,478,750,960,1320]; /* 5:45, 7:58, 12:30, 4:00 PM, 10:00 PM in minutes */
+  var A=[345,478,750,960,1320,1980]; /* 5:45, 7:58, 12:30, 4:00 PM, 10:00 PM, then 9:00 the next working morning, in minutes */
   var STOPS=[ /* p, sky top, mid, bottom, glow rgba, glow y, window [x vw, opacity, skew, r,g,b] */
-    [.10,[217,211,230],[242,210,196],[251,237,228],[255,196,150,.75],80,[-16,.5,-30,255,232,210]],
-    [.30,[188,216,242],[220,235,247],[247,250,253],[255,238,206,.6],46,[0,.42,-18,255,251,242]],
-    [.50,[207,230,248],[238,246,252],[255,255,255],[255,255,236,.55],12,[16,.16,-4,255,255,250]],
-    [.70,[242,207,158],[249,227,196],[255,246,234],[255,186,110,.6],58,[32,.6,20,255,214,152]],
-    [.80,[62,58,107],[178,122,140],[240,179,143],[255,150,100,.5],86,[42,.16,28,255,170,130]],
-    [.90,[7,12,28],[13,21,48],[24,33,63],[90,120,200,.18],30,[50,0,30,120,140,200]]
+    [.083,[217,211,230],[242,210,196],[251,237,228],[255,196,150,.75],80,[-16,.5,-30,255,232,210]],
+    [.25,[188,216,242],[220,235,247],[247,250,253],[255,238,206,.6],46,[0,.42,-18,255,251,242]],
+    [.417,[207,230,248],[238,246,252],[255,255,255],[255,255,236,.55],12,[16,.16,-4,255,255,250]],
+    [.583,[242,207,158],[249,227,196],[255,246,234],[255,186,110,.6],58,[32,.6,20,255,214,152]],
+    [.667,[62,58,107],[178,122,140],[240,179,143],[255,150,100,.5],86,[42,.16,28,255,170,130]],
+    [.75,[7,12,28],[13,21,48],[24,33,63],[90,120,200,.18],30,[50,0,30,120,140,200]],
+    [.84,[7,12,28],[13,21,48],[24,33,63],[90,120,200,.18],30,[50,0,30,120,140,200]],
+    [.93,[188,216,242],[220,235,247],[247,250,253],[255,238,206,.6],46,[0,.42,-18,255,251,242]]
   ];
   var clock=day.querySelector('.clock'),digits=[].slice.call(day.querySelectorAll('.dg')),mer=day.querySelectorAll('.mer span');
   var mos=day.querySelectorAll('.mo'),scrs=day.querySelectorAll('.scr'),tl=day.querySelectorAll('.tl button'),lbls=day.querySelectorAll('.devlbl span');
-  var LBL=[0,1,2,2,2];
+  var LBL=[0,1,2,2,2,2];
   var ck=day.querySelector('.ck-scene'),ro=day.querySelector('.ro-scene'),tm=day.querySelector('.tm-scene'),py=day.querySelector('.py-scene');
   var roW=words(ro.querySelector('[data-words]'),'wd off','span');
   var tmRows=[].slice.call(tm.querySelectorAll('.tr')),tmTot=tm.querySelector('[data-tm-total]');
-  var pyAmt=[].slice.call(py.querySelectorAll('[data-v]')),pyTot=py.querySelector('[data-py-total]'),pyTop=py.querySelector('[data-py-top]'),pyChip=py.querySelector('[data-py-chip]');
+  var pyAmt=[].slice.call(py.querySelectorAll('[data-v]')),pyTot=py.querySelector('[data-py-total]'),pyTop=py.querySelector('[data-py-top]');
   var gn=document.getElementById('gn'),cur=-1,lastMin=-1,last={};
   function mix(a,b,t){return a.map(function(v,i){return i===3?+(v+(b[i]-v)*t).toFixed(3):Math.round(v+(b[i]-v)*t)})}
   function sky(p){
@@ -85,7 +84,7 @@
     s.setProperty('--wo',(a[6][1]+(b[6][1]-a[6][1])*t).toFixed(3));
     s.setProperty('--wk',(a[6][2]+(b[6][2]-a[6][2])*t).toFixed(2));
     s.setProperty('--wc',w.slice(3).join(','));
-    day.classList.toggle('night',p>.8);
+    day.classList.toggle('night',p>.7&&p<.885);
   }
   function setClock(m,isLive){
     if(m===lastMin&&clock.classList.contains('live')===isLive) return; lastMin=m;
@@ -108,8 +107,8 @@
     /* 5:45 the notification arrives */
     var n0=R||i>0?1:clamp((q-.1)/.22);
     day.style.setProperty('--n0',n0.toFixed(3));
-    /* 7:58 PIN fills, then the check draws */
-    var c=R||i>1?5:i<1?0:q<.12?0:q<.42?1+Math.floor((q-.12)/.075):q<.5?4:5;
+    /* 7:58 the PIN fills (1 to 4), her own card shows (5), she presses Clock in (6), the receipt draws (7) */
+    var c=R||i>1?7:i<1?0:q<.08?0:q<.28?1+Math.floor((q-.08)/.05):q<.32?4:q<.44?5:q<.5?6:7;
     put('ck',c,function(v){ck.dataset.ck=v});
     /* 12:30 Rondo is asked, answers, prepares */
     var r=R||i>2?3:i<2?0:q<.1?0:q<.22?1:q<.55?2:3;
@@ -119,24 +118,24 @@
     /* 4:00 PM punches land in order */
     var t=R||i>3?5:i<3?0:q<.04?0:Math.min(5,1+Math.floor((q-.04)/.09));
     put('tm',t,function(v){var sum=0;tmRows.forEach(function(row,k){row.classList.toggle('off',k>=v);if(k<v)sum+=+row.dataset.h});tmTot.textContent=Math.floor(sum/60)+' h'+(sum%60?' '+String(sum%60).padStart(2,'0'):'')});
-    /* 10:00 PM pay resolves person by person */
-    var y=R||i>4?5:i<4?0:q<.08?0:Math.min(5,1+Math.floor((q-.08)/.08));
+    /* Monday 9:00 pay resolves person by person */
+    var y=R||i>5?5:i<5?0:q<.08?0:Math.min(5,1+Math.floor((q-.08)/.08));
     put('py',y,function(v){var sum=0;pyAmt.forEach(function(a,k){var on=k<v;a.classList.toggle('pend',!on);a.textContent=on?money(+a.dataset.v):'—';if(on)sum+=+a.dataset.v});
-      pyTot.textContent=money(sum);pyTop.textContent=v?money(sum):'—';pyChip.textContent=ES?(v<5?'Calculando':'Calculado'):(v<5?'Calculating':'Calculated');pyChip.dataset.state=v<5?'pending':'done'});
+      pyTot.textContent=pyTop.textContent=v?money(sum):'—'});
   }
   function dayTick(){
     var r=day.getBoundingClientRect(),tot=r.height-innerHeight;
     var p=clamp(-r.top/tot);
     sky(p);
-    var i=Math.min(4,Math.floor(p*5)),q=Math.min(1,p*5-i);
+    var i=Math.min(5,Math.floor(p*6)),q=Math.min(1,p*6-i);
     if(i!==cur) setMoment(i);
-    var lv=!rm()&&i<4&&q>.62;
+    var lv=!rm()&&i<5&&q>.62;
     setClock(lv?Math.round(A[i]+(A[i+1]-A[i])*ss((q-.62)/.38)):A[i],lv);
     scenes(i,q);
   }
   tl.forEach(function(b){b.addEventListener('click',function(){
     var i=+b.dataset.go,tot=day.offsetHeight-innerHeight;
-    window.scrollTo({top:day.offsetTop+tot*(i+.4)/5,behavior:rm()?'auto':'smooth'});
+    window.scrollTo({top:day.offsetTop+tot*(i+.4)/6,behavior:rm()?'auto':'smooth'});
   })});
 
   /* ---------------- other scroll effects ---------------- */
@@ -174,7 +173,7 @@
   var ok=document.getElementById('ok'),okm=document.getElementById('ok-m'),seg0=document.querySelector('.seg [aria-pressed="true"]'),lang=seg0&&seg0.dataset.lang||'en';
   /* the Spanish page starts the conversation in Spanish */
   if(convo)convo.setAttribute('lang',lang);
-  function okText(){if(ok.getAttribute('aria-pressed')==='true'){ok.textContent=lang==='es'?'Aprobado':'Approved';okm.textContent=lang==='es'?'Dana cubre el domingo, 12:00 a 8:00. Es solo una muestra.':'Dana is on Sunday, 12:00 to 8:00. Sample only.'}}
+  function okText(){if(ok.getAttribute('aria-pressed')==='true'){ok.textContent=lang==='es'?'Aprobado':'Approved';okm.textContent=lang==='es'?'El turno de Dana quedó guardado. Tú decides cuándo publicarlo. Es solo una muestra.':'Dana’s Sunday shift is saved. You publish it when you’re ready. Sample only.'}}
   ok.addEventListener('click',function(){ok.setAttribute('aria-pressed','true');okText()});
   convo.addEventListener('focusin',function(){if(!convo.classList.contains('on')){convo.classList.add('instant','on');if(!typed)typeAnswer()}});
   document.querySelectorAll('.seg button').forEach(function(b){b.addEventListener('click',function(){

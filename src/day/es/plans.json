@@ -109,7 +109,7 @@
 ],
 [
 "<b>Scheduling</b><span>Publish the week, open shifts, swaps and time off.</span>",
-"<b>Horarios</b><span>Publica la semana, turnos abiertos, cambios de turno y tiempo libre.</span>"
+"<b>Horarios</b><span>Publica la semana, turnos abiertos, cambios de turno y días libres.</span>"
 ],
 [
 "<b>Tablet time clock</b><span>A PIN for each person on a shared tablet.</span>",
@@ -121,7 +121,7 @@
 ],
 [
 "<b>Payroll calculation</b><span>Pay statements from approved hours, ready to export.</span>",
-"<b>Cálculo de nómina</b><span>Comprobantes de nómina con las horas aprobadas, listos para exportar.</span>"
+"<b>Cálculo de nómina</b><span>Comprobantes de pago con las horas aprobadas, listos para exportar.</span>"
 ],
 [
 "<span>The Owner’s assistant, with every change approved.</span>",
@@ -133,7 +133,7 @@
 ],
 [
 "<b>Your team’s app</b><span>Shifts, requests and pay statements, in any browser.</span>",
-"<b>La app de tu equipo</b><span>Turnos, solicitudes y comprobantes de nómina, en cualquier navegador.</span>"
+"<b>La app de tu equipo</b><span>Turnos, solicitudes y comprobantes de pago, en cualquier navegador.</span>"
 ],
 [
 "<b>Setup with Jose</b><span>We set up your workplace with you.</span>",
@@ -165,11 +165,11 @@
 ],
 [
 "<p class=\"k\">First week</p><h3>Publish the schedule</h3><p>Your team sees their shifts, swaps shifts and asks for time off, in English or Spanish.</p>",
-"<p class=\"k\">Primera semana</p><h3>Publica el horario</h3><p>Tu equipo ve sus turnos, cambia turnos y pide tiempo libre, en español o en inglés.</p>"
+"<p class=\"k\">Primera semana</p><h3>Publica el horario</h3><p>Tu equipo ve sus turnos, cambia turnos y pide días libres, en español o en inglés.</p>"
 ],
 [
 "<p class=\"k\">Second week</p><h3>Approve timecards</h3><p>NEVORA calculates payroll from the approved hours and makes a pay statement for each employee.</p>",
-"<p class=\"k\">Segunda semana</p><h3>Aprueba las tarjetas de tiempo</h3><p>NEVORA calcula la nómina con las horas aprobadas y prepara un comprobante de nómina para cada empleado.</p>"
+"<p class=\"k\">Segunda semana</p><h3>Aprueba las tarjetas de tiempo</h3><p>NEVORA calcula la nómina con las horas aprobadas y prepara un comprobante de pago para cada empleado.</p>"
 ],
 [
 "<p class=\"k\">Day 30</p><h3>Pick a plan</h3><p>The Owner picks a plan in NEVORA. Nothing is charged until you do.</p>",
@@ -217,7 +217,7 @@
 ],
 [
 "Does NEVORA pay my employees or file payroll taxes?{{icon:caret-down}}</summary><p>No. NEVORA calculates pay statements from the hours you approve. It does not pay employees or file payroll taxes.",
-"¿NEVORA les paga a mis empleados o presenta los impuestos de nómina?{{icon:caret-down}}</summary><p>No. NEVORA calcula los comprobantes de nómina con las horas que apruebas. No les paga a los empleados ni presenta impuestos de nómina."
+"¿NEVORA les paga a mis empleados o presenta los impuestos de nómina?{{icon:caret-down}}</summary><p>No. NEVORA calcula los comprobantes de pago con las horas que apruebas. No les paga a los empleados ni presenta impuestos de nómina."
 ],
 [
 ">Start your 30 days.<",

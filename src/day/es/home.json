@@ -57,7 +57,7 @@
 ],
 [
 "Clocked in, two minutes early.",
-"Entrada marcada, dos minutos antes."
+"Entrada registrada, dos minutos antes."
 ],
 [
 "She types her PIN on the café tablet. NEVORA records the time, the place and the shift.",
@@ -80,8 +80,8 @@
 "Una llegada tarde se nota hoy, así que la resuelves ahora y no el día de pago."
 ],
 [
-"Close the week.",
-"Cierra la semana."
+"Payroll is already lined up.",
+"La nómina ya está encaminada."
 ],
 [
 "Approve the hours and NEVORA calculates each person's pay. You still pay your team and file payroll taxes.",
@@ -281,7 +281,7 @@
 ],
 [
 "Scheduling, with swaps and time off",
-"Horarios, con cambios de turno y tiempo libre"
+"Horarios, con cambios de turno y días libres"
 ],
 [
 "A tablet time clock with PINs",
@@ -293,7 +293,7 @@
 ],
 [
 "Payroll calculation and pay statements",
-"Cálculo de nómina y comprobantes de nómina"
+"Cálculo de nómina y comprobantes de pago"
 ],
 [
 "Rondo for the Owner",
@@ -346,5 +346,25 @@
 [
 "<span class=\"mer\"><span>AM</span><span class=\"off\">PM</span></span>",
 "<span class=\"mer\"><span>a. m.</span><span class=\"off\">p. m.</span></span>"
+],
+[
+"The week ends tomorrow. Payroll shows the pay period, the scheduled payday and the day the timecards can be approved.",
+"La semana termina mañana. Nómina muestra el período de pago, el día de pago programado y el día en que se pueden aprobar las tarjetas de tiempo."
+],
+[
+"<span class=\"sr\">Monday, 9:00 AM. </span>",
+"<span class=\"sr\">Lunes, 9:00 a. m. </span>"
+],
+[
+"Monday, the pay is calculated.",
+"El lunes, la paga queda calculada."
+],
+[
+"<small>Closing</small>",
+"<small>Cierre</small>"
+],
+[
+"<b>Mon 9:00<",
+"<b>lun 9:00<"
 ]
 ]

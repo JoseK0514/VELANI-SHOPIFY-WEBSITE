@@ -10,7 +10,7 @@
   ],
   [
    "}Time<",
-   "}Tiempo<"
+   "}Horas<"
   ],
   [
    "}Payroll<",
@@ -30,7 +30,7 @@
   ],
   [
    "}Insights<",
-   "}Análisis<"
+   "}Informes<"
   ],
   [
    "}Updates<",
@@ -43,10 +43,6 @@
   [
    "}Help<",
    "}Ayuda<"
-  ],
-  [
-   ">Powered by VELANI LLC<",
-   ">Desarrollado por VELANI LLC<"
   ]
  ],
  "PART_TOP": [
@@ -66,7 +62,7 @@
   ],
   [
    "}Time<",
-   "}Tiempo<"
+   "}Horas<"
   ],
   [
    "}Payroll<",
@@ -88,7 +84,7 @@
   ],
   [
    "}Time<",
-   "}Tiempo<"
+   "}Horas<"
   ],
   [
    "}Pay<",
@@ -117,16 +113,8 @@
    ">Tableta conectada<"
   ],
   [
-   ">Eastern time<",
-   ">Hora del este<"
-  ],
-  [
-   ">Main Street iPad<",
-   ">iPad de Main Street<"
-  ],
-  [
-   ">Powered by VELANI LLC<",
-   ">Desarrollado por VELANI LLC<"
+   ">New York time<",
+   ">Hora de New York<"
   ]
  ],
  "SCR_OWNER": [
@@ -136,7 +124,7 @@
   ],
   [
    ">2 things need you<",
-   ">2 pendientes te esperan<"
+   ">2 asuntos pendientes<"
   ],
   [
    "}Saturday, November 7<",
@@ -160,7 +148,7 @@
   ],
   [
    "}Add employee<",
-   "}Añadir empleado<"
+   "}Empleado<"
   ],
   [
    "}Send update<",
@@ -179,8 +167,8 @@
    ">Ver todo<"
   ],
   [
-   ">Cover 1 open shift<",
-   ">Cubre 1 turno disponible<"
+   ">Cover an open shift<",
+   ">Cubrir turno<"
   ],
   [
    ">Next: Sun, Nov 8, 12:00 PM – 8:00 PM<",
@@ -192,7 +180,7 @@
   ],
   [
    ">Not clocked in · shift began 7:30 AM<",
-   ">Sin ponchar · el turno empezó a las 7:30 AM<"
+   ">Sin ponchar · turno desde 7:30 AM<"
   ],
   [
    ">Today<",
@@ -203,16 +191,16 @@
    ">Ver a todos<"
   ],
   [
-   ">People today<",
-   ">Personas hoy<"
+   ">People<",
+   ">Personas<"
   ],
   [
    ">Scheduled<",
    ">Programado<"
   ],
   [
-   ">Peak, 12 PM<",
-   ">Máximo, 12 p. m.<"
+   ">Peak, 12:00 PM<",
+   ">Máximo, 12:00 PM<"
   ],
   [
    ">People scheduled by hour<",
@@ -221,18 +209,6 @@
   [
    ">Now<",
    ">Ahora<"
-  ],
-  [
-   ">11 AM<",
-   ">11 a. m.<"
-  ],
-  [
-   ">3 PM<",
-   ">3 p. m.<"
-  ],
-  [
-   ">Not clocked in · 15 min<",
-   ">Sin ponchar · 15 min<"
   ],
   [
    ">Scheduled payday<",
@@ -284,7 +260,7 @@
   ],
   [
    ">Staffing <",
-   ">Cobertura <"
+   ">Personal <"
   ],
   [
    ">168 h of 176 h<",
@@ -358,11 +334,11 @@
   ],
   [
    ">Staffing <",
-   ">Cobertura <"
+   ">Personal <"
   ],
   [
-   ">168 h of 176 h{",
-   ">168 h de 176 h{"
+   ">168 h of 176 h<",
+   ">168 h de 176 h<"
   ],
   [
    ">Published<",
@@ -403,6 +379,104 @@
   [
    ">Sun 8<",
    ">dom 8<"
+  ],
+  [
+   ">Open shifts<",
+   ">Turnos disponibles<"
+  ],
+  [
+   ">1 open{",
+   ">1 disponible{"
+  ],
+  [
+   ">Register<",
+   ">Caja<"
+  ],
+  [
+   ">Kitchen<",
+   ">Cocina<"
+  ]
+ ],
+ "SCR_SCHED_NEXT": [
+  [
+   ">Schedule<",
+   ">Horario<"
+  ],
+  [
+   ">Saturday, November 7<",
+   ">sábado, 7 de noviembre<"
+  ],
+  [
+   ">Publish<",
+   ">Publicar<"
+  ],
+  [
+   "}Add shift<",
+   "}Añadir turno<"
+  ],
+  [
+   ">Nov 9–15<",
+   ">9–15 de nov.<"
+  ],
+  [
+   "}Published<",
+   "}Publicado<"
+  ],
+  [
+   ">Draft<",
+   ">Borrador<"
+  ],
+  [
+   ">Covered this week<",
+   ">Cubierto esta semana<"
+  ],
+  [
+   ">Staffing <",
+   ">Personal <"
+  ],
+  [
+   ">168 h of 176 h<",
+   ">168 h de 176 h<"
+  ],
+  [
+   ">Published<",
+   ">Publicado<"
+  ],
+  [
+   ">Open<",
+   ">Disponible<"
+  ],
+  [
+   ">5 people · 168 h<",
+   ">5 personas · 168 h<"
+  ],
+  [
+   ">Mon 9<",
+   ">lun 9<"
+  ],
+  [
+   ">Tue 10<",
+   ">mar 10<"
+  ],
+  [
+   ">Wed 11<",
+   ">mié 11<"
+  ],
+  [
+   ">Thu 12<",
+   ">jue 12<"
+  ],
+  [
+   ">Fri 13<",
+   ">vie 13<"
+  ],
+  [
+   ">Sat 14<",
+   ">sáb 14<"
+  ],
+  [
+   ">Sun 15<",
+   ">dom 15<"
   ],
   [
    ">Open shifts<",
@@ -479,10 +553,6 @@
    ">En curso<"
   ],
   [
-   ">Time exports<",
-   ">Exportaciones de tiempo<"
-  ],
-  [
    ">Download hours for payroll<",
    ">Descarga las horas para la nómina<"
   ],
@@ -491,8 +561,12 @@
    ">Correcciones de tiempo<"
   ],
   [
+   ">Time exports<",
+   ">Exportar horas<"
+  ],
+  [
    ">Fixes people asked for<",
-   ">Arreglos que pidió tu equipo<"
+   ">Correcciones que pidió el equipo<"
   ]
  ],
  "SCR_PAYROLL_D": [
@@ -502,7 +576,7 @@
   ],
   [
    ">Calculate pay and share statements. You pay your team outside NEVORA.<",
-   ">Calcula el pago y comparte los talonarios. Tú le pagas a tu equipo fuera de NEVORA.<"
+   ">Calcula el pago y comparte los comprobantes. Tú le pagas a tu equipo fuera de NEVORA.<"
   ],
   [
    ">Pay runs<",
@@ -510,47 +584,67 @@
   ],
   [
    ">Time exports<",
-   ">Exportaciones de tiempo<"
+   ">Exportar horas<"
   ],
   [
    ">Settings<",
    ">Configuración<"
   ],
   [
+   ">Recent payrolls<",
+   ">Nóminas recientes<"
+  ],
+  [
+   ">Payroll history<",
+   ">Historial de nómina<"
+  ],
+  [
+   ">Oct 26–Nov 1<",
+   ">26 de oct. – 1 de nov.<"
+  ],
+  [
+   ">Payday Fri, Nov 6 · Approved<",
+   ">Fecha de pago: vie, 6 nov · Aprobada<"
+  ],
+  [
+   ">Oct 19–25<",
+   ">19–25 de oct.<"
+  ],
+  [
+   ">Payday Fri, Oct 30 · Approved<",
+   ">Fecha de pago: vie, 30 oct · Aprobada<"
+  ],
+  [
+   ">Oct 12–18<",
+   ">12–18 de oct.<"
+  ],
+  [
+   ">Payday Fri, Oct 23 · Approved<",
+   ">Fecha de pago: vie, 23 oct · Aprobada<"
+  ],
+  [
+   ">Net<",
+   ">Neto<"
+  ],
+  [
+   ">Up next<",
+   ">Lo próximo<"
+  ],
+  [
    ">Weekly payroll<",
    ">Nómina semanal<"
   ],
   [
-   ">Calculated<",
-   ">Calculado<"
-  ],
-  [
    ">Nov 2–8 · Scheduled payday Fri, Nov 13<",
-   ">2–8 de nov. · Día de pago programado: vie, 13 nov<"
-  ],
-  [
-   ">Employee amounts<",
-   ">Montos por empleado<"
-  ],
-  [
-   ">Gross pay<",
-   ">Pago bruto<"
-  ],
-  [
-   ">5 people<",
-   ">5 personas<"
-  ],
-  [
-   ">Up next<",
-   ">A continuación<"
+   ">2–8 de nov. · Pago programado vie, 13 nov<"
   ],
   [
    ">Timecards<",
    ">Tarjetas de tiempo<"
   ],
   [
-   ">Approved Mon, Nov 9<",
-   ">Aprobadas el lun, 9 nov<"
+   ">Can be approved from Mon, Nov 9<",
+   ">Se puede aprobar a partir del lun, 9 nov<"
   ],
   [
    ">Prepare payroll<",
@@ -562,7 +656,7 @@
   ],
   [
    ">Review pay<",
-   ">Revisar pago<"
+   ">Revisar el pago<"
   ],
   [
    ">Hours, rates and deductions<",
@@ -574,7 +668,7 @@
   ],
   [
    ">Then share pay statements<",
-   ">Luego comparte los talonarios<"
+   ">Luego comparte los comprobantes de pago<"
   ]
  ],
  "SCR_TEAM_D": [
@@ -583,8 +677,8 @@
    ">Equipo<"
   ],
   [
-   ">5 employees · 2 working now<",
-   ">5 empleados · 2 trabajando ahora<"
+   ">5 employees<",
+   ">5 empleados<"
   ],
   [
    "}Add<",
@@ -593,10 +687,6 @@
   [
    "}Search people<",
    "}Buscar personas<"
-  ],
-  [
-   ">Employees<",
-   ">Empleados<"
   ],
   [
    ">All<",
@@ -631,10 +721,6 @@
    ">Sin ponchar · 15 min<"
   ],
   [
-   ">Team tools<",
-   ">Herramientas del equipo<"
-  ],
-  [
    ">Hours this week<",
    ">Horas esta semana<"
   ],
@@ -652,11 +738,11 @@
   ],
   [
    ">Help someone sign in<",
-   ">Ayuda a alguien a entrar<"
+   ">Ayudar a iniciar sesión<"
   ],
   [
    ">Reset a password or Clocker PIN<",
-   ">Restablece una contraseña o un PIN de Clocker<"
+   ">Restablecer una contraseña o un PIN de Clocker<"
   ]
  ],
  "SCR_RONDO_D": [
@@ -666,51 +752,43 @@
   ],
   [
    ">See what needs your attention, then investigate your options.<",
-   ">Mira qué necesita tu atención y luego investiga tus opciones.<"
+   ">Mira lo que necesita tu atención y luego investiga tus opciones.<"
   ],
   [
-   ">Needs your attention<",
-   ">Necesita tu atención<"
+   ">Conversation<",
+   ">Conversación<"
   ],
   [
-   "}Check again<",
-   "}Revisar de nuevo<"
+   ">Answer and reasoning<",
+   ">Respuesta y razonamiento<"
   ],
   [
-   ">Today’s staffing and recorded-punch issues. Your briefing choices do not change schedules or time records.<",
-   ">Asuntos de personal y de ponches registrados de hoy. Lo que elijas en este resumen no cambia horarios ni registros de tiempo.<"
+   ">Dana Kim is off Sunday and at 32 h this week, so the shift brings her to 40 h. Ana Colón is already at 40 h.<",
+   ">Dana Kim está libre el domingo y lleva 32 h esta semana, así que el turno la lleva a 40 h. Ana Colón ya tiene 40 h.<"
   ],
   [
-   ">Check shifts without a clock-in<",
-   ">Revisa los turnos sin ponche de entrada<"
+   ">Published schedule<",
+   ">Horario publicado<"
   ],
   [
-   ">Main Street · Sat, Nov 7 · Observed 7:45 AM<",
-   ">Main Street · sáb, 7 nov · Observado 7:45 AM<"
+   ">Observed 12:30 PM<",
+   ">Visto 12:30 PM<"
   ],
   [
-   ">1 published shift started without a recorded clock-in. Verify attendance before choosing coverage.<",
-   ">1 turno publicado empezó sin un ponche de entrada registrado. Verifica la asistencia antes de escoger cobertura.<"
+   ">Your question<",
+   ">Tu pregunta<"
   ],
   [
-   ">Published shifts and recorded punches<",
-   ">Turnos publicados y ponches registrados<"
+   ">Type a question to enable Ask. 0/2000 characters<",
+   ">Escribe una pregunta para activar Preguntar. 0/2000 caracteres<"
   ],
   [
-   ">Review source<",
-   ">Ver fuente<"
+   ">Ask<",
+   ">Preguntar<"
   ],
   [
-   ">Track this issue<",
-   ">Dar seguimiento<"
-  ],
-  [
-   ">Later · 1 hour<",
-   ">Más tarde · 1 hora<"
-  ],
-  [
-   ">Not relevant today<",
-   ">No aplica hoy<"
+   ">Starter questions<",
+   ">Preguntas para empezar<"
   ],
   [
    ">Coverage · Draft only<",
@@ -721,100 +799,32 @@
    ">Revisar cambios del borrador<"
   ],
   [
-   ">Waiting for you<",
-   ">Te espera<"
-  ],
-  [
-   ">Sun, Nov 8 · Eastern time<",
-   ">dom, 8 nov · Hora del este<"
-  ],
-  [
-   ">Main Street · Register<",
-   ">Main Street · Caja<"
+   ">Sun, Nov 8 · New York time<",
+   ">dom, 8 nov · Hora de New York<"
   ],
   [
    ">This assignment is added as drafts. Existing shifts stay as they are, and publishing is a separate decision.<",
-   ">Esta asignación se añade como borrador. Los turnos existentes no cambian, y publicar es una decisión aparte.<"
+   ">Esta asignación se añade como borrador. Los turnos existentes se mantienen. Tú decides después si publicas.<"
   ],
   [
    ">I checked these assignments and want to save them as drafts.<",
-   ">Revisé estas asignaciones y quiero guardarlas como borradores.<"
+   ">Revisé estas asignaciones y quiero guardarlas como borrador.<"
   ],
   [
    ">Save 1 draft assignment<",
    ">Guardar 1 borrador<"
   ],
   [
+   ">Main Street · Register<",
+   ">Main Street · Caja<"
+  ],
+  [
    ">Back to comparison<",
    ">Volver a la comparación<"
   ],
   [
-   ">Conversation<",
-   ">Conversación<"
-  ],
-  [
-   ">You<",
-   ">Tú<"
-  ],
-  [
-   ">Who can cover the open shift on Sunday?<",
-   ">¿Quién cubre el turno del domingo?<"
-  ],
-  [
-   ">Dana Kim is off Sunday and at 32 h this week, so the shift brings her to 40 h. Ana Colón is already at 40 h.<",
-   ">Dana Kim está libre el domingo y lleva 32 h esta semana, así que el turno la lleva a 40 h. Ana Colón ya tiene 40 h.<"
-  ],
-  [
-   ">Published schedule · Nov 2–8 · Checked 7:46 AM<",
-   ">Horario publicado · 2–8 de nov. · Revisado 7:46 AM<"
-  ],
-  [
-   ">Your question<",
-   ">Tu pregunta<"
-  ],
-  [
-   ">0/2000 characters<",
-   ">0/2000 caracteres<"
-  ],
-  [
-   ">Ask<",
-   ">Preguntar<"
-  ],
-  [
-   ">Weekly plan<",
-   ">Plan semanal<"
-  ],
-  [
-   ">Company knowledge<",
-   ">Conocimiento de la empresa<"
-  ],
-  [
-   ">Business records<",
-   ">Registros del negocio<"
-  ],
-  [
-   ">Owner priorities<",
-   ">Prioridades del dueño<"
-  ],
-  [
-   ">Save what matters to you for future investigations.<",
-   ">Guarda lo que te importa para futuras investigaciones.<"
-  ],
-  [
-   ">Your priorities<",
-   ">Tus prioridades<"
-  ],
-  [
-   ">Keep two people on the counter at lunch. Keep everyone at 40 h or under.<",
-   ">Mantén dos personas en el mostrador a la hora de almuerzo. Nadie pasa de 40 h.<"
-  ],
-  [
-   ">72/2000 characters<",
-   ">78/2000 caracteres<"
-  ],
-  [
-   ">Save priorities<",
-   ">Guardar prioridades<"
+   ">Tools and saved work<",
+   ">Herramientas y trabajo guardado<"
   ]
  ],
  "SCR_EMP": [
@@ -823,8 +833,8 @@
    ">sábado, 7 nov · Main Street<"
   ],
   [
-   ">Good morning, Alexandra<",
-   ">Buenos días, Alexandra<"
+   ">Welcome back, Alexandra<",
+   ">Hola de nuevo, Alexandra<"
   ],
   [
    ">Hours<",
@@ -864,11 +874,11 @@
   ],
   [
    ">Clock in on the Main Street tablet<",
-   ">Poncha en la tableta de Main Street<"
+   ">Poncha entrada en la tableta de Main Street<"
   ],
   [
    ">Take breaks and clock out there too<",
-   ">Los descansos y la salida, ahí también<"
+   ">Ahí también ponchas descansos y salida<"
   ],
   [
    ">Shift details<",
@@ -916,7 +926,7 @@
   ],
   [
    ">Scheduled<",
-   ">Programado<"
+   ">Programadas<"
   ],
   [
    ">Nov 2–8<",
@@ -978,7 +988,7 @@
   ],
   [
    ">Action needed<",
-   ">Requiere acción<"
+   ">Pendiente<"
   ],
   [
    ">Confirm<",
@@ -986,17 +996,13 @@
   ],
   [
    ">Coming up<",
-   ">Próximos<"
-  ],
-  [
-   ">Tomorrow<",
-   ">Mañana<"
+   ">Próximos turnos<"
   ]
  ],
  "SCR_EMP_TIME": [
   [
    ">Time<",
-   ">Tiempo<"
+   ">Horas<"
   ],
   [
    ">Sat, Nov 7 · Main Street<",
@@ -1004,7 +1010,7 @@
   ],
   [
    ">Past timecards<",
-   ">Tarjetas anteriores<"
+   ">Tarjetas de tiempo anteriores<"
   ],
   [
    ">This week<",
@@ -1016,7 +1022,7 @@
   ],
   [
    ">Right now<",
-   ">Ahora mismo<"
+   ">Ahora<"
   ],
   [
    ">Clocked in<",
@@ -1044,7 +1050,7 @@
   ],
   [
    ">30 min break<",
-   ">Descanso de 30 min<"
+   ">30 min de descanso<"
   ],
   [
    ">Wed<",
@@ -1064,7 +1070,7 @@
   ],
   [
    ">Fix a missed punch<",
-   ">Arreglar un ponche<"
+   ">Corregir un ponche<"
   ],
   [
    ">Hours include breaks.<",
@@ -1090,15 +1096,15 @@
   ],
   [
    ">For work Nov 2–8<",
-   ">Por trabajo del 2–8 de nov.<"
+   ">Por el trabajo del 2–8 de nov.<"
   ],
   [
    ">Last pay statement<",
-   ">Último talonario<"
+   ">Último comprobante de pago<"
   ],
   [
    "}Statement ready<",
-   "}Talonario listo<"
+   "}Comprobante listo<"
   ],
   [
    ">Fri, Nov 6<",
@@ -1106,11 +1112,11 @@
   ],
   [
    ">For work Oct 26–Nov 1<",
-   ">Por trabajo del 26 de oct. – 1 de nov.<"
+   ">Por el trabajo del 26 de oct. – 1 de nov.<"
   ],
   [
    "}View statement<",
-   "}Ver talonario<"
+   "}Ver comprobante<"
   ],
   [
    ">Earlier<",
@@ -1118,7 +1124,7 @@
   ],
   [
    ">See all<",
-   ">Ver todo<"
+   ">Ver todos<"
   ],
   [
    ">Fri, Oct 30<",
@@ -1126,7 +1132,7 @@
   ],
   [
    ">For work Oct 19–25<",
-   ">Por trabajo del 19–25 de oct.<"
+   ">Por el trabajo del 19–25 de oct.<"
   ],
   [
    ">Fri, Oct 23<",
@@ -1134,11 +1140,15 @@
   ],
   [
    ">For work Oct 12–18<",
-   ">Por trabajo del 12–18 de oct.<"
+   ">Por el trabajo del 12–18 de oct.<"
   ],
   [
    ">Your employer pays you. NEVORA shows your pay statement.<",
-   ">Tu patrono te paga. NEVORA te muestra tu talonario.<"
+   ">Tu patrono te paga. NEVORA muestra tu comprobante de pago.<"
+  ],
+  [
+   ">Open a statement to download its PDF. Downloaded files may contain personal pay information.<",
+   ">Abre un comprobante para descargar su PDF. Los archivos descargados pueden contener información personal de pago.<"
   ]
  ],
  "SCR_EMP_REQ": [
@@ -1152,7 +1162,7 @@
   ],
   [
    "}Request time off<",
-   "}Pedir días libres<"
+   "}Solicitar días libres<"
   ],
   [
    ">Waiting <",
@@ -1180,7 +1190,7 @@
   ],
   [
    ">Thu · 12:00 PM – 4:00 PM<",
-   ">jue · 12:00 – 4:00 p. m.<"
+   ">jue · 12:00 PM – 4:00 PM<"
   ],
   [
    ">Open a request to see its details or withdraw it.<",
@@ -1227,32 +1237,138 @@
    ">Nómina<"
   ],
   [
+   ">Weekly · Northside Café<",
+   ">Semanal · Northside Café<"
+  ],
+  [
+   "}Settings<",
+   "}Configuración<"
+  ],
+  [
    ">Calculate pay and share statements. You pay your team outside NEVORA.<",
-   ">Calcula el pago y comparte los talonarios. Tú le pagas a tu equipo fuera de NEVORA.<"
+   ">Calcula el pago y comparte los comprobantes. Tú le pagas a tu equipo fuera de NEVORA.<"
   ],
   [
-   ">Approved hours<",
-   ">Horas aprobadas<"
-  ],
-  [
-   ">Gross pay<",
-   ">Pago bruto<"
+   ">Up next · Weekly payroll<",
+   ">Lo próximo · Nómina semanal<"
   ],
   [
    ">Nov 2–8<",
    ">2–8 de nov.<"
   ],
   [
-   ">5 people<",
-   ">5 personas<"
+   ">Scheduled payday<",
+   ">Día de pago programado<"
   ],
   [
-   ">Calculated<",
-   ">Calculado<"
+   ">Nov 13<",
+   ">13 nov<"
   ],
   [
-   ">Scheduled payday Fri, Nov 13<",
-   ">Día de pago: vie, 13 nov<"
+   ">in 6 days<",
+   ">en 6 días<"
+  ],
+  [
+   ">Prepare payroll<",
+   ">Preparar nómina<"
+  ],
+  [
+   ">Bring in approved time for this period<",
+   ">Trae el tiempo aprobado de este período<"
+  ],
+  [
+   ">Review pay<",
+   ">Revisar el pago<"
+  ],
+  [
+   ">Hours, rates and deductions<",
+   ">Horas, tarifas y deducciones<"
+  ],
+  [
+   ">Approve payroll<",
+   ">Aprobar nómina<"
+  ],
+  [
+   ">Then share pay statements<",
+   ">Luego comparte los comprobantes de pago<"
+  ],
+  [
+   ">Timecards<",
+   ">Tarjetas de tiempo<"
+  ],
+  [
+   ">Can be approved from Mon, Nov 9<",
+   ">Se puede aprobar a partir del lun, 9 nov<"
+  ],
+  [
+   ">Recent payrolls<",
+   ">Nóminas recientes<"
+  ],
+  [
+   ">Payroll history<",
+   ">Historial de nómina<"
+  ],
+  [
+   ">Oct 26–Nov 1<",
+   ">26 de oct. – 1 de nov.<"
+  ],
+  [
+   ">Payday Fri, Nov 6 · Approved<",
+   ">Fecha de pago: vie, 6 nov · Aprobada<"
+  ],
+  [
+   ">Oct 19–25<",
+   ">19–25 de oct.<"
+  ],
+  [
+   ">Payday Fri, Oct 30 · Approved<",
+   ">Fecha de pago: vie, 30 oct · Aprobada<"
+  ],
+  [
+   ">Net<",
+   ">Neto<"
+  ]
+ ],
+ "SCR_PAY_PEOPLE": [
+  [
+   ">Review payroll<",
+   ">Revisar nómina<"
+  ],
+  [
+   ">People<",
+   ">Personas<"
+  ],
+  [
+   ">Nov 2–8 · Payday Fri, Nov 13<",
+   ">2–8 de nov. · Fecha de pago: vie, 13 nov<"
+  ],
+  [
+   ">Gross pay<",
+   ">Pago bruto<"
+  ],
+  [
+   ">Employee deductions<",
+   ">Deducciones del empleado<"
+  ],
+  [
+   ">Employer contributions<",
+   ">Aportaciones patronales<"
+  ],
+  [
+   ">Net pay · 5 employees<",
+   ">Pago neto · 5 empleados<"
+  ],
+  [
+   ">Employee amounts<",
+   ">Cantidades por empleado<"
+  ],
+  [
+   ">Net pay<",
+   ">Pago neto<"
+  ],
+  [
+   ">Find an employee<",
+   ">Buscar un empleado<"
   ]
  ],
  "SCR_RONDO": [
@@ -1265,24 +1381,28 @@
    ">Conversación<"
   ],
   [
-   ">You<",
-   ">Tú<"
-  ],
-  [
-   ">Who can cover the open shift on Sunday?<",
-   ">¿Quién cubre el turno del domingo?<"
+   ">Answer and reasoning<",
+   ">Respuesta y razonamiento<"
   ],
   [
    ">Dana Kim is off Sunday and at 32 h this week, so the shift brings her to 40 h. Ana Colón is already at 40 h.<",
    ">Dana Kim está libre el domingo y lleva 32 h esta semana, así que el turno la lleva a 40 h. Ana Colón ya tiene 40 h.<"
   ],
   [
-   ">Published schedule · Nov 2–8 · Checked 12:30 PM<",
-   ">Horario publicado · 2–8 de nov. · Revisado 12:30 PM<"
+   ">Published schedule<",
+   ">Horario publicado<"
+  ],
+  [
+   ">Observed 12:30 PM<",
+   ">Visto 12:30 PM<"
   ],
   [
    ">Your question<",
    ">Tu pregunta<"
+  ],
+  [
+   ">Who can cover the open shift on Sunday?<",
+   ">¿Quién cubre el turno del domingo?<"
   ],
   [
    ">39/2000 characters<",
@@ -1293,6 +1413,10 @@
    ">Preguntar<"
   ],
   [
+   ">Investigating…<",
+   ">Investigando…<"
+  ],
+  [
    ">Coverage · Draft only<",
    ">Cobertura · Solo borrador<"
   ],
@@ -1301,20 +1425,24 @@
    ">Revisar cambios del borrador<"
   ],
   [
-   ">Sun, Nov 8 · 12:00 PM – 8:00 PM · Register<",
-   ">dom, 8 nov · 12:00 PM – 8:00 PM · Caja<"
+   ">Sun, Nov 8 · New York time<",
+   ">dom, 8 nov · Hora de New York<"
   ],
   [
    ">This assignment is added as drafts. Existing shifts stay as they are, and publishing is a separate decision.<",
-   ">Esta asignación se añade como borrador. Los turnos existentes no cambian, y publicar es una decisión aparte.<"
+   ">Esta asignación se añade como borrador. Los turnos existentes se mantienen. Tú decides después si publicas.<"
   ],
   [
    ">I checked these assignments and want to save them as drafts.<",
-   ">Revisé estas asignaciones y quiero guardarlas como borradores.<"
+   ">Revisé estas asignaciones y quiero guardarlas como borrador.<"
   ],
   [
    ">Save 1 draft assignment<",
    ">Guardar 1 borrador<"
+  ],
+  [
+   ">12:00 PM – 8:00 PM · 8 h · Register<",
+   ">12:00 PM – 8:00 PM · 8 h · Caja<"
   ]
  ],
  "SCR_CLOCK_READY": [
@@ -1323,20 +1451,16 @@
    ">Elige tu nombre<"
   ],
   [
-   "}Search names<",
-   "}Buscar nombre<"
+   ">Not on the list? Use your Employee ID.<",
+   ">¿No apareces? Usa tu ID de empleado.<"
   ],
   [
-   ">Not on the list? Use your employee ID.<",
-   ">¿No estás en la lista? Usa tu ID de empleado.<"
-  ],
-  [
-   ">Use employee ID<",
+   ">Use Employee ID<",
    ">Usar ID de empleado<"
   ],
   [
-   "}Español<",
-   "}English<"
+   "<span lang=\"es\">Español</span>",
+   "<span lang=\"en\">English</span>"
   ]
  ],
  "SCR_CLOCK_PIN": [
@@ -1357,8 +1481,8 @@
    ">Continuar{"
   ],
   [
-   "}Español<",
-   "}English<"
+   "<span lang=\"es\">Español</span>",
+   "<span lang=\"en\">English</span>"
   ]
  ],
  "SCR_CLOCK_LIVE": [
@@ -1405,8 +1529,28 @@
    ">Continuar{"
   ],
   [
-   "}Español<",
-   "}English<"
+   "<span lang=\"es\">Español</span>",
+   "<span lang=\"en\">English</span>"
+  ],
+  [
+   ">Hi, Alexandra.<",
+   ">Hola, Alexandra.<"
+  ],
+  [
+   ">Off clock<",
+   ">Fuera de turno<"
+  ],
+  [
+   ">Clock in{",
+   ">Ponchar entrada{"
+  ],
+  [
+   ">Refresh<",
+   ">Actualizar<"
+  ],
+  [
+   ">This screen clears after 30 seconds.<",
+   ">Esta pantalla se borra después de 30 segundos.<"
   ],
   [
    ">Clock in recorded<",

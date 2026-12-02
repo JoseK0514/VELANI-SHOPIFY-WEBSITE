@@ -77,11 +77,18 @@ test('the Spanish contact form sends the same topic values and team size as the 
 });
 test('the NEVORA time clock demo starts in Spanish on the Spanish page and offers English', () => {
   const html = renderPage('/pages/es-nevora').html;
-  // The time clock: the same English keys (data-t) with Spanish words, and the switch offers English
-  assert.match(html, /<div class="nv ck kio" data-kio lang="es" data-lang="es">/);
-  assert.match(html, /data-t="Enter your PIN">Ingresa tu PIN</);
-  assert.match(html, /<h3 class="kd-t">Entrada registrada<\/h3>/);
-  assert.match(html, /<span lang="en">English<\/span><\/button>/);
+  // The time clock is the library's Clocker screen in both languages: the Spanish pane shows, the English one waits behind the switch
+  assert.match(html, /<div class="kio" data-kio data-lang="es" role="group" aria-label="Registro de tiempo de muestra">/);
+  const es = html.slice(html.indexOf('<div class="kio-pane" data-pane="es" lang="es">'), html.indexOf('id="kio-m"'));
+  const en = html.slice(html.indexOf('<div class="kio-pane" data-pane="en" lang="en" hidden>'), html.indexOf('<div class="kio-pane" data-pane="es"'));
+  assert.match(es, />Ingresa tu PIN</);
+  assert.match(es, />Entrada registrada</);
+  assert.match(es, /data-lang-toggle[^>]*>[^]*?<span lang="en">English<\/span>/);
+  assert.match(en, />Enter your PIN</);
+  assert.match(en, /<span lang="es">Español<\/span>/);
+  const english = renderPage('/pages/nevora').html;
+  assert.match(english, /<div class="kio-pane" data-pane="en" lang="en">/);
+  assert.match(english, /<div class="kio-pane" data-pane="es" lang="es" hidden>/);
 });
 test('every page has a language switch; it round-trips between the pairs and falls back to the closest Spanish page', () => {
   const sw = html => [...html.matchAll(/<span class="lang-sw[^"]*" role="group" aria-label="([^"]+)"><a href="([^"]+)" hreflang="en" lang="en" aria-label="English"( aria-current="true")?>EN<\/a><span class="lang-sep" aria-hidden="true">\|<\/span><a href="([^"]+)" hreflang="es" lang="es" aria-label="Español"( aria-current="true")?>ES<\/a><\/span>/g)];

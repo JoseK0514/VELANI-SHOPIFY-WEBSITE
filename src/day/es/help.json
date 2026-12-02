@@ -25,7 +25,7 @@
 ],
 [
 "{{icon:device-tablet}}Clocking in",
-"{{icon:device-tablet}}Marcar entrada"
+"{{icon:device-tablet}}Ponchar entrada"
 ],
 [
 "{{icon:money}}Shifts and pay",
@@ -69,11 +69,11 @@
 ],
 [
 "I forgot my PIN.{{icon:caret-down}}</summary><p>Your 4-digit PIN is only for clocking in on your workplace’s tablet. It isn’t your password. Ask the Owner to set a new one.",
-"Olvidé mi PIN.{{icon:caret-down}}</summary><p>Tu PIN de 4 dígitos es solo para marcar entrada en la tableta de tu lugar de trabajo. No es tu contraseña. Pídele al dueño que te ponga uno nuevo."
+"Olvidé mi PIN.{{icon:caret-down}}</summary><p>Tu PIN de 4 dígitos es solo para ponchar entrada en la tableta de tu lugar de trabajo. No es tu contraseña. Pídele al dueño que te ponga uno nuevo."
 ],
 [
 "A shift, a time-off request or my pay looks wrong.{{icon:caret-down}}</summary><p>Ask your manager or the Owner. Your workplace manages shifts, time off, pay and corrections to work records. Write to us if a problem in the app stops you from reaching them.",
-"Un turno, una solicitud de tiempo libre o mi paga se ven mal.{{icon:caret-down}}</summary><p>Pregúntale a tu gerente o al dueño. Tu lugar de trabajo maneja los turnos, el tiempo libre, la paga y las correcciones a los registros de trabajo. Escríbenos si un problema en la app no te deja comunicarte con ellos."
+"Un turno, una solicitud de días libres o mi paga se ven mal.{{icon:caret-down}}</summary><p>Pregúntale a tu gerente o al dueño. Tu lugar de trabajo maneja los turnos, el tiempo libre, la paga y las correcciones a los registros de trabajo. Escríbenos si un problema en la app no te deja comunicarte con ellos."
 ],
 [
 "How do I delete my account?{{icon:caret-down}}</summary><p>In the app, open Profile and choose Delete my account. Read what is removed and what may be kept, then re-enter your password to confirm. No app? Sign in on the web at your workplace’s address and do the same. <a href=\"#delete\">See the four steps</a> or <a href=\"/pages/nevora-account-deletion\">the full account deletion page</a>.",
@@ -93,11 +93,11 @@
 ],
 [
 "What happens on day 30?{{icon:caret-down}}</summary><p>The Owner picks a plan in NEVORA. Nothing is charged until you do. Without a plan, NEVORA pauses for your team: you can still open billing and export available payroll records, and employees can still see their own pay statements. Ending a trial doesn’t delete anything on its own.",
-"¿Qué pasa el día 30?{{icon:caret-down}}</summary><p>El dueño elige un plan en NEVORA. No se cobra nada hasta que lo elijas. Sin plan, NEVORA se pausa para tu equipo: todavía puedes abrir la facturación y exportar los registros de nómina disponibles, y los empleados todavía pueden ver sus propios comprobantes de nómina. Terminar la prueba no borra nada por sí solo."
+"¿Qué pasa el día 30?{{icon:caret-down}}</summary><p>El dueño elige un plan en NEVORA. No se cobra nada hasta que lo elijas. Sin plan, NEVORA se pausa para tu equipo: todavía puedes abrir la facturación y exportar los registros de nómina disponibles, y los empleados todavía pueden ver sus propios comprobantes de pago. Terminar la prueba no borra nada por sí solo."
 ],
 [
 "Does NEVORA pay my employees?{{icon:caret-down}}</summary><p>No. NEVORA calculates pay statements from the hours you approve. You still pay your team and file payroll taxes.",
-"¿NEVORA les paga a mis empleados?{{icon:caret-down}}</summary><p>No. NEVORA calcula los comprobantes de nómina con las horas que apruebas. Tú sigues pagándole a tu equipo y presentando los impuestos de nómina."
+"¿NEVORA les paga a mis empleados?{{icon:caret-down}}</summary><p>No. NEVORA calcula los comprobantes de pago con las horas que apruebas. Tú sigues pagándole a tu equipo y presentando los impuestos de nómina."
 ],
 [
 "Can Rondo change the schedule on its own?{{icon:caret-down}}</summary><p>No. Rondo prepares a change and shows what will be different. Nothing changes until you approve it, and NEVORA checks the change again before it applies. Rondo is for the Owner only.",
@@ -169,7 +169,7 @@
 ],
 [
 "<h3>Your PIN <span>clocks you in.</span></h3>",
-"<h3>Tu PIN <span>marca tu entrada.</span></h3>"
+"<h3>Tu PIN <span>poncha tu entrada.</span></h3>"
 ],
 [
 "Four digits, only on your workplace’s tablet. Forgot it? The Owner sets a new one.",
@@ -185,7 +185,7 @@
 ],
 [
 "Clocked in · 7:58 AM",
-"Entrada marcada · 7:58 a. m."
+"Entrada registrada · 7:58 a. m."
 ],
 [
 "<p class=\"eyebrow\">Your account</p>",

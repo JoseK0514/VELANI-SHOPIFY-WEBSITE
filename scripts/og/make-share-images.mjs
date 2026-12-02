@@ -1,8 +1,9 @@
 // Share images (1200 × 630, og:image) in the Day design, English and Spanish, built from this repository: the site's own Day
 // styles (src/day/day.css, devices.css), its drawn app screens (dayScreen in src/day.mjs) and the wording on each page.
 //   node scripts/og/make-share-images.mjs            # writes public/assets/velani-social*.png
-// Needs Chromium (Playwright) and the Inter and Inter Display fonts installed; it stops if they are missing, so an image is
-// never written in a fallback font. (The Night-era generator, which read the live store's assets, was replaced on Nov 21.)
+// Needs Chromium (Playwright) and the Inter and Inter Display fonts installed for the page words; the app screens use the
+// site's own font file (public/assets/nevora-inter-latin.woff2), put into the page as data so it loads from a local file.
+// It stops if any of the three is missing, so an image is never written in a fallback font. (The Night-era generator, which read the live store's assets, was replaced on Nov 21.)
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
@@ -15,6 +16,13 @@ const require = createRequire(import.meta.url);
 const { chromium } = require('playwright');
 const assets = path.join(root, 'public/assets');
 const read = name => readFileSync(path.join(root, 'src/day', name), 'utf8');
+// A page opened from a file may not load a font file beside it, so the screens' font travels inside the stylesheet
+const FONT = 'nevora-inter-latin.woff2';
+const devicesCss = () => {
+  const css = read('devices.css');
+  if (!css.includes('url(' + FONT + ')')) throw new Error('devices.css no longer names ' + FONT);
+  return css.replace('url(' + FONT + ')', 'url(data:font/woff2;base64,' + readFileSync(path.join(assets, FONT)).toString('base64') + ')');
+};
 
 /** The page skies (src/day/day.js): top, middle and bottom colour, then the glow and its height. */
 const SKY = {
@@ -48,7 +56,7 @@ const IMAGES = [
   { file: 'velani-social-rondo', sky: 'noon', mark: 'velani',
     en: { eyebrow: 'Included in NEVORA', title: 'Rondo.', line: 'The assistant inside NEVORA for the business Owner. Ask in plain words, in English or Spanish.', foot: 'Nothing changes until you approve.' },
     es: { eyebrow: 'Incluido en NEVORA', title: 'Rondo.', line: 'El asistente dentro de NEVORA para el dueño del negocio. Pregunta como hablas, en español o en inglés.', foot: 'Nada cambia hasta que apruebes.' },
-    art: lang => `<div class="og-at" style="right:80px;top:60px">${phone(dayScreen('SCR_RONDO', { lang }).replace('data-ro="0"', 'data-ro="3"'), 0.68)}</div>` },
+    art: lang => `<div class="og-at" style="right:80px;top:60px">${phone(dayScreen('SCR_RONDO', { lang }), 0.68)}</div>` },
   { file: 'velani-social-relay', sky: 'golden', mark: 'velani',
     en: { eyebrow: 'In design', title: 'Relay.', line: 'From the counter to the kitchen screen. Orders, the kitchen screen and inventory in one system.', foot: 'Relay is in design and has no release date yet.' },
     es: { eyebrow: 'En diseño', title: 'Relay.', line: 'Del mostrador a la pantalla de cocina. Pedidos, la pantalla de cocina e inventario en un solo sistema.', foot: 'Relay está en diseño y todavía no tiene fecha de lanzamiento.' },
@@ -81,7 +89,7 @@ function page({ sky, mark, art }, lang, t) {
   const screens = art(lang).replace(/(src|href)="\/assets\//g, '$1="');
   // A soft wash behind the words, in the sky's own colours, so the copy stays legible over a device
   const fade = `<div class="og-fade" style="background:linear-gradient(90deg,${rgb(b)} 0%,${rgb(b).replace('rgb(', 'rgba(').replace(')', ',.94)')} 52%,${rgb(b).replace('rgb(', 'rgba(').replace(')', ',0)')} 100%)"></div>`;
-  return `<!doctype html><html lang="${lang}"><head><meta charset="utf-8"><base href="${pathToFileURL(assets).href}/"><style>${read('day.css')}\n${read('devices.css')}\n${CSS}</style></head>`
+  return `<!doctype html><html lang="${lang}"><head><meta charset="utf-8"><base href="${pathToFileURL(assets).href}/"><style>${read('day.css')}\n${devicesCss()}\n${CSS}</style></head>`
     + `<body><div class="og"><div class="og-sky" style="background:var(--grain),linear-gradient(180deg,${rgb(a)} 0%,${rgb(b)} 55%,${rgb(c)} 100%);--gl:${rgb(gl)};--gy:${gy}%"></div>${screens}${fade}`
     + `<div class="og-copy">${brand}${t.eyebrow ? `<p class="og-eye">${t.eyebrow}</p>` : '<p class="og-eye" aria-hidden="true"></p>'}<h1>${t.title}</h1><p class="og-line">${t.line}</p></div>`
     + `<p class="og-foot">${t.foot ? t.foot + '<b>thevelani.com</b>' : '<b>thevelani.com</b>'}</p></div></body></html>`;
@@ -104,6 +112,8 @@ for (const image of IMAGES) {
       return { display: w('"Inter Display"') !== w('monospace'), text: w('"Inter"') !== w('monospace') };
     });
     if (!fonts.display || !fonts.text) throw new Error('Inter Display and Inter must be installed to make the share images');
+    const app = await tab.evaluate(() => document.fonts.load('600 16px "NEVORA Inter"').then(l => l.length > 0 && [...document.fonts].some(f => f.family.replace(/"/g, '') === 'NEVORA Inter' && f.status === 'loaded')));
+    if (!app) throw new Error('The app screens\' font did not load');
     const broken = await tab.evaluate(() => [...document.images].filter(i => !i.complete || !i.naturalWidth).map(i => i.getAttribute('src')));
     if (broken.length) throw new Error('Images did not load: ' + broken.join(', '));
     const name = image.file + (lang === 'es' ? '-es' : '') + '.png';
